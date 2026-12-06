@@ -23,7 +23,7 @@ Format: 30–45 s vertical Shorts, deep-sea / ocean / wild-nature facts, told in
 6. QC: `node scripts/render.mjs <ep>/scene.json <ep>/sheet.png --contact` (from /home/claude/kazchart), LOOK at it; fix anything outside the strip, overlapping or unreadable.
 7. `python3 studio/hiddenplanet/music.py <ep> [stamp_shot_index] [sonar_shot_index]` → mix.wav (ambient bed, heartbeat from shot 5, whoosh on every cut).
 8. `bash studio/hiddenplanet/render_vertical.sh <ep>` → main.mp4 (~12 min render). Grab 6–10 frames with ffmpeg and LOOK at them.
-9. Cover: a strong frame (bignumber or creature moment) + a 2–4 word title in Poppins/Montserrat bold, 1080x1920 JPEG < 1 MB → `cover-main.jpg`.
+9. **Thumbnail / cover** (used as the Instagram cover; YouTube can't take it through Windsor): `studio/hiddenplanet/thumbs.py` (read its docstring). Render a CLEAN hero frame with no captions (a 1-shot KazChart scene: subject big in the middle of the strip, spotlight, one strong visual such as red pressure arrows, a creature with threat eyes, a size comparison) — crop it to 1080x1920 like render_vertical.sh — then `make()` with a 2–3 line ALL-CAPS question/claim headline (one huge gold keyword), one red badge with the shock number, optional red circle/arrow on the subject. Make 2 variants, LOOK at both, keep the clearer one as `cover-main.jpg`. Example specs: `examples/thumbs_examples.json`.
 10. `metadata.md` + `post.json` (section 4). Delete wide.mp4/vo_raw.wav before committing; commit only main.mp4, cover-main.jpg, script.json, scene.json, build.py, metadata.md, post.json.
 
 ## 3. Schedule (2 a day, IST)

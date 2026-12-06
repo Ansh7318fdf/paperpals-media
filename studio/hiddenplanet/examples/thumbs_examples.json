@@ -1,0 +1,58 @@
+[
+ {
+  "bg": "deep_clean.jpg",
+  "out": "deep_final.jpg",
+  "lines": [
+   [
+    "COULD YOU",
+    120,
+    "white"
+   ],
+   [
+    "SURVIVE?",
+    190,
+    "gold"
+   ]
+  ],
+  "headline_y": 400,
+  "badge": {
+   "text": "11 KM DOWN",
+   "y": 610,
+   "color": "red",
+   "size": 60
+  }
+ },
+ {
+  "bg": "tickle_clean.jpg",
+  "out": "tickle_final.jpg",
+  "lines": [
+   [
+    "WHY CAN'T YOU",
+    100,
+    "white"
+   ],
+   [
+    "TICKLE",
+    190,
+    "gold"
+   ],
+   [
+    "YOURSELF?",
+    130,
+    "gold"
+   ]
+  ],
+  "headline_y": 470,
+  "circle": [
+   405,
+   995,
+   112
+  ],
+  "badge": {
+   "text": "BRAIN TRICK",
+   "y": 780,
+   "color": "red",
+   "size": 56
+  }
+ }
+]
