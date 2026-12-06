@@ -1,4 +1,7 @@
-> **PAUSED (6 Dec 2026, Ansh's decision):** Paper Pals Pip episodes and Guess Shorts are discontinued; the channel is switching to deep-sea/nature science explainers. Any scheduled run that reads this: make nothing, upload nothing, and stop with a one-line summary.
+> **6 Dec 2026 — the channel is now HIDDEN PLANET** (YouTube @HiddenPlanetExplained, Instagram @hiddenplanetexplained). Pip episodes and Guess Shorts are discontinued.
+> - The old **"Paper Pals daily episode"** tasks must make nothing, upload nothing, and stop with a one-line summary.
+> - The **Instagram poster** task keeps working exactly as described in section 8 below (post due Instagram items from episodes/*/post.json).
+> - New episodes follow **studio/hiddenplanet/GUIDE.md**.
 
 # Paper Pals — Series Bible & Daily Production Playbook
 
