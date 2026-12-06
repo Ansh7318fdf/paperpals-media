@@ -24,8 +24,9 @@
     "paper pals",
     "pip the star"
    ],
-   "status": "scheduled",
-   "via": "YouTube Studio (Chrome), 6 Dec; playlist: Guess What It Is? with Pip"
+   "status": "cancelled",
+   "via": "YouTube Studio (Chrome), 6 Dec; playlist: Guess What It Is? with Pip",
+   "note": "6 Dec: channel switching to science explainers; Ansh asked to delete Pip + Guess videos"
   },
   {
    "id": "ig",
@@ -34,7 +35,8 @@
    "video": "main.mp4",
    "cover": "cover-main.jpg",
    "caption": "Can your little one guess it? 🐮🦆🐷 Pause on the shadow and ask: what animal is it?\n\nThen make the sound together! Moo! Quack! Oink! 🎉\n\nFull cartoons on YouTube 👉 @PaperPalsTV\n\n#guesstheanimal #animalsounds #toddleractivities #kidscartoon #preschoolathome #toddlermom #kidslearning #paperpals",
-   "status": "pending"
+   "status": "cancelled",
+   "note": "6 Dec: channel switching to science explainers; Ansh asked to delete Pip + Guess videos"
   }
  ]
 }

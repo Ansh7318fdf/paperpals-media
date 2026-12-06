@@ -24,8 +24,9 @@
     "paper pals",
     "pip the star"
    ],
-   "status": "scheduled",
-   "via": "YouTube Studio (Chrome), 6 Dec; playlist: Guess What It Is? with Pip"
+   "status": "cancelled",
+   "via": "YouTube Studio (Chrome), 6 Dec; playlist: Guess What It Is? with Pip",
+   "note": "6 Dec: channel switching to science explainers; Ansh asked to delete Pip + Guess videos"
   },
   {
    "id": "ig",
@@ -34,7 +35,8 @@
    "video": "main.mp4",
    "cover": "cover-main.jpg",
    "caption": "Beep beep! 🚗✈️⛵ Can your little one guess each vehicle from its shadow?\n\nMake the sounds together: beep beep, zoom, toot toot! 🎉\n\nFull cartoons on YouTube 👉 @PaperPalsTV\n\n#vehiclesforkids #guessinggame #toddleractivities #kidscartoon #preschoolathome #boymom #kidslearning #paperpals",
-   "status": "pending"
+   "status": "cancelled",
+   "note": "6 Dec: channel switching to science explainers; Ansh asked to delete Pip + Guess videos"
   }
  ]
 }
