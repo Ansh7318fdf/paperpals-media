@@ -1,0 +1,39 @@
+{
+ "episode": "guess-fruits",
+ "format": "Guess What It Is?",
+ "items": [
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "slot": "2026-12-07T23:30:00+05:30",
+   "video": "main.mp4",
+   "title": "Guess the Fruit! 🍓 Banana, Strawberry, Watermelon | Kids Quiz for Toddlers #shorts",
+   "description": "Yum! Can you guess the fruit from its shadow? Say it with Pip the star, then watch it pop into color!\n\nIn this cartoon for toddlers and preschoolers (ages 2-6), kids learn:\n- Fruit names: banana, strawberry, watermelon\n- Colors of fruit: yellow, red, green\n- Guessing and shapes (shadow matching)\n\nSubscribe for new Paper Pals cartoons: https://www.youtube.com/@PaperPalsTV?sub_confirmation=1\nParents, follow us on Instagram: @paperpalstv\n\n#guessthefruit #fruitsforkids #kidscartoon #toddlerlearning #kidsquiz #paperpals",
+   "tags": [
+    "guess the fruit",
+    "fruits for kids",
+    "learn fruits for toddlers",
+    "fruit names",
+    "guessing game for kids",
+    "kids quiz",
+    "banana strawberry watermelon",
+    "toddler learning",
+    "preschool learning",
+    "kids cartoon",
+    "kids shorts",
+    "paper pals",
+    "pip the star"
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "slot": "2026-12-07T23:30:00+05:30",
+   "video": "main.mp4",
+   "cover": "cover-main.jpg",
+   "caption": "Yum! Can your toddler guess the fruit? 🍌🍓🍉 Pause on each shadow and let them shout it out!\n\nWhich fruit is their favorite? 💛\n\nFull cartoons on YouTube 👉 @PaperPalsTV\n\n#guessthefruit #fruitsforkids #toddleractivities #kidscartoon #preschoolathome #toddlermom #kidslearning #paperpals",
+   "status": "pending"
+  }
+ ]
+}

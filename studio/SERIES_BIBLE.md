@@ -34,6 +34,9 @@ Use plain lowercase file names with no spaces (they become public links):
 - Public link of any file: `https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/main/<path>`
 - Never commit render frames, voice caches or the kokoro model (they live in `/home/claude/pp_tools` and a `work/` folder, which is git-ignored).
 
+### Format 2 — "Guess What It Is?" bonus Shorts (since 6 Dec 2026)
+`studio/guess.py`: 3 rounds × (navy paper shadow + "?" + 3 ticks → pop into color + name + sound), then the 3 objects line up and bounce, "Which one do you like best? Say it out loud!", "Great job! Bye-bye!". ~26 s. The shadow is on screen from frame 0 (hook). Logged in `studio/BONUS_LOG.md`, not EPISODE_LOG.md. Extra slots 12:30 PM and 11:30 PM IST on both platforms (the Instagram poster task also runs at 12:27 and 23:27).
+
 ## 5. Thumbnail / cover style (see `thumbs_ep001.py`)
 One **giant character face with a big emotion**, **sticker outline** (white border + dark navy outline + drop shadow), **radial burst background** in a saturated color, sparkles away from faces, and **1 bold word** ("OH NO!", "YAY!", "WOW!", "UH-OH!", "1-2-3!") plus an optional short line at the bottom of the vertical version. Main episode = problem emotion; highlight = payoff emotion.
 
