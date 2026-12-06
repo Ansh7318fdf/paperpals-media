@@ -1,3 +1,5 @@
+> **PAUSED (6 Dec 2026, Ansh's decision):** Paper Pals Pip episodes and Guess Shorts are discontinued; the channel is switching to deep-sea/nature science explainers. Any scheduled run that reads this: make nothing, upload nothing, and stop with a one-line summary.
+
 # Paper Pals — Series Bible & Daily Production Playbook
 
 Read this whole file before making an episode. It is the single source of truth for the daily scheduled run.
