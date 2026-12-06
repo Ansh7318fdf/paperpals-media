@@ -1,0 +1,77 @@
+{
+ "total": 37.59,
+ "segs": [
+  {
+   "i": 0,
+   "t0": 0.3,
+   "t1": 2.784,
+   "text": "This is you, floating at the surface of the ocean."
+  },
+  {
+   "i": 1,
+   "t0": 3.134,
+   "t1": 5.311,
+   "text": "Now, let's sink to the deepest point on Earth."
+  },
+  {
+   "i": 2,
+   "t0": 5.711,
+   "t1": 8.558,
+   "text": "Just two hundred meters down, the sunlight is gone."
+  },
+  {
+   "i": 3,
+   "t0": 9.008,
+   "t1": 11.627,
+   "text": "Keep going. Past whales. Past the Titanic."
+  },
+  {
+   "i": 4,
+   "t0": 11.977,
+   "t1": 15.002,
+   "text": "Eleven kilometers down, you finally hit the bottom."
+  },
+  {
+   "i": 5,
+   "t0": 15.252,
+   "t1": 16.381,
+   "text": "The Challenger Deep."
+  },
+  {
+   "i": 6,
+   "t0": 16.881,
+   "t1": 21.336,
+   "text": "Drop Mount Everest in here, and its peak would still be two kilometers underwater."
+  },
+  {
+   "i": 7,
+   "t0": 21.736,
+   "t1": 26.318,
+   "text": "The water above you pushes down with over a thousand times the pressure at the surface."
+  },
+  {
+   "i": 8,
+   "t0": 26.618,
+   "t1": 29.434,
+   "text": "That's about eight tons on every square inch of your body."
+  },
+  {
+   "i": 9,
+   "t0": 29.884,
+   "t1": 32.43,
+   "text": "A bottle of air would be crushed to the size of a pea."
+  },
+  {
+   "i": 10,
+   "t0": 32.93,
+   "t1": 34.837,
+   "text": "And yet... something still lives down here."
+  },
+  {
+   "i": 11,
+   "t0": 35.287,
+   "t1": 35.99,
+   "text": "Would you go?"
+  }
+ ]
+}

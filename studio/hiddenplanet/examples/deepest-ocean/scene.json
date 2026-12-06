@@ -1,0 +1,489 @@
+{
+ "preset": "ink",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "grain": 0.04,
+ "shots": [
+  {
+   "bg": {
+    "depth": 0,
+    "surface": true,
+    "sun": {
+     "x": 960,
+     "y": 120,
+     "r": 420
+    }
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08,
+    "x": 960,
+    "y": 320
+   },
+   "fadeIn": 0.3,
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 960,
+     "y": 300,
+     "scale": 0.85,
+     "bob": 1
+    },
+    {
+     "type": "caption",
+     "text": "This is *you*",
+     "x": 960,
+     "y": 640,
+     "size": 70,
+     "t0": 0.55
+    }
+   ],
+   "start": 0,
+   "end": 3.134
+  },
+  {
+   "bg": {
+    "depth": 0.15,
+    "surface": true
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 960,
+     "y": 230,
+     "scale": 0.8,
+     "rotate": 35,
+     "moveTo": {
+      "x": 960,
+      "y": 520,
+      "dur": 2.4,
+      "t0": 0
+     }
+    },
+    {
+     "type": "caption",
+     "text": "the *deepest* point",
+     "x": 960,
+     "y": 760,
+     "size": 54,
+     "t0": 0.98
+    }
+   ],
+   "start": 3.134,
+   "end": 5.711
+  },
+  {
+   "bg": {
+    "depth": 0.55
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.12,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 960,
+     "y": 470,
+     "scale": 0.7,
+     "rotate": 35,
+     "swim": {
+      "vx": 0,
+      "vy": 18
+     }
+    },
+    {
+     "type": "bignumber",
+     "from": 0,
+     "to": 200,
+     "suffix": " m",
+     "x": 960,
+     "y": 280,
+     "size": 120,
+     "t0": 0.43,
+     "dur": 1.2
+    },
+    {
+     "type": "pill",
+     "text": "Sunlight ends",
+     "x": 760,
+     "y": 690,
+     "w": 400,
+     "size": 28,
+     "t0": 2.14,
+     "tone": "red"
+    }
+   ],
+   "start": 5.711,
+   "end": 9.008
+  },
+  {
+   "bg": {
+    "depth": 0.75,
+    "rays": false
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "whale",
+     "mode": "silhouette",
+     "x": 1500,
+     "y": 330,
+     "scale": 0.55,
+     "flip": true,
+     "swim": {
+      "vx": -260
+     },
+     "t0": 0.79
+    },
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 960,
+     "y": 520,
+     "scale": 0.6,
+     "rotate": 35,
+     "swim": {
+      "vx": 0,
+      "vy": 14
+     }
+    },
+    {
+     "type": "factstack",
+     "x": 720,
+     "y": 650,
+     "w": 480,
+     "size": 26,
+     "gap": 76,
+     "items": [
+      {
+       "text": "Whales: ~2 km",
+       "t0": 1.18
+      },
+      {
+       "text": "Titanic: ~3.8 km",
+       "t0": 2.04
+      }
+     ]
+    }
+   ],
+   "start": 9.008,
+   "end": 11.977
+  },
+  {
+   "bg": {
+    "depth": 0.95,
+    "rays": false,
+    "seabed": "dark",
+    "spotlight": {
+     "x": 960,
+     "w": 360
+    }
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 960,
+     "y": 300,
+     "scale": 0.7,
+     "rotate": 30,
+     "moveTo": {
+      "x": 960,
+      "y": 620,
+      "dur": 2.4,
+      "t0": 0
+     }
+    },
+    {
+     "type": "bignumber",
+     "from": 0,
+     "to": 10935,
+     "suffix": " m",
+     "x": 960,
+     "y": 300,
+     "size": 96,
+     "t0": 0.15,
+     "dur": 2.0
+    }
+   ],
+   "start": 11.977,
+   "end": 15.252
+  },
+  {
+   "bg": {
+    "depth": 1,
+    "rays": false,
+    "seabed": "dark",
+    "spotlight": {
+     "x": 960,
+     "w": 360
+    }
+   },
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.2,
+    "x": 960,
+    "y": 620
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 960,
+     "y": 640,
+     "scale": 0.7,
+     "rotate": 10
+    },
+    {
+     "type": "stamp",
+     "text": "Challenger Deep",
+     "x": 960,
+     "y": 330,
+     "size": 40,
+     "color": "#f2e35b",
+     "t0": 0.23
+    }
+   ],
+   "start": 15.252,
+   "end": 16.881
+  },
+  {
+   "bg": {
+    "depth": 0.9,
+    "rays": false
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<polygon points=\"700,760 960,266 1220,760\" fill=\"#4a5560\" stroke=\"#14171a\" stroke-width=\"4\"/><polygon points=\"960,266 905,370 935,355 960,385 990,350 1015,370\" fill=\"#eef2f3\" stroke=\"#14171a\" stroke-width=\"3\"/><rect x=\"640\" y=\"146\" width=\"640\" height=\"6\" fill=\"#bfe6f4\" opacity=\".8\"/><text x=\"690\" y=\"135\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#bfe6f4\">SURFACE</text><rect x=\"640\" y=\"760\" width=\"640\" height=\"4\" fill=\"#f5a623\" opacity=\".8\"/><text x=\"690\" y=\"800\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#f5a623\">10,935 m</text><text x=\"960\" y=\"560\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"30\" fill=\"#eef2f3\" text-anchor=\"middle\">EVEREST</text><text x=\"960\" y=\"596\" font-family=\"Poppins\" font-weight=\"500\" font-size=\"22\" fill=\"#eef2f3\" opacity=\".7\" text-anchor=\"middle\">8,849 m</text>",
+     "t0": 0,
+     "fade": 0.3
+    },
+    {
+     "type": "bracket",
+     "x1": 1180,
+     "y1": 152,
+     "x2": 1180,
+     "y2": 266,
+     "label": "2 km",
+     "t0": 2.76
+    },
+    {
+     "type": "circle",
+     "x": 960,
+     "y": 266,
+     "rx": 60,
+     "ry": 50,
+     "t0": 2.23
+    }
+   ],
+   "start": 16.881,
+   "end": 21.736
+  },
+  {
+   "bg": {
+    "depth": 1,
+    "rays": false
+   },
+   "elements": [
+    {
+     "type": "meter",
+     "x": 700,
+     "y": 520,
+     "w": 520,
+     "value": 0.98,
+     "number": 1071,
+     "unit": "x",
+     "title": "Pressure",
+     "sub": "vs. the surface",
+     "t0": 1.37,
+     "dur": 2.0
+    }
+   ],
+   "start": 21.736,
+   "end": 26.618
+  },
+  {
+   "bg": {
+    "depth": 1,
+    "rays": false,
+    "spotlight": {
+     "x": 960,
+     "w": 300
+    }
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.15,
+    "x": 960,
+    "y": 430
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 960,
+     "y": 430,
+     "scale": 0.7
+    },
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(960 430) rotate(0)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(960 430) rotate(90)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(960 430) rotate(180)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(960 430) rotate(270)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(960 430) rotate(45)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(960 430) rotate(135)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(960 430) rotate(225)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(960 430) rotate(315)\"><path d=\"M0,-260 L0,-170 M-26,-200 L0,-168 L26,-200\" fill=\"none\" stroke=\"#e5383b\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+     "t0": 0.42,
+     "fade": 0.25
+    },
+    {
+     "type": "pill",
+     "text": "8 tons per square inch",
+     "x": 700,
+     "y": 720,
+     "w": 520,
+     "size": 26,
+     "tone": "red",
+     "t0": 1.27
+    }
+   ],
+   "start": 26.618,
+   "end": 29.884
+  },
+  {
+   "bg": {
+    "depth": 1,
+    "rays": false
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(960 430) scale(1)\"><rect x=\"-55\" y=\"-120\" width=\"110\" height=\"230\" rx=\"34\" fill=\"#bfe6f4\" opacity=\".55\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-24\" y=\"-170\" width=\"48\" height=\"56\" rx=\"8\" fill=\"#bfe6f4\" opacity=\".55\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-28\" y=\"-190\" width=\"56\" height=\"24\" rx=\"6\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"4\"/></g>",
+     "t0": 0,
+     "t1": 1.4,
+     "fade": 0.15
+    },
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(960 430) scale(0.55)\"><rect x=\"-55\" y=\"-120\" width=\"110\" height=\"230\" rx=\"34\" fill=\"#bfe6f4\" opacity=\".55\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-24\" y=\"-170\" width=\"48\" height=\"56\" rx=\"8\" fill=\"#bfe6f4\" opacity=\".55\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-28\" y=\"-190\" width=\"56\" height=\"24\" rx=\"6\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"4\"/></g>",
+     "t0": 1.4,
+     "t1": 1.83,
+     "fade": 0.1
+    },
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(960 430) scale(0.25)\"><rect x=\"-55\" y=\"-120\" width=\"110\" height=\"230\" rx=\"34\" fill=\"#bfe6f4\" opacity=\".55\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-24\" y=\"-170\" width=\"48\" height=\"56\" rx=\"8\" fill=\"#bfe6f4\" opacity=\".55\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-28\" y=\"-190\" width=\"56\" height=\"24\" rx=\"6\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"4\"/></g>",
+     "t0": 1.83,
+     "t1": 2.16,
+     "fade": 0.1
+    },
+    {
+     "type": "svg",
+     "markup": "<circle cx=\"960\" cy=\"440\" r=\"16\" fill=\"#7dcf5a\" stroke=\"#14171a\" stroke-width=\"4\"/><circle cx=\"955\" cy=\"435\" r=\"5\" fill=\"#c9f0b4\"/>",
+     "t0": 2.16,
+     "fade": 0.1
+    },
+    {
+     "type": "circle",
+     "x": 960,
+     "y": 440,
+     "rx": 55,
+     "ry": 55,
+     "t0": 2.29
+    },
+    {
+     "type": "caption",
+     "text": "the size of a *pea*",
+     "x": 960,
+     "y": 720,
+     "size": 54,
+     "t0": 1.91
+    }
+   ],
+   "start": 29.884,
+   "end": 32.93
+  },
+  {
+   "bg": {
+    "mode": "sonar"
+   },
+   "elements": [
+    {
+     "type": "sonar",
+     "x": 960,
+     "y": 560,
+     "r": 300,
+     "t0": 0,
+     "blips": [
+      {
+       "x": 960,
+       "y": 380,
+       "label": "LIFE",
+       "t": 1.33
+      }
+     ]
+    },
+    {
+     "type": "creature",
+     "kind": "fish",
+     "mode": "sonar",
+     "x": 960,
+     "y": 420,
+     "scale": 0.35,
+     "t0": 1.33
+    },
+    {
+     "type": "caption",
+     "text": "something *lives* here",
+     "x": 960,
+     "y": 780,
+     "size": 50,
+     "t0": 1.05
+    }
+   ],
+   "start": 32.93,
+   "end": 35.287
+  },
+  {
+   "bg": {
+    "depth": 1,
+    "rays": false,
+    "spotlight": {
+     "x": 960,
+     "w": 300
+    },
+    "seabed": "dark"
+   },
+   "fadeOut": 0.7,
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.12,
+    "x": 960,
+    "y": 520
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "mode": "silhouette",
+     "x": 960,
+     "y": 560,
+     "scale": 0.6
+    },
+    {
+     "type": "caption",
+     "text": "Would *you* go?",
+     "x": 960,
+     "y": 340,
+     "size": 54,
+     "t0": 0.04
+    }
+   ],
+   "start": 35.287,
+   "end": 37.79
+  }
+ ]
+}

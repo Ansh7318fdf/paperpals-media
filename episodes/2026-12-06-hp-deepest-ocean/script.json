@@ -1,0 +1,32 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  "This is you, floating at the surface of the ocean.",
+  "Now, let's sink to the deepest point on Earth.",
+  "Just two hundred meters down, the sunlight is gone.",
+  "Keep going. Past whales. Past the Titanic.",
+  "Eleven kilometers down, you finally hit the bottom.",
+  "The Challenger Deep.",
+  "Drop Mount Everest in here, and its peak would still be two kilometers underwater.",
+  "The water above you pushes down with over a thousand times the pressure at the surface.",
+  "That's about eight tons on every square inch of your body.",
+  "A bottle of air would be crushed to the size of a pea.",
+  "And yet... something still lives down here.",
+  "Would you go?"
+ ],
+ "gaps": [
+  0.35,
+  0.4,
+  0.45,
+  0.35,
+  0.25,
+  0.5,
+  0.4,
+  0.3,
+  0.45,
+  0.5,
+  0.45,
+  1.4
+ ]
+}
