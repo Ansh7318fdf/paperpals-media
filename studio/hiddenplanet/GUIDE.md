@@ -38,11 +38,11 @@ Format: 30–45 s vertical Shorts, deep-sea / ocean / wild-nature facts, told in
 |---|---|---|
 | A | **11:30 PM** | UK/IE 6 PM, US East 1 PM |
 | B | **6:30 AM** (next day) | US East 8 PM, US West 5 PM, Sydney noon |
-Shift both 1 hour earlier during US/UK daylight saving (from 14 Mar 2027 US / 28 Mar 2027 UK; back from 31 Oct / 7 Nov 2027). Same time on YouTube and Instagram.
+Shift both 1 hour earlier during US/UK daylight saving (from 14 Mar 2027 US / 28 Mar 2027 UK; back from 31 Oct / 7 Nov 2027). YouTube uses these slots. **Instagram does NOT wait for a slot: post each Reel immediately once the video is finished** (Ansh's instruction, 6 Dec 2026).
 
 ## 4. Publishing (Windsor.ai for Social Media connector)
 - YouTube: `execute_action youtube upload_video` — video_url = raw GitHub link, title, description, tags, `category_id "28"` (Science & Technology), **`made_for_kids` false**, privacy_status "private", publish_at = slot (+05:30). Windsor's daily YouTube capacity resets at 1:30 PM IST — upload after that. If refused, retry once ~1 h later and tell Ansh.
-- Instagram: cannot schedule; queue in post.json — the "Paper Pals Instagram poster" task (runs 01:27, 06:27, 12:27, 23:27 IST) posts due items. Caption + cover_url.
+- Instagram: **post immediately** right after the main.mp4 + cover are pushed and their raw links return HTTP 200: `execute_action instagram create_video_post` (account 17841465838691789) with video_url, cover_url, caption, share_to_feed true. Record status "posted", media_id and posted_at in post.json. If it fails, retry once after a few minutes; if it still fails set status "pending" with slot = now — the "Paper Pals Instagram poster" task (runs 01:27, 06:27, 12:27, 23:27 IST) acts as the backup and posts any pending item that is due.
 - post.json format is in SERIES_BIBLE.md §8 (items yt + ig, statuses pending/scheduled/posted/failed).
 - Raw link: https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/main/<path> (check HTTP 200 first).
 

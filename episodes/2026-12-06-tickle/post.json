@@ -30,11 +30,13 @@
   {
    "id": "ig",
    "platform": "instagram",
-   "slot": "2026-12-06T12:30:00+05:30",
+   "slot": "immediate",
    "video": "main.mp4",
    "cover": "cover-main.jpg",
    "caption": "Try to tickle yourself right now 🤔 ...nothing, right?\n\nYour brain predicts your own moves, so it turns the feeling down. A tickle only works when it's a SURPRISE! 😂\n\nAsk your kids: who's the best tickler in your house? 👇\n\n#funfacts #sciencefacts #brainfacts #scienceforkids #didyouknow #learningisfun #kidslearning #paperpals",
-   "status": "pending"
+   "status": "posted",
+   "media_id": "17982977844133408",
+   "posted_at": "2026-12-06T11:20+05:30"
   }
  ]
 }

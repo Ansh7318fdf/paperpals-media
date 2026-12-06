@@ -31,11 +31,13 @@
   {
    "id": "ig",
    "platform": "instagram",
-   "slot": "2026-12-06T23:30:00+05:30",
+   "slot": "immediate",
    "video": "main.mp4",
    "cover": "cover-main.jpg",
    "caption": "Would you sink to the bottom of the ocean? 🌊\n\n📍 Challenger Deep: ~11 km down\n⚫ No sunlight after ~200 m\n🫧 Over 1,000x the pressure: a bottle of air shrinks to a pea\n\nWould you go? Comment YES or NO 👇\nFollow for a new hidden-planet fact every day 🐋\n\n#ocean #deepsea #marianatrench #oceanfacts #sciencefacts #didyouknow #naturefacts #hiddenplanet #explore",
-   "status": "pending"
+   "status": "posted",
+   "media_id": "18081727253454012",
+   "posted_at": "2026-12-06T11:20+05:30"
   }
  ]
 }
