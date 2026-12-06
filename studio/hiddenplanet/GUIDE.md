@@ -57,8 +57,8 @@ Append every episode to `studio/hiddenplanet/HP_LOG.md` (date, topic, title, slo
 
 ## 6. Topic backlog (verify every fact when you make it)
 1. ✅ The deepest point in the ocean (Challenger Deep) — made 6 Dec 2026
-2. The sperm whale — the loudest animal on Earth
-3. The "immortal" jellyfish that can age backwards
+2. ✅ The sperm whale — the loudest animal on Earth — made 6 Dec 2026
+3. ✅ The "immortal" jellyfish that can age backwards — made 6 Dec 2026
 4. The Greenland shark — hundreds of years old
 5. The mantis shrimp's punch
 6. The octopus — three hearts and blue blood

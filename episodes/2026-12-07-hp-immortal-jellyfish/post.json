@@ -24,7 +24,9 @@
     "hidden planet",
     "shorts"
    ],
-   "status": "pending"
+   "status": "scheduled",
+   "video_id": "ML1Qth1LX24",
+   "via": "Windsor"
   },
   {
    "id": "ig",
@@ -33,7 +35,9 @@
    "video": "main.mp4",
    "cover": "cover-main.jpg",
    "caption": "This tiny jellyfish might never die of old age 🪼\n\n📏 Only ~4.5 mm, smaller than your pinky nail\n🔄 When it's hurt or starving, it turns back into a baby polyp\n🧬 Then it grows up all over again\n\nIf you could restart your life, would you? 👇\nFollow for a new hidden-planet fact every day 🌊\n\n#jellyfish #immortaljellyfish #ocean #oceanfacts #sciencefacts #didyouknow #naturefacts #hiddenplanet #biology",
-   "status": "pending_render"
+   "status": "posted",
+   "media_id": "18135850820488242",
+   "posted_at": "2026-12-06T18:10+05:30"
   }
  ]
 }
