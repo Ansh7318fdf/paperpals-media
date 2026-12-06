@@ -1,0 +1,594 @@
+{
+ "preset": "ink",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "grain": 0.04,
+ "shots": [
+  {
+   "bg": {
+    "depth": 0.35,
+    "sun": {
+     "x": 960,
+     "y": 150,
+     "r": 360
+    }
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.18,
+    "x": 960,
+    "y": 420
+   },
+   "fadeIn": 0.25,
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 400,
+     "scale": 1.1
+    },
+    {
+     "type": "school",
+     "x": 1250,
+     "y": 250,
+     "w": 200,
+     "h": 80,
+     "count": 5,
+     "scale": 0.15,
+     "swim": {
+      "vx": -90
+     },
+     "flip": true,
+     "t0": 0.87
+    },
+    {
+     "type": "caption",
+     "text": "Never dies of",
+     "x": 960,
+     "y": 690,
+     "size": 50,
+     "t0": 1.29
+    },
+    {
+     "type": "caption",
+     "text": "*old age*?",
+     "x": 960,
+     "y": 765,
+     "size": 72,
+     "t0": 2.0
+    }
+   ],
+   "start": 0,
+   "end": 3.541
+  },
+  {
+   "bg": {
+    "depth": 0.4
+   },
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(1080 470)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"420\" rx=\"70\" fill=\"#e8b89a\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-48\" y=\"-180\" width=\"96\" height=\"120\" rx=\"40\" fill=\"#f6dccd\" stroke=\"#14171a\" stroke-width=\"4\"/><text x=\"0\" y=\"250\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#eef2f3\" text-anchor=\"middle\">PINKY NAIL</text></g>",
+     "t0": 0.53,
+     "fade": 0.3
+    },
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 840,
+     "y": 330,
+     "scale": 0.28,
+     "t0": 0
+    },
+    {
+     "type": "circle",
+     "x": 840,
+     "y": 340,
+     "rx": 60,
+     "ry": 60,
+     "t0": 1.23
+    },
+    {
+     "type": "pill",
+     "text": "About 4.5 mm",
+     "x": 700,
+     "y": 780,
+     "w": 420,
+     "size": 30,
+     "tone": "red",
+     "t0": 2.29
+    }
+   ],
+   "start": 3.541,
+   "end": 7.461
+  },
+  {
+   "bg": {
+    "depth": 0.55
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.1,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 250,
+     "scale": 0.55,
+     "opacity": 0.8
+    },
+    {
+     "type": "factstack",
+     "x": 720,
+     "y": 470,
+     "w": 480,
+     "size": 30,
+     "gap": 85,
+     "items": [
+      {
+       "text": "Hurt",
+       "t0": 0.2
+      },
+      {
+       "text": "Starving",
+       "t0": 0.91
+      },
+      {
+       "text": "Stressed",
+       "t0": 1.62,
+       "tone": "red"
+      }
+     ]
+    }
+   ],
+   "start": 7.461,
+   "end": 9.636
+  },
+  {
+   "bg": {
+    "depth": 0.6,
+    "spotlight": {
+     "x": 960,
+     "w": 420
+    }
+   },
+   "camera": {
+    "zoomFrom": 1.2,
+    "zoomTo": 1.05,
+    "x": 960,
+    "y": 440
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 420,
+     "scale": 0.8
+    },
+    {
+     "type": "reticle",
+     "x": 960,
+     "y": 420,
+     "r": 150,
+     "t0": 0.47
+    },
+    {
+     "type": "stamp",
+     "text": "REWIND!",
+     "x": 960,
+     "y": 220,
+     "size": 40,
+     "color": "#f2e35b",
+     "t0": 1.41
+    }
+   ],
+   "start": 9.636,
+   "end": 12.378
+  },
+  {
+   "bg": {
+    "depth": 0.75,
+    "seabed": "sand",
+    "rays": false
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.15,
+    "x": 960,
+    "y": 600
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 260,
+     "scale": 0.6,
+     "moveTo": {
+      "x": 960,
+      "y": 700,
+      "dur": 1.6,
+      "t0": 0
+     },
+     "t1": 1.73
+    },
+    {
+     "type": "creature",
+     "kind": "polyp",
+     "x": 960,
+     "y": 860,
+     "scale": 1.1,
+     "t0": 1.68
+    },
+    {
+     "type": "caption",
+     "text": "back into a *baby*",
+     "x": 960,
+     "y": 330,
+     "size": 56,
+     "t0": 1.82
+    },
+    {
+     "type": "pill",
+     "text": "Polyp stage",
+     "x": 760,
+     "y": 420,
+     "w": 400,
+     "size": 28,
+     "t0": 2.38
+    }
+   ],
+   "start": 12.378,
+   "end": 15.624
+  },
+  {
+   "bg": {
+    "depth": 0.6
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.1,
+    "x": 960,
+    "y": 470
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(800 470)\"><circle r=\"90\" fill=\"#c2543f\" stroke=\"#14171a\" stroke-width=\"5\"/><circle r=\"26\" fill=\"#14171a\" opacity=\".55\"/><text y=\"140\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"30\" fill=\"#eef2f3\" text-anchor=\"middle\">MUSCLE</text></g>",
+     "t0": 1.66,
+     "fade": 0.2
+    },
+    {
+     "type": "svg",
+     "markup": "<path d=\"M900,470 L1010,470 M985,445 L1012,470 L985,495\" fill=\"none\" stroke=\"#f5a623\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+     "t0": 2.38,
+     "fade": 0.15
+    },
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(1120 470)\"><circle r=\"90\" fill=\"#e8b89a\" stroke=\"#14171a\" stroke-width=\"5\"/><circle r=\"26\" fill=\"#14171a\" opacity=\".55\"/><text y=\"140\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"30\" fill=\"#eef2f3\" text-anchor=\"middle\">SKIN</text></g>",
+     "t0": 2.81,
+     "fade": 0.2
+    },
+    {
+     "type": "caption",
+     "text": "cells *switch jobs*",
+     "x": 960,
+     "y": 250,
+     "size": 48,
+     "t0": 0.17
+    }
+   ],
+   "start": 15.624,
+   "end": 19.335
+  },
+  {
+   "bg": {
+    "depth": 0.65,
+    "seabed": "sand",
+    "rays": false
+   },
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 560
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "polyp",
+     "x": 960,
+     "y": 860,
+     "scale": 1.1
+    },
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 690,
+     "scale": 0.2,
+     "t0": 0.25,
+     "moveTo": {
+      "x": 960,
+      "y": 380,
+      "dur": 1.3,
+      "t0": 0.25
+     },
+     "approach": {
+      "from": 0.2,
+      "to": 0.8,
+      "dur": 1.3,
+      "t0": 0.25
+     }
+    },
+    {
+     "type": "caption",
+     "text": "grows up *again*",
+     "x": 960,
+     "y": 230,
+     "size": 56,
+     "t0": 0.65
+    }
+   ],
+   "start": 19.335,
+   "end": 21.37
+  },
+  {
+   "bg": {
+    "depth": 0.5
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.12,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 780,
+     "y": 560,
+     "scale": 0.5,
+     "t0": 0.24
+    },
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 420,
+     "scale": 0.6,
+     "t0": 0.99,
+     "phase": 1
+    },
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 1140,
+     "y": 580,
+     "scale": 0.5,
+     "t0": 1.7,
+     "phase": 2
+    },
+    {
+     "type": "stamp",
+     "text": "AGAIN & AGAIN",
+     "x": 960,
+     "y": 220,
+     "size": 42,
+     "color": "#f2e35b",
+     "t0": 2.0
+    }
+   ],
+   "start": 21.37,
+   "end": 24.178
+  },
+  {
+   "bg": {
+    "depth": 0.7,
+    "spotlight": {
+     "x": 960,
+     "w": 400
+    }
+   },
+   "camera": {
+    "zoomFrom": 1.05,
+    "zoomTo": 1.2,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 450,
+     "scale": 0.75
+    },
+    {
+     "type": "caption",
+     "text": "Really *immortal*?",
+     "x": 960,
+     "y": 230,
+     "size": 56,
+     "t0": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "NOT QUITE",
+     "x": 960,
+     "y": 760,
+     "size": 48,
+     "color": "#e5383b",
+     "t0": 1.53
+    }
+   ],
+   "start": 24.178,
+   "end": 26.569
+  },
+  {
+   "bg": {
+    "depth": 0.7
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.15,
+    "x": 960,
+    "y": 460
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 1000,
+     "y": 420,
+     "scale": 0.55,
+     "t1": 1.13
+    },
+    {
+     "type": "creature",
+     "kind": "fish",
+     "x": 620,
+     "y": 440,
+     "scale": 1.0,
+     "threat": true,
+     "moveTo": {
+      "x": 1000,
+      "y": 430,
+      "dur": 0.9,
+      "t0": 0.45
+     }
+    },
+    {
+     "type": "caption",
+     "text": "!Eaten!",
+     "x": 960,
+     "y": 760,
+     "size": 76,
+     "t0": 1.21
+    }
+   ],
+   "start": 26.569,
+   "end": 28.479
+  },
+  {
+   "bg": {
+    "depth": 0.5
+   },
+   "camera": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "doccard",
+     "x": 960,
+     "y": 400,
+     "w": 480,
+     "h": 380,
+     "header": "RESEARCH",
+     "title": "How does\naging work?",
+     "footer": "Turritopsis dohrnii",
+     "rotate": -2,
+     "t0": 0.26
+    },
+    {
+     "type": "svg",
+     "markup": "<circle cx=\"820\" cy=\"402\" r=\"9\" fill=\"#8fe3ff\"/><circle cx=\"860\" cy=\"458\" r=\"9\" fill=\"#8fe3ff\"/><circle cx=\"900\" cy=\"402\" r=\"9\" fill=\"#8fe3ff\"/><circle cx=\"940\" cy=\"458\" r=\"9\" fill=\"#8fe3ff\"/><circle cx=\"980\" cy=\"402\" r=\"9\" fill=\"#8fe3ff\"/><circle cx=\"1020\" cy=\"458\" r=\"9\" fill=\"#8fe3ff\"/><circle cx=\"1060\" cy=\"402\" r=\"9\" fill=\"#8fe3ff\"/><circle cx=\"1100\" cy=\"458\" r=\"9\" fill=\"#8fe3ff\"/>",
+     "t1": 0,
+     "t0": 1.32,
+     "fade": 0.3
+    },
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 1100,
+     "y": 740,
+     "scale": 0.35,
+     "t0": 1.84
+    }
+   ],
+   "start": 28.479,
+   "end": 31.559
+  },
+  {
+   "bg": {
+    "depth": 0.85,
+    "rays": false,
+    "spotlight": {
+     "x": 960,
+     "w": 360
+    }
+   },
+   "fadeOut": 0.7,
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.15,
+    "x": 960,
+    "y": 500
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "jelly",
+     "bob": 10,
+     "x": 960,
+     "y": 520,
+     "scale": 0.9,
+     "mode": "silhouette"
+    },
+    {
+     "type": "school",
+     "x": 960,
+     "y": 780,
+     "w": 300,
+     "h": 60,
+     "count": 5,
+     "scale": 0.14,
+     "swim": {
+      "vx": 40
+     },
+     "t0": 0.55
+    },
+    {
+     "type": "caption",
+     "text": "Would *you* restart?",
+     "x": 960,
+     "y": 280,
+     "size": 54,
+     "t0": 0.09
+    }
+   ],
+   "start": 31.559,
+   "end": 35.192
+  }
+ ]
+}

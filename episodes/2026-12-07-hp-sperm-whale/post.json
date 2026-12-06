@@ -24,7 +24,9 @@
     "hidden planet",
     "shorts"
    ],
-   "status": "pending"
+   "status": "scheduled",
+   "video_id": "JBuXgswdVpE",
+   "via": "Windsor"
   },
   {
    "id": "ig",
@@ -33,7 +35,9 @@
    "video": "main.mp4",
    "cover": "cover-main.jpg",
    "caption": "The loudest animal on Earth isn't a lion 🦁❌\n\n🐋 Sperm whale clicks: ~230 dB (louder than a jet engine)\n🔊 Used like sonar to hunt giant squid in the dark\n🧠 Biggest brain of any animal, ever\n\nWould you want to hear it up close? 👇\nFollow for a new hidden-planet fact every day 🌊\n\n#spermwhale #whale #ocean #oceanfacts #animalfacts #sciencefacts #didyouknow #naturefacts #hiddenplanet",
-   "status": "pending_render"
+   "status": "posted",
+   "media_id": "17921440482537292",
+   "posted_at": "2026-12-06T17:40+05:30"
   }
  ]
 }

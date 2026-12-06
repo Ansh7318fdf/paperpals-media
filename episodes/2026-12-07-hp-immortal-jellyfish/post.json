@@ -1,0 +1,39 @@
+{
+ "episode": "2026-12-07-hp-immortal-jellyfish",
+ "format": "Hidden Planet (KazChart)",
+ "items": [
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "slot": "2026-12-07T23:30:00+05:30",
+   "video": "main.mp4",
+   "title": "This Jellyfish Might Never Die of Old Age 🪼 #shorts",
+   "description": "Meet Turritopsis dohrnii, the 'immortal jellyfish'. When it's hurt, starving or stressed, it turns back into a baby polyp and grows up all over again.\n\n- It's only about 4.5 mm across, smaller than your pinky nail\n- Its cells can switch jobs (transdifferentiation)\n- It isn't truly unkillable: most still get eaten\n\nSources: American Museum of Natural History, Encyclopaedia Britannica, Discover Magazine, UT Marine Science Institute\n\nSubscribe for a new hidden-planet fact every day: https://www.youtube.com/@HiddenPlanetExplained?sub_confirmation=1\n\n#jellyfish #immortaljellyfish #ocean #sciencefacts #didyouknow #hiddenplanet",
+   "tags": [
+    "immortal jellyfish",
+    "turritopsis dohrnii",
+    "jellyfish",
+    "biological immortality",
+    "aging",
+    "transdifferentiation",
+    "ocean facts",
+    "animal facts",
+    "science facts",
+    "did you know",
+    "sea creatures",
+    "hidden planet",
+    "shorts"
+   ],
+   "status": "pending"
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "slot": "immediate",
+   "video": "main.mp4",
+   "cover": "cover-main.jpg",
+   "caption": "This tiny jellyfish might never die of old age 🪼\n\n📏 Only ~4.5 mm, smaller than your pinky nail\n🔄 When it's hurt or starving, it turns back into a baby polyp\n🧬 Then it grows up all over again\n\nIf you could restart your life, would you? 👇\nFollow for a new hidden-planet fact every day 🌊\n\n#jellyfish #immortaljellyfish #ocean #oceanfacts #sciencefacts #didyouknow #naturefacts #hiddenplanet #biology",
+   "status": "pending_render"
+  }
+ ]
+}

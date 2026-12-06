@@ -1,0 +1,77 @@
+{
+ "total": 34.992,
+ "segs": [
+  {
+   "i": 0,
+   "t0": 0.3,
+   "t1": 3.141,
+   "text": "This tiny jellyfish might never die of old age."
+  },
+  {
+   "i": 1,
+   "t0": 3.541,
+   "t1": 7.061,
+   "text": "It's smaller than your pinky nail. About four and a half millimeters."
+  },
+  {
+   "i": 2,
+   "t0": 7.461,
+   "t1": 9.486,
+   "text": "But when it's hurt, starving, or stressed,"
+  },
+  {
+   "i": 3,
+   "t0": 9.636,
+   "t1": 11.978,
+   "text": "it does something almost no other animal can."
+  },
+  {
+   "i": 4,
+   "t0": 12.378,
+   "t1": 15.174,
+   "text": "It sinks to the seafloor and turns back into a baby."
+  },
+  {
+   "i": 5,
+   "t0": 15.624,
+   "t1": 18.935,
+   "text": "Its cells literally switch jobs. Muscle can become skin."
+  },
+  {
+   "i": 6,
+   "t0": 19.335,
+   "t1": 20.97,
+   "text": "Then it grows up all over again."
+  },
+  {
+   "i": 7,
+   "t0": 21.37,
+   "t1": 23.728,
+   "text": "And it can do this again, and again, and again."
+  },
+  {
+   "i": 8,
+   "t0": 24.178,
+   "t1": 26.219,
+   "text": "So, is it really immortal? Not quite."
+  },
+  {
+   "i": 9,
+   "t0": 26.569,
+   "t1": 28.079,
+   "text": "Most still get eaten by fish."
+  },
+  {
+   "i": 10,
+   "t0": 28.479,
+   "t1": 31.109,
+   "text": "But scientists study it to learn how aging works."
+  },
+  {
+   "i": 11,
+   "t0": 31.559,
+   "t1": 33.392,
+   "text": "If you could restart your life, would you?"
+  }
+ ]
+}
