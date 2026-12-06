@@ -7,7 +7,7 @@ Format: 30–45 s vertical Shorts, deep-sea / ocean / wild-nature facts, told in
 ## 1. Setup in a fresh cloud session
 1. `add_repo` Ansh7318fdf/paperpals-media (push), clone to /home/claude/paperpals-media.
 2. `cd studio && PP_TOOLS=/home/claude/pp_tools bash setup.sh` (voice engine kokoro + fonts).
-3. KazChart: copy the saved skill folder (`ls -d /root/.claude/skills/synced/*/kazchart-skill`) to `/home/claude/kazchart`, then `cd /home/claude/kazchart && npm install --silent`. Its render.mjs already uses /usr/bin/google-chrome when present (Playwright's own browser download is blocked). Test: `node scripts/render.mjs examples/ink-demo.json /tmp/t.mp4 --scale 0.5 --to 2`.
+3. KazChart: copy the saved skill folder (`ls -d /root/.claude/skills/synced/*/kazchart-skill`) to `/home/claude/kazchart`, then `cd /home/claude/kazchart && npm install --silent`. Its render.mjs already uses /usr/bin/google-chrome when present (Playwright's own browser download is blocked). Test: `node scripts/render.mjs examples/ink-demo.json /tmp/t.mp4 --scale 0.5 --to 2`. Then add the Hidden Planet creatures: `python3 /home/claude/paperpals-media/studio/hiddenplanet/engine_patch/apply.py /home/claude/kazchart`.
 4. Read the KazChart SKILL.md, references/style-guide.md and references/elements.md before writing a scene.
 
 ## 2. Make one episode (folder `episodes/YYYY-MM-DD-hp-<slug>/`)
@@ -26,7 +26,7 @@ Format: 30–45 s vertical Shorts, deep-sea / ocean / wild-nature facts, told in
      - At least one "approach"/`threat:true` beat or size-reveal per video (something coming at the camera or towering over the diver).
      - No frame stays visually static for more than ~2 s; each shot has ≥3 timed events (caption, pill, circle, stamp, bignumber, meter, creature move…) — these also trigger the sound effects.
      - Use a `fade` only on the final shot; hard cuts elsewhere.
-   - Creatures available: whale, shark, orca, squid, fish, diver, person, sharkFront, blob (+ school). Anything else: draw a simple flat SVG with the `svg` element (14px-ish dark outlines #14171a, palette from the preset).
+   - Creatures available: whale, shark, orca, squid, fish, diver, person, sharkFront, blob (+ school), plus our own **spermwhale** (`click: true` opens the jaw), **jelly** (pulsing jellyfish) and **polyp**. Creatures fade in from t0, so use `t0: -1` when they must be visible on the first frame (thumbnails). Helpers for build.py: `engine_patch/common.py` (setup/at/cap/save/rings). Anything else: draw a simple flat SVG with the `svg` element (14px-ish dark outlines #14171a, palette from the preset).
 6. QC: `node scripts/render.mjs <ep>/scene.json <ep>/sheet.png --contact` (from /home/claude/kazchart), LOOK at it; fix anything outside the strip, overlapping or unreadable.
 7. `python3 studio/hiddenplanet/music.py <ep>` → mix.wav. Sound design v2 reads scene.json and places SFX automatically on every event (whoosh+sub hit on cuts, pops on pills, thud on stamps, counting ticks+ding on bignumbers, sweep on meters, scribble on circles, pings on sonar, growl on threats, swooshes on fast swims), plus a depth-following pad, pulse, heartbeat in the deep, bubbles, riser into the last line and voice ducking. More timed elements = richer sound, so follow the animation rules.
 8. `bash studio/hiddenplanet/render_vertical.sh <ep>` → main.mp4 (~12 min render). Grab 6–10 frames with ffmpeg and LOOK at them.

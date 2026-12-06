@@ -1,0 +1,77 @@
+{
+ "total": 30.717,
+ "segs": [
+  {
+   "i": 0,
+   "t0": 0.3,
+   "t1": 2.126,
+   "text": "What's the loudest animal on Earth?"
+  },
+  {
+   "i": 1,
+   "t0": 2.476,
+   "t1": 4.164,
+   "text": "Not a lion. Not an elephant."
+  },
+  {
+   "i": 2,
+   "t0": 4.514,
+   "t1": 6.007,
+   "text": "It's hiding deep in the ocean."
+  },
+  {
+   "i": 3,
+   "t0": 6.407,
+   "t1": 7.507,
+   "text": "Meet the sperm whale."
+  },
+  {
+   "i": 4,
+   "t0": 7.957,
+   "t1": 10.882,
+   "text": "Its clicks can hit about two hundred and thirty decibels."
+  },
+  {
+   "i": 5,
+   "t0": 11.182,
+   "t1": 12.763,
+   "text": "That's louder than a jet engine."
+  },
+  {
+   "i": 6,
+   "t0": 13.213,
+   "t1": 16.916,
+   "text": "It uses those clicks like sonar, to hunt in total darkness."
+  },
+  {
+   "i": 7,
+   "t0": 17.316,
+   "t1": 19.067,
+   "text": "It dives more than a kilometer down,"
+  },
+  {
+   "i": 8,
+   "t0": 19.217,
+   "t1": 20.968,
+   "text": "and holds its breath for over an hour."
+  },
+  {
+   "i": 9,
+   "t0": 21.368,
+   "t1": 23.004,
+   "text": "Down there, it hunts giant squid."
+  },
+  {
+   "i": 10,
+   "t0": 23.404,
+   "t1": 27.193,
+   "text": "And inside that huge head? The biggest brain of any animal, ever."
+  },
+  {
+   "i": 11,
+   "t0": 27.643,
+   "t1": 29.117,
+   "text": "Would you want to hear it up close?"
+  }
+ ]
+}
