@@ -6,7 +6,9 @@ Extra slots (IST): **12:30 PM** (Australia/NZ evening) and **11:30 PM** (UK earl
 
 | Theme | Objects | YouTube + Instagram slot (IST) | Folder | Status |
 |---|---|---|---|---|
-| farm | cow, duck, pig | 6 Dec 11:30 PM | episodes/2026-12-06-guess-farm | queued |
-| sea | fish, crab, whale | 7 Dec 12:30 PM | episodes/2026-12-07-guess-sea | queued |
-| fruits | banana, strawberry, watermelon | 7 Dec 11:30 PM | episodes/2026-12-07-guess-fruits | queued |
-| vehicles | car, airplane, boat | 8 Dec 12:30 PM | episodes/2026-12-08-guess-vehicles | queued |
+| farm | cow, duck, pig | 6 Dec 11:30 PM | episodes/2026-12-06-guess-farm | YouTube scheduled ✅ (playlist Guess What It Is? with Pip) · Instagram queued |
+| sea | fish, crab, whale | 7 Dec 12:30 PM | episodes/2026-12-07-guess-sea | YouTube scheduled ✅ (playlist Guess What It Is? with Pip) · Instagram queued |
+| fruits | banana, strawberry, watermelon | 7 Dec 11:30 PM | episodes/2026-12-07-guess-fruits | YouTube scheduled ✅ (playlist Guess What It Is? with Pip) · Instagram queued |
+| vehicles | car, airplane, boat | 8 Dec 12:30 PM | episodes/2026-12-08-guess-vehicles | YouTube scheduled ✅ (playlist Guess What It Is? with Pip) · Instagram queued |
+
+Note: custom YouTube thumbnails beyond the first need one-time phone verification of the channel (YouTube Studio → Settings → Channel → Feature eligibility).
