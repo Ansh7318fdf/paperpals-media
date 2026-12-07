@@ -1,0 +1,32 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  "This tiny shrimp throws the fastest punch in the animal world.",
+  "Meet the mantis shrimp. Some are only about ten centimeters long.",
+  "It hides two spring-loaded clubs, folded up like a pocket knife.",
+  "When it strikes, that club hits about eighty kilometers an hour.",
+  "In less than three thousandths of a second.",
+  "That's up to ten thousand times the force of gravity.",
+  "It's so fast, the water in front of it boils into tiny bubbles.",
+  "When the bubbles collapse, they hit the prey again. With heat, light, and sound.",
+  "Crab shells crack. Snail shells shatter.",
+  "One even smashed through the glass wall of its aquarium.",
+  "Its club wears out so fast, it grows a new one every few months.",
+  "Would you keep one as a pet?"
+ ],
+ "gaps": [
+  0.4,
+  0.4,
+  0.4,
+  0.35,
+  0.4,
+  0.4,
+  0.35,
+  0.45,
+  0.4,
+  0.45,
+  0.45,
+  1.4
+ ]
+}
