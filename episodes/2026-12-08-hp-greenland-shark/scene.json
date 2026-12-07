@@ -1,0 +1,741 @@
+{
+ "preset": "ink",
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "grain": 0.04,
+ "shots": [
+  {
+   "bg": {
+    "depth": 0.6,
+    "rays": true
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.2,
+    "x": 960,
+    "y": 430
+   },
+   "fadeIn": 0.25,
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 1150,
+     "y": 430,
+     "scale": 0.95,
+     "flip": true,
+     "swim": {
+      "vx": -40
+     },
+     "t0": -1
+    },
+    {
+     "type": "school",
+     "x": 900,
+     "y": 230,
+     "w": 300,
+     "h": 90,
+     "count": 6,
+     "scale": 0.13,
+     "swim": {
+      "vx": 60
+     },
+     "t0": 0.66
+    },
+    {
+     "type": "tag",
+     "text": "BORN BEFORE 1776?",
+     "x": 700,
+     "y": 160,
+     "size": 28,
+     "t0": 1.39
+    },
+    {
+     "type": "caption",
+     "text": "Older than",
+     "x": 960,
+     "y": 650,
+     "size": 52,
+     "t0": 1.93
+    },
+    {
+     "type": "caption",
+     "text": "the *USA*?",
+     "x": 960,
+     "y": 730,
+     "size": 72,
+     "t0": 2.92
+    }
+   ],
+   "start": 0,
+   "end": 4.332
+  },
+  {
+   "bg": {
+    "depth": 0.35,
+    "surface": true
+   },
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 380
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<g opacity=\".95\"><path d=\"M600,140 L620,102 L790,100 L820,140 Z\" fill=\"#eaf6fb\" stroke=\"#14171a\" stroke-width=\"4\"/><path d=\"M610,140 L810,140 L780,176 L630,176 Z\" fill=\"#bfe6f4\" opacity=\".55\"/><path d=\"M850,140 L870,110 L980,108 L1010,140 Z\" fill=\"#eaf6fb\" stroke=\"#14171a\" stroke-width=\"4\"/><path d=\"M860,140 L1000,140 L970,160 L880,160 Z\" fill=\"#bfe6f4\" opacity=\".55\"/><path d=\"M1040,140 L1060,98 L1270,96 L1300,140 Z\" fill=\"#eaf6fb\" stroke=\"#14171a\" stroke-width=\"4\"/><path d=\"M1050,140 L1290,140 L1260,184 L1070,184 Z\" fill=\"#bfe6f4\" opacity=\".55\"/></g>",
+     "t0": 0,
+     "fade": 0.2,
+     "layer": "world"
+    },
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 760,
+     "y": 470,
+     "scale": 0.8,
+     "swim": {
+      "vx": 55
+     },
+     "t0": 0.14
+    },
+    {
+     "type": "caption",
+     "text": "Greenland *shark*",
+     "x": 960,
+     "y": 690,
+     "size": 56,
+     "t0": 0.54
+    },
+    {
+     "type": "pill",
+     "text": "Freezing Arctic waters",
+     "x": 720,
+     "y": 780,
+     "w": 480,
+     "size": 26,
+     "check": true,
+     "t0": 1.76
+    }
+   ],
+   "start": 4.332,
+   "end": 7.447
+  },
+  {
+   "bg": {
+    "depth": 0.45
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08,
+    "x": 960,
+    "y": 420
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(960 300) scale(.9)\"><rect x=\"-260\" y=\"-40\" width=\"520\" height=\"80\" rx=\"10\" fill=\"#f2e35b\" stroke=\"#14171a\" stroke-width=\"5\"/><line x1=\"-240\" y1=\"-40\" x2=\"-240\" y2=\"5\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"-192\" y1=\"-40\" x2=\"-192\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"-144\" y1=\"-40\" x2=\"-144\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"-96\" y1=\"-40\" x2=\"-96\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"-48\" y1=\"-40\" x2=\"-48\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"0\" y1=\"-40\" x2=\"0\" y2=\"5\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"48\" y1=\"-40\" x2=\"48\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"96\" y1=\"-40\" x2=\"96\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"144\" y1=\"-40\" x2=\"144\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"192\" y1=\"-40\" x2=\"192\" y2=\"-10\" stroke=\"#14171a\" stroke-width=\"4\"/><line x1=\"240\" y1=\"-40\" x2=\"240\" y2=\"5\" stroke=\"#14171a\" stroke-width=\"4\"/><text x=\"-240\" y=\"30\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"24\" fill=\"#14171a\">0</text><text x=\"200\" y=\"30\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"24\" fill=\"#14171a\">10 cm</text></g>",
+     "t0": 0.11,
+     "fade": 0.25
+    },
+    {
+     "type": "svg",
+     "markup": "<rect x=\"744\" y=\"264\" width=\"44\" height=\"16\" rx=\"6\" fill=\"#e5383b\" stroke=\"#14171a\" stroke-width=\"3\"/>",
+     "t0": 0.99,
+     "fade": 0.15
+    },
+    {
+     "type": "circle",
+     "x": 766,
+     "y": 272,
+     "rx": 52,
+     "ry": 42,
+     "t0": 1.32
+    },
+    {
+     "type": "bignumber",
+     "from": 0,
+     "to": 1,
+     "prefix": "<",
+     "suffix": " cm",
+     "x": 960,
+     "y": 520,
+     "size": 110,
+     "t0": 0.66,
+     "dur": 0.6
+    },
+    {
+     "type": "caption",
+     "text": "per *year*",
+     "x": 960,
+     "y": 650,
+     "size": 54,
+     "t0": 1.54
+    },
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 1150,
+     "y": 760,
+     "scale": 0.45,
+     "flip": true,
+     "swim": {
+      "vx": -30
+     }
+    }
+   ],
+   "start": 7.447,
+   "end": 10.0
+  },
+  {
+   "bg": {
+    "depth": 0.5,
+    "seabed": "sand"
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 450,
+    "panX": 60
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 760,
+     "y": 270,
+     "scale": 0.6,
+     "swim": {
+      "vx": 22
+     }
+    },
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 640,
+     "y": 400,
+     "scale": 0.5,
+     "swim": {
+      "vx": 160
+     },
+     "t0": 2.0
+    },
+    {
+     "type": "meter",
+     "x": 700,
+     "y": 680,
+     "w": 520,
+     "value": 0.3,
+     "number": 3,
+     "unit": "km/h",
+     "title": "Shark top speed",
+     "sub": "you walk ~5 km/h",
+     "t0": 0.36,
+     "dur": 1.2
+    },
+    {
+     "type": "pill",
+     "text": "Slower than you walk",
+     "x": 720,
+     "y": 150,
+     "w": 480,
+     "size": 26,
+     "tone": "red",
+     "t0": 2.54
+    }
+   ],
+   "start": 10.0,
+   "end": 14.028
+  },
+  {
+   "bg": {
+    "depth": 0.65,
+    "rays": false,
+    "spotlight": {
+     "x": 960,
+     "w": 380
+    }
+   },
+   "camera": {
+    "zoomFrom": 1.25,
+    "zoomTo": 1.05,
+    "x": 960,
+    "y": 430
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 960,
+     "y": 470,
+     "scale": 0.9,
+     "flip": true,
+     "swim": {
+      "vx": -12
+     },
+     "t1": 1.97
+    },
+    {
+     "type": "reticle",
+     "x": 810,
+     "y": 455,
+     "r": 70,
+     "t0": 0.99,
+     "t1": 1.97
+    },
+    {
+     "type": "svg",
+     "markup": "<g><circle cx=\"960\" cy=\"430\" r=\"120\" fill=\"#bfe3dc\" stroke=\"#14171a\" stroke-width=\"8\"/><circle cx=\"960\" cy=\"430\" r=\"62\" fill=\"#8fe3ff\" opacity=\".8\"/><circle cx=\"960\" cy=\"430\" r=\"30\" fill=\"#1a1d1f\"/><circle cx=\"940\" cy=\"410\" r=\"12\" fill=\"#fff\"/></g>",
+     "t0": 1.97,
+     "fade": 0.2
+    },
+    {
+     "type": "caption",
+     "text": "How *old*?",
+     "x": 960,
+     "y": 220,
+     "size": 60,
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "Eye lens dating",
+     "x": 760,
+     "y": 650,
+     "w": 400,
+     "size": 28,
+     "check": true,
+     "t0": 2.96
+    }
+   ],
+   "start": 14.028,
+   "end": 18.372
+  },
+  {
+   "bg": {
+    "depth": 0.7,
+    "rays": false
+   },
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "diver",
+     "x": 1000,
+     "y": 690,
+     "scale": 0.75,
+     "bob": 4
+    },
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 1500,
+     "y": 420,
+     "scale": 1.3,
+     "flip": true,
+     "threat": true,
+     "moveTo": {
+      "x": 980,
+      "y": 420,
+      "dur": 1.4,
+      "t0": 0
+     },
+     "t0": -1
+    },
+    {
+     "type": "bracket",
+     "x1": 700,
+     "y1": 250,
+     "x2": 1240,
+     "y2": 250,
+     "label": "5 m",
+     "t0": 1.76
+    },
+    {
+     "type": "caption",
+     "text": "*5 meters*",
+     "x": 960,
+     "y": 820,
+     "size": 64,
+     "t0": 1.9
+    }
+   ],
+   "start": 18.372,
+   "end": 21.436
+  },
+  {
+   "bg": {
+    "depth": 0.8,
+    "rays": false,
+    "spotlight": {
+     "x": 960,
+     "w": 340
+    }
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.18,
+    "x": 960,
+    "y": 420
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 960,
+     "y": 620,
+     "scale": 0.7,
+     "mode": "silhouette",
+     "swim": {
+      "vx": 10
+     }
+    },
+    {
+     "type": "school",
+     "x": 1100,
+     "y": 760,
+     "w": 260,
+     "h": 60,
+     "count": 5,
+     "scale": 0.12,
+     "swim": {
+      "vx": -40
+     },
+     "flip": true
+    },
+    {
+     "type": "bignumber",
+     "from": 0,
+     "to": 272,
+     "suffix": "+",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "t0": 0.67,
+     "dur": 1.4
+    },
+    {
+     "type": "caption",
+     "text": "years old",
+     "x": 960,
+     "y": 410,
+     "size": 50,
+     "t0": 2.02
+    },
+    {
+     "type": "pill",
+     "text": "Maybe ~400 years",
+     "x": 740,
+     "y": 780,
+     "w": 440,
+     "size": 28,
+     "tone": "red",
+     "t0": 3.23
+    }
+   ],
+   "start": 21.436,
+   "end": 26.373
+  },
+  {
+   "bg": {
+    "depth": 0.7,
+    "rays": false
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 450,
+    "panX": -60
+   },
+   "elements": [
+    {
+     "type": "factstack",
+     "x": 720,
+     "y": 560,
+     "w": 500,
+     "size": 26,
+     "gap": 80,
+     "items": [
+      {
+       "text": "Bowhead whale: ~211 yrs",
+       "t0": 0.82
+      },
+      {
+       "text": "Greenland shark: 272+",
+       "t0": 1.78,
+       "tone": "red"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "RECORD",
+     "x": 960,
+     "y": 260,
+     "size": 52,
+     "color": "#f2e35b",
+     "t0": 0.27
+    },
+    {
+     "type": "caption",
+     "text": "with a *backbone*",
+     "x": 960,
+     "y": 420,
+     "size": 50,
+     "t0": 1.23
+    },
+    {
+     "type": "creature",
+     "kind": "whale",
+     "x": 1350,
+     "y": 830,
+     "scale": 0.45,
+     "flip": true,
+     "swim": {
+      "vx": -80
+     },
+     "t0": 0.82
+    }
+   ],
+   "start": 26.373,
+   "end": 29.507
+  },
+  {
+   "bg": {
+    "depth": 0.75,
+    "rays": false
+   },
+   "camera": {
+    "zoomFrom": 1.12,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<g><line x1=\"720\" y1=\"440\" x2=\"1200\" y2=\"440\" stroke=\"#eef2f3\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"720\" y1=\"420\" x2=\"720\" y2=\"460\" stroke=\"#eef2f3\" stroke-width=\"6\"/><text x=\"720\" y=\"500\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#eef2f3\" text-anchor=\"middle\">0</text><line x1=\"840\" y1=\"420\" x2=\"840\" y2=\"460\" stroke=\"#eef2f3\" stroke-width=\"6\"/><text x=\"840\" y=\"500\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#eef2f3\" text-anchor=\"middle\">100</text><line x1=\"960\" y1=\"420\" x2=\"960\" y2=\"460\" stroke=\"#eef2f3\" stroke-width=\"6\"/><text x=\"960\" y=\"500\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#eef2f3\" text-anchor=\"middle\">200</text><line x1=\"1080\" y1=\"420\" x2=\"1080\" y2=\"460\" stroke=\"#eef2f3\" stroke-width=\"6\"/><text x=\"1080\" y=\"500\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#eef2f3\" text-anchor=\"middle\">300</text><line x1=\"1200\" y1=\"420\" x2=\"1200\" y2=\"460\" stroke=\"#eef2f3\" stroke-width=\"6\"/><text x=\"1200\" y=\"500\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"26\" fill=\"#eef2f3\" text-anchor=\"middle\">400</text><text x=\"960\" y=\"380\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"28\" fill=\"#bfe6f4\" text-anchor=\"middle\">AGE (YEARS)</text></g>",
+     "t0": 0.17,
+     "fade": 0.25
+    },
+    {
+     "type": "svg",
+     "markup": "<g><circle cx=\"900\" cy=\"440\" r=\"20\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"5\"/><text x=\"900\" y=\"580\" font-family=\"Poppins\" font-weight=\"800\" font-size=\"30\" fill=\"#f5a623\" text-anchor=\"middle\">~150</text></g>",
+     "t0": 2.34,
+     "fade": 0.15
+    },
+    {
+     "type": "circle",
+     "x": 900,
+     "y": 440,
+     "rx": 50,
+     "ry": 50,
+     "t0": 2.61
+    },
+    {
+     "type": "caption",
+     "text": "first *babies*",
+     "x": 960,
+     "y": 230,
+     "size": 56,
+     "t0": 1.17
+    },
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 700,
+     "y": 720,
+     "scale": 0.45,
+     "swim": {
+      "vx": 50
+     },
+     "t0": 0.67
+    }
+   ],
+   "start": 29.507,
+   "end": 33.253
+  },
+  {
+   "bg": {
+    "depth": 0.55,
+    "surface": true
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.15,
+    "x": 960,
+    "y": 380
+   },
+   "elements": [
+    {
+     "type": "svg",
+     "markup": "<g transform=\"translate(960 250) rotate(-14)\"><path d=\"M-250,0 L250,0 L220,70 L-230,70 Z\" fill=\"#1d2228\" stroke=\"#14171a\" stroke-width=\"5\"/><rect x=\"-250\" y=\"-6\" width=\"500\" height=\"10\" fill=\"#eef2f3\"/><rect x=\"-200\" y=\"-40\" width=\"390\" height=\"36\" fill=\"#eef2f3\" stroke=\"#14171a\" stroke-width=\"4\"/><rect x=\"-150\" y=\"-110\" width=\"38\" height=\"72\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"4\"/><rect x=\"-150\" y=\"-110\" width=\"38\" height=\"16\" fill=\"#14171a\"/><rect x=\"-60\" y=\"-110\" width=\"38\" height=\"72\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"4\"/><rect x=\"-60\" y=\"-110\" width=\"38\" height=\"16\" fill=\"#14171a\"/><rect x=\"30\" y=\"-110\" width=\"38\" height=\"72\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"4\"/><rect x=\"30\" y=\"-110\" width=\"38\" height=\"16\" fill=\"#14171a\"/><rect x=\"120\" y=\"-110\" width=\"38\" height=\"72\" fill=\"#f5a623\" stroke=\"#14171a\" stroke-width=\"4\"/><rect x=\"120\" y=\"-110\" width=\"38\" height=\"16\" fill=\"#14171a\"/></g>",
+     "t0": 0,
+     "fade": 0.25,
+     "layer": "world"
+    },
+    {
+     "type": "tag",
+     "text": "1912",
+     "x": 700,
+     "y": 120,
+     "size": 34,
+     "t0": 0.98
+    },
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 1200,
+     "y": 600,
+     "scale": 0.85,
+     "flip": true,
+     "swim": {
+      "vx": -70
+     },
+     "t0": 0.33
+    },
+    {
+     "type": "pill",
+     "text": "Already adults",
+     "x": 760,
+     "y": 790,
+     "w": 400,
+     "size": 28,
+     "check": true,
+     "t0": 2.45
+    }
+   ],
+   "start": 33.253,
+   "end": 36.915
+  },
+  {
+   "bg": {
+    "depth": 1,
+    "rays": false,
+    "spotlight": {
+     "x": 960,
+     "w": 360
+    }
+   },
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.2,
+    "x": 960,
+    "y": 450
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "sharkFront",
+     "mode": "silhouette",
+     "x": 960,
+     "y": 450,
+     "threat": true,
+     "approach": {
+      "from": 0.15,
+      "to": 0.95,
+      "dur": 2.0,
+      "t0": 0
+     }
+    },
+    {
+     "type": "school",
+     "x": 960,
+     "y": 220,
+     "w": 400,
+     "h": 80,
+     "count": 6,
+     "scale": 0.12,
+     "swim": {
+      "vx": 70
+     },
+     "mode": "silhouette",
+     "t0": 0.45
+    },
+    {
+     "type": "caption",
+     "text": "right *now*",
+     "x": 960,
+     "y": 760,
+     "size": 64,
+     "t0": 1.36
+    }
+   ],
+   "start": 36.915,
+   "end": 39.625
+  },
+  {
+   "bg": {
+    "depth": 0.9,
+    "rays": false,
+    "spotlight": {
+     "x": 960,
+     "w": 340
+    }
+   },
+   "fadeOut": 0.7,
+   "camera": {
+    "zoomFrom": 1.15,
+    "zoomTo": 1,
+    "x": 960,
+    "y": 480
+   },
+   "elements": [
+    {
+     "type": "creature",
+     "kind": "gshark",
+     "bob": 6,
+     "x": 1150,
+     "y": 520,
+     "scale": 0.8,
+     "flip": true,
+     "swim": {
+      "vx": -40
+     },
+     "t0": -1
+    },
+    {
+     "type": "school",
+     "x": 900,
+     "y": 760,
+     "w": 300,
+     "h": 60,
+     "count": 5,
+     "scale": 0.13,
+     "swim": {
+      "vx": 40
+     },
+     "t0": 0.65
+    },
+    {
+     "type": "caption",
+     "text": "Live *400 years*?",
+     "x": 960,
+     "y": 280,
+     "size": 56,
+     "t0": 0.22
+    }
+   ],
+   "start": 39.625,
+   "end": 43.599
+  }
+ ]
+}

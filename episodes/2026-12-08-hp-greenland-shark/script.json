@@ -1,0 +1,32 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  "This shark may have been born before the United States even existed.",
+  "Meet the Greenland shark, from the freezing Arctic.",
+  "It grows less than one centimeter a year.",
+  "It cruises under three kilometers an hour. Slower than you walk.",
+  "So how old can it get? Scientists checked the lenses of its eyes.",
+  "The biggest one they studied was five meters long.",
+  "Its age? At least two hundred and seventy years. Maybe close to four hundred.",
+  "That makes it the longest-living animal with a backbone.",
+  "And it doesn't have babies until it's about a hundred and fifty.",
+  "Some of these sharks were already adults when the Titanic sank.",
+  "And they could still be swimming down there right now.",
+  "Would you want to live for four hundred years?"
+ ],
+ "gaps": [
+  0.4,
+  0.4,
+  0.35,
+  0.4,
+  0.4,
+  0.35,
+  0.45,
+  0.4,
+  0.4,
+  0.4,
+  0.45,
+  1.4
+ ]
+}
