@@ -5,3 +5,5 @@
 | 001 | 2026-12-06 | Deepest point in the ocean | Why You'd Never Survive the Deepest Ocean 🌊 #shorts | 6 Dec 11:30 PM | YouTube scheduled (a_vsXx56FJw) · Instagram posted 6 Dec · TikTok posted |
 | 002 | 2026-12-06 | Sperm whale, loudest animal | The Loudest Animal on Earth Isn't What You Think 🐋 #shorts | 7 Dec 6:30 AM | YouTube scheduled (JBuXgswdVpE) · Instagram posted |
 | 003 | 2026-12-06 | Immortal jellyfish | This Jellyfish Might Never Die of Old Age 🪼 #shorts | 7 Dec 11:30 PM | YouTube scheduled (ML1Qth1LX24) · Instagram posted |
+| 004 | 2026-12-07 | Greenland shark, longest-living vertebrate | This Shark Could Be Older Than the United States 🦈 #shorts | 8 Dec 6:30 AM | YouTube scheduled (f5wWDCL_l04) · Instagram posted 7 Dec (18120340118033592) |
+| 005 | 2026-12-07 | Mantis shrimp punch | The Fastest Punch in the Animal Kingdom 🦐 #shorts | 8 Dec 11:30 PM | YouTube scheduled (wX6nT7Y9vdQ) · Instagram posted 7 Dec (17911373481599421) |
