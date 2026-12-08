@@ -1,0 +1,20 @@
+{
+ "episode": "2026-12-08-zd-chainmail-shark",
+ "format": "Hidden Planet 3D what-if (zach-d-films)",
+ "items": [
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "published",
+   "url": "https://youtube.com/shorts/ea93lX0KKO4",
+   "via": "YouTube Studio (Chrome), Windsor daily limit reached",
+   "thumbnail": "custom"
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18047478359650260"
+  }
+ ]
+}
