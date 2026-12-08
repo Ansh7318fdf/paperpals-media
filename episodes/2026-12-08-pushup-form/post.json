@@ -1,0 +1,19 @@
+{
+ "episode": "2026-12-08-pushup-form",
+ "format": "Test: gym animation",
+ "items": [
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "published",
+   "video_id": "Yv0XkFVgUhI",
+   "thumbnail": "custom (Studio)"
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18159069397535467"
+  }
+ ]
+}

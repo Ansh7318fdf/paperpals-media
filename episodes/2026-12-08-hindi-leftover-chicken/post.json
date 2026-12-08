@@ -1,0 +1,19 @@
+{
+ "episode": "2026-12-08-hindi-leftover-chicken",
+ "format": "Test: Hindi science",
+ "items": [
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "published",
+   "via": "YouTube Studio (Chrome) - Windsor daily limit reached",
+   "thumbnail": "custom (Studio)"
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18114093257351565"
+  }
+ ]
+}
