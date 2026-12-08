@@ -14,20 +14,24 @@ KIT=$HOME/.cache/zach-d-films-kit
 { [ -f "$KIT/env.sh" ] && [ -d "$KIT/models" ]; } || bash "$SKILL_DIR/setup/setup.sh" "$KIT" --voice
 . "$KIT/env.sh"
 P=/home/claude/zd-<slug>; cp -R "$SKILL_DIR/engine" $P && ln -s "$KIT/node_modules" $P/node_modules
-cp studio/zd/overlay/src/*.js $P/src/      # our additions: ocean.js (seaStage, shark, bubbles), 'diver' outfit, extra materials
+cp studio/zd/overlay2/{main.js,human.js,materials.js,city.js,ocean.js} $P/src/ && cp studio/zd/overlay2/{index.html,render.mjs} $P/
+# PRO ENGINE (8 Dec): 900x1600 render, cinematic grade (teal/orange, contrast, chromatic aberration, vignette), zoom-punch + white flash
+# on every cut, uppercase pop-in captions with *keyword* highlights in yellow, CALLOUTS overlay (export const CALLOUTS =
+# [[t0, t1, 'text' or (localT)=>'text', x%, y%, 'big|red|green|white|ghost']]; use counters for numbers), 'casual' and 'diver' outfits,
+# city.js (tower, city, penny, pen, leaf, sidewalk), ocean.js (seaStage, shark, bubbles).
 ```
 No GPU in the cloud: about 1.2 s per frame (about 20 min for a 32 s short). Check stills before rendering.
 
 ## Steps
-1. **Topic:** pick a "what if / could X stop Y / would you survive" question with a real, checked answer, ideally ocean or nature
-   (Hidden Planet). Examples: "Could you outswim a shark?", "What if you fell into the Mariana Trench?", "Could a
+1. **Topic:** ANY interesting science / "what if" / myth question (Ansh, 8 Dec: "we can create anything"), with a real, checked answer.
+   Every video must be on a DIFFERENT subject from the previous ones (check HP_LOG.md): rotate physics, space, body, animals, ocean, history, tech. Examples: "Could you outswim a shark?", "What if you fell into the Mariana Trench?", "Could a
    swordfish stab through a boat?", "Would a bulletproof vest stop an orca bite?". Research every number with 2+ reliable sources.
 2. **Script:** 75-90 words, 8 sentences: hook question, "Some people think…", "But…", 2-3 building facts, mechanism, payoff.
    Spell numbers as words for the voice ("one point eight tonnes"), then fix the captions to digits ("1.8 tonnes").
 3. **Voice:** `"$PY" "$SKILL_DIR/tools/tts_kokoro.py" am_michael 1.06` then `bash <repo>/studio/zd/master_voice.sh`.
 4. **Captions:** `"$PY" "$SKILL_DIR/tools/words.py" audio/vo.wav script.json` then `python3 captions.py audio/vo.words.json`;
    paste into src/shots.js and regroup into punchy 1-3 word captions. One FADE dip on the "But".
-5. **Shots:** 8 shots of 2.5-5 s, cut on caption beats. Start from `studio/zd/examples/shark-chainmail/shots.js`
+5. **Shots:** 8 shots of 2.5-5 s, cut on caption beats. Best reference: `episodes/2026-12-08-zd-penny-empire-state/src/shots.js` (pro engine, callouts). Also `studio/zd/examples/shark-chainmail/shots.js`
    (underwater) or the skill's own examples (land). `update(t)` must depend only on t. Keep faces and key props out of the
    caption band and away from the edges. Every shot moves the camera; impacts get shake, sparks or the ripple.
 6. **Stills:** `node render.mjs stills a,b,c stills`, look at every shot, fix it, then
@@ -39,3 +43,9 @@ No GPU in the cloud: about 1.2 s per frame (about 20 min for a 32 s short). Chec
    and the HIDDEN PLANET chip. Make sure it isn't the first frame of the video.
 9. **Publish:** follow the Hidden Planet GUIDE publishing section (Instagram immediately, YouTube via Windsor, which allows
    **1 YouTube upload a day**). Category 28, not made for kids, US English metadata with sources in the description.
+
+## Quality bar (Ansh: "make it professional, not flat")
+- The main object must be BIG and clearly visible in every shot (scale props up, e.g. penny(90) for falling shots); check it is not hidden inside buildings or offscreen.
+- Every shot: camera movement + at least one event (callout pop, impact, ripple, sparks, streak). 3-5 callouts per video with counters for numbers.
+- A music track (use the penny `sfx.py`: 112 BPM beat, drops out on the "But" twist, riser, impacts, whoosh on cuts, tick sounds on counters).
+- Thumbnail from a CLEAN still: temporarily empty CAPTIONS/CALLOUTS, render the still, restore, then add text with PIL.
