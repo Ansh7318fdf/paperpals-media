@@ -5,10 +5,14 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending",
+   "status": "published",
    "slot": "2026-12-09T13:35:00+05:30",
    "note": "Windsor daily limit reached 8 Dec and Chrome offline; upload via Windsor after the 1:30 PM IST reset",
-   "title": "Could a Penny From the Empire State Building Kill You? 🪙 #shorts"
+   "title": "Could a Penny From the Empire State Building Kill You? 🪙 #shorts",
+   "video_id": "WiDk3UPdD20",
+   "via": "Windsor",
+   "published_at": "2026-12-09T13:36+05:30",
+   "thumbnail": "auto (Chrome offline; custom cover pending)"
   },
   {
    "id": "ig",
