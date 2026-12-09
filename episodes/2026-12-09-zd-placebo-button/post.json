@@ -2,7 +2,7 @@
  "episode": "2026-12-09-zd-placebo-button",
  "format": "Hidden Planet reference-style 3D short (flat toon characters in a lit 3D world)",
  "items": [
-  {"id": "ig", "platform": "instagram", "status": "pending"},
-  {"id": "yt", "platform": "youtube", "status": "pending", "title": "The Crosswalk Button Is Fake 🚦 #shorts"}
+  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "18044444069893986", "posted_at": "2026-12-09T15:56+05:30", "via": "Windsor", "note": "caption had a wrong NYT headline; corrected sources posted as comment 18105653939434482"},
+  {"id": "yt", "platform": "youtube", "status": "scheduled_retry", "title": "The Crosswalk Button Is Fake 🚦 #shorts", "retry_at": "2026-12-10T13:40:00+05:30", "error": "Windsor daily YouTube upload limit (used by zd-002 today); Chrome offline"}
  ]
 }
