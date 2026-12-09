@@ -9,3 +9,5 @@
 | 005 | 2026-12-07 | Mantis shrimp punch | The Fastest Punch in the Animal Kingdom 🦐 #shorts | 8 Dec 11:30 PM | YouTube scheduled (wX6nT7Y9vdQ) · Instagram posted 7 Dec (17911373481599421) |
 | zd-001 | 2026-12-08 | Chain mail vs great white bite (3D what-if) | Could Chain Mail Stop a Great White Shark Bite? 🦈 #shorts | 8 Dec | YouTube public (Studio) · Instagram posted |
 | zd-002 | 2026-12-08 | Penny from the Empire State Building (3D what-if, pro engine) | Could a Penny From the Empire State Building Kill You? 🪙 #shorts | YT 9 Dec 1:35 PM | Instagram posted |
+| zd-003 | 2026-12-09 | Lightning hitting your car: tires myth vs metal shell (3D what-if, pro engine) | Are You Safe If Lightning Hits Your Car? ⚡ #shorts | YT suggested 10 Dec 6:30 AM | Instagram posted 9 Dec (18124399724079597) · YouTube pending_studio (Windsor daily limit) |
+| zd-004 | 2026-12-09 | Falling through a hole through the Earth + Kola borehole (3D what-if, pro engine) | What If You Jumped Into a Hole Through the Earth? 🌍 #shorts | YT suggested 9 Dec 11:30 PM | Instagram posted 9 Dec (18146177830719625) · YouTube pending_studio (Windsor daily limit) |

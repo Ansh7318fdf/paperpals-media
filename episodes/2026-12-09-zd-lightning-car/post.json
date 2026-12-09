@@ -5,8 +5,11 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending",
-   "title": "Are You Safe If Lightning Hits Your Car? ⚡ #shorts"
+   "status": "pending_studio",
+   "title": "Are You Safe If Lightning Hits Your Car? ⚡ #shorts",
+   "slot": "2026-12-10T06:30:00+05:30",
+   "error": "Windsor: daily YouTube upload limit reached (1 a day, already used today by zd-002; resets at midnight Pacific = 1:30 PM IST)",
+   "note": "upload in YouTube Studio (category Science & Technology, not made for kids, title/description/tags in metadata.md)"
   },
   {
    "id": "ig",

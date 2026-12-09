@@ -2,7 +2,22 @@
  "episode": "2026-12-09-zd-hole-through-earth",
  "format": "Hidden Planet 3D what-if (zach-d-films, pro engine)",
  "items": [
-  {"id": "yt", "platform": "youtube", "status": "pending", "title": "What If You Jumped Into a Hole Through the Earth? 🌍 #shorts"},
-  {"id": "ig", "platform": "instagram", "status": "pending"}
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_studio",
+   "title": "What If You Jumped Into a Hole Through the Earth? 🌍 #shorts",
+   "slot": "2026-12-09T23:30:00+05:30",
+   "error": "Windsor: daily YouTube upload limit reached (1 a day, already used today by zd-002; resets at midnight Pacific = 1:30 PM IST)",
+   "note": "upload in YouTube Studio (category Science & Technology, not made for kids, title/description/tags in metadata.md)"
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18146177830719625",
+   "posted_at": "2026-12-09T15:10+05:30",
+   "via": "Windsor"
+  }
  ]
 }
