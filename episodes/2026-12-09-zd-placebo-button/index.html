@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>zach-d-films</title>
+<style>
+  @font-face { font-family: 'Cap'; src: url('node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2') format('woff2'); font-weight: 700; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 900px; height: 1600px; }
+  canvas { display: block; }
+  #cap {
+    position: absolute; left: 0; right: 0; top: 1060px; text-align: center; transform-origin: 50% 50%;
+    font: 800 64px/1.1 'Cap', sans-serif; color: #fff; letter-spacing: -0.3px; -webkit-text-stroke: 7px #0b0b0d; paint-order: stroke fill;
+    text-shadow: 0 0 2px rgba(0,0,0,.55), 0 3px 10px rgba(0,0,0,.55), 0 0 22px rgba(0,0,0,.25);
+    
+  }
+  #cap .hl { color: #ffd83a; }
+  .call { position: absolute; white-space: nowrap; font: 700 44px/1 'Cap', sans-serif; color: #111; background: #ffd83a; padding: 14px 26px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+  .call.red { background: #ff3b3b; color: #fff; } .call.green { background: #39e27a; color: #0b1a10; } .call.white { background: #fff; color: #111; }
+  .call.big { font-size: 78px; padding: 18px 34px; } .call.ghost { background: transparent; box-shadow: none; color: #fff; text-shadow: 0 4px 16px rgba(0,0,0,.6); font-size: 54px; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+  #fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+  #hud { position: fixed; left: 910px; top: 10px; color: #aaa; font: 13px monospace; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"><div id="call"></div><div id="flash"></div><div id="fade"></div><div id="cap"></div></div>
+<div id="hud"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
