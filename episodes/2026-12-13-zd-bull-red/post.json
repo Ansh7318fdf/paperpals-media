@@ -2,7 +2,21 @@
  "episode": "2026-12-13-zd-bull-red",
  "format": "Hidden Planet 3D what-if (zach-d-films, pro engine)",
  "items": [
-  {"id": "yt", "platform": "youtube", "status": "pending", "title": "Does Red Really Make a Bull Charge? 🐂 #shorts"},
-  {"id": "ig", "platform": "instagram", "status": "pending"}
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_studio",
+   "title": "Does Red Really Make a Bull Charge? 🐂 #shorts",
+   "slot": "2026-12-15T06:30:00+05:30",
+   "note": "Windsor allows 1 YouTube upload a day (used today by zd-008 lava). Upload in YouTube Studio (category Science & Technology, not made for kids, title/description/tags in metadata.md), or upload via Windsor on a later day."
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18174330628479762",
+   "posted_at": "2026-12-13T15:12+05:30",
+   "via": "Windsor"
+  }
  ]
 }

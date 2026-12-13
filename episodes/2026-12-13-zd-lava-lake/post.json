@@ -5,8 +5,12 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending",
-   "title": "Would You Sink If You Fell Into Lava? 🌋 #shorts"
+   "status": "scheduled",
+   "video_id": "zaaPHy1OjzY",
+   "title": "Would You Sink If You Fell Into Lava? 🌋 #shorts",
+   "slot": "2026-12-14T23:30:00+05:30",
+   "uploaded_at": "2026-12-13T15:12+05:30",
+   "via": "Windsor"
   },
   {
    "id": "ig",
