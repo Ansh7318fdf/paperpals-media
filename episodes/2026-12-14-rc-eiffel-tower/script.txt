@@ -1,0 +1,15 @@
+[hook] He sold the Eiffel Tower. And he didn't even own it.
+[paris] In 1925, Paris thought the tower was rusty, ugly, and way too expensive to fix.
+[letters] So a con man named Victor Lustig printed fake government letters,
+[hotel] rented a suite in the fanciest hotel in Paris,
+[dealers] and invited six scrap metal dealers to a secret meeting.
+[scrap] "The government is selling the tower for scrap," he told them.
+[tons] "Seven thousand three hundred tons of iron. But keep it quiet."
+[poisson] One dealer, André Poisson, wanted it badly.
+[sus] But he got suspicious.
+[genius] So Lustig did something genius. He asked for a bribe.
+[yousee] You see, Poisson figured only a real government official would be greedy enough to ask for a bribe.
+[paid] So he paid. The full price, plus the bribe.
+[left] Days later, Lustig left Paris with a suitcase full of cash.
+[police] And Poisson? He was too embarrassed to tell the police.
+[back] So a few months later, Lustig came back, and sold the Eiffel Tower again.
