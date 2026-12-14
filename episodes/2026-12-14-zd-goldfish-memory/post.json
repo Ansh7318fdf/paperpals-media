@@ -2,7 +2,21 @@
  "episode": "2026-12-14-zd-goldfish-memory",
  "format": "Hidden Planet 3D what-if (zach-d-films, pro engine)",
  "items": [
-  {"id": "yt", "platform": "youtube", "status": "pending", "title": "Do Goldfish Really Have a 3-Second Memory? 🐠 #shorts"},
-  {"id": "ig", "platform": "instagram", "status": "pending"}
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_studio",
+   "title": "Do Goldfish Really Have a 3-Second Memory? 🐠 #shorts",
+   "slot": "2026-12-16T06:30:00+05:30",
+   "note": "Windsor refused: daily YouTube upload limit reached (1 a day; today's was used by rc-001 at 2:16 PM IST). Upload in YouTube Studio (category Science & Technology, not made for kids, title/description/tags in metadata.md), or via Windsor on a later day (limit resets 1:30 PM IST)."
+  },
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18106193960416965",
+   "posted_at": "2026-12-14T15:21+05:30",
+   "via": "Windsor"
+  }
  ]
 }

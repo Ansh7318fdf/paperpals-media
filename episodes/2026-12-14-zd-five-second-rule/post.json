@@ -5,8 +5,10 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending",
-   "title": "Is the 5-Second Rule Real? 🍉🦠 #shorts"
+   "status": "pending_studio",
+   "title": "Is the 5-Second Rule Real? 🍉🦠 #shorts",
+   "slot": "2026-12-15T23:30:00+05:30",
+   "note": "Windsor refused: daily YouTube upload limit reached (1 a day; today's was used by rc-001 at 2:16 PM IST). Upload in YouTube Studio (category Science & Technology, not made for kids, title/description/tags in metadata.md), or via Windsor on a later day (limit resets 1:30 PM IST)."
   },
   {
    "id": "ig",
