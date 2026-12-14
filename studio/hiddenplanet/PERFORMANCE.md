@@ -5,8 +5,8 @@ Channel totals: Instagram 11 followers, 19 posts · YouTube 13 subscribers, 8,75
 ## Instagram reels
 | Posted (IST) | Topic | Format | Hook (first line) | Length | Views | Reach | Avg watch | Skip rate (<3 s) | Likes | Shares | Saves | Comments |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 6 Dec 11:16 AM | Tickle yourself | Why (brain) | Try to tickle yourself right now | ~30 s | 1,573 | 1,240 | 12.3 s | 31 % | 25 | 1 | 1 | 1 |
-| 6 Dec 11:18 AM | Deepest ocean | Ocean (KazChart) | Would you sink to the bottom of the ocean? | ~40 s | 72 | 64 | 11.2 s | 46 % | 1 | 0 | 0 | 0 |
+| 6 Dec 11:18 AM | Tickle yourself | Why (brain) | Try to tickle yourself right now | ~30 s | 1,573 | 1,240 | 12.3 s | 31 % | 25 | 1 | 1 | 1 |
+| 6 Dec 11:16 AM | Deepest ocean | Ocean (KazChart) | Would you sink to the bottom of the ocean? | ~40 s | 72 | 64 | 11.2 s | 46 % | 1 | 0 | 0 | 0 |
 | 6 Dec 5:37 PM | Sperm whale | Ocean (KazChart) | The loudest animal on Earth isn't a lion | ~40 s | 157 | 118 | 15.0 s | 39 % | 7 | 0 | 0 | 0 |
 | 6 Dec 5:48 PM | Immortal jellyfish | Ocean (KazChart) | This tiny jellyfish might never die | ~40 s | 3 | 2 | 1.9 s | 67 % | 1 | 0 | 0 | 0 |
 | 7 Dec 2:39 PM | Greenland shark | Ocean (KazChart) | This shark could be older than the US | ~40 s | 137 | 109 | 15.0 s | 42 % | 1 | 0 | 0 | 0 |
@@ -24,6 +24,7 @@ Channel totals: Instagram 11 followers, 19 posts · YouTube 13 subscribers, 8,75
 | 14 Dec 2:15 PM | Eiffel Tower con | Real Story (ricks-clips) | He sold the Eiffel Tower | 52.7 s | 153 | 125 | 16.5 s | 43 % | 1 | 0 | 0 | 0 |
 | 14 Dec 2:53 PM | Five-second rule | Myth (3D) | Is the 5-second rule real? | ~35 s | 1,470 | 1,053 | 16.9 s | 28 % | 7 | 2 | 0 | 0 |
 | 14 Dec 3:20 PM | Goldfish memory | Myth (3D) | Do goldfish really have a 3-second memory? | ~35 s | 189 | 156 | 9.4 s | 49 % | 2 | 0 | 0 | 0 |
+| 15 Dec 10:47 AM | Everyone jumps at once | What If (ricks-clips) | What if everyone on Earth jumped at the exact same time? | 23.8 s | new | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days, still filling in)
 | Video | Topic | Views | Avg view % | Avg view duration | Likes | Subs gained |

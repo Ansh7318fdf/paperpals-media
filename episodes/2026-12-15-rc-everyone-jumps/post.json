@@ -1,0 +1,14 @@
+{
+ "episode": "2026-12-15-rc-everyone-jumps",
+ "format": "ricks-clips (Lite light), What If: downtown kit crowd + space set (Earth, Sun, seesaw, atom) + downstairs room",
+ "voice": "Kokoro am_michael 1.2 (free). An ElevenLabs Alex take was generated (370 free credits) but its download host is blocked in the cloud sandbox.",
+ "length_s": 23.77,
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/cdfdd7424ce500c62389ce23ec55c58171ad8d8c/episodes/2026-12-15-rc-everyone-jumps/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/cdfdd7424ce500c62389ce23ec55c58171ad8d8c/episodes/2026-12-15-rc-everyone-jumps/cover.jpg",
+ "items": [
+  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "18081927605462679", "posted_at": "2026-12-15T10:47+05:30", "via": "Windsor"},
+  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "What If Everyone on Earth Jumped at Once? 🌍 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+   "tried_at": "2026-12-15T10:48+05:30", "error": "Windsor daily YouTube upload limit reached (1 a day, 0 left; resets at midnight Pacific = 1:30 PM IST). Upload first in the next run.",
+   "description_and_tags": "see metadata.md"}
+ ]
+}
