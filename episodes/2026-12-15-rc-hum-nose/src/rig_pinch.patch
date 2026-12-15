@@ -1,0 +1,25 @@
+--- /root/.claude/skills/synced/7fbf912e-d514-4315-a0c0-7d239dc57ab4_2dbfc1c0-5f0d-4fdc-afea-9c2d2b4f8996/ricks-clips/code/src/engine/chars/rig.tsx	2026-12-15 16:20:28.662758408 +0530
++++ src/engine/chars/rig.tsx	2026-12-15 16:33:33.708230379 +0530
+@@ -8,7 +8,7 @@
+ 
+ type V3 = [number, number, number];
+ export type ActName = 'idle' | 'walk' | 'talk' | 'push' | 'point' | 'cross' | 'flex' | 'shrug' | 'slump' | 'bounce' | 'cheer' | 'tired' | 'tiredWalk'
+-  | 'wink' | 'lookSide' | 'think' | 'present' | 'proud' | 'eureka' | 'pull' | 'wave';
++  | 'wink' | 'lookSide' | 'think' | 'present' | 'proud' | 'eureka' | 'pull' | 'wave' | 'pinch';
+ export type PersonP = {
+   who: Who; p: V3; act?: ActName; expr?: Expr;
+   from?: {act: ActName; expr?: Expr}; k?: number;     // cross-fade from a previous action (k: 0 = from, 1 = act)
+@@ -216,6 +216,13 @@
+     p.hd = 0.09 + 0.025 * Math.sin(c.f * 0.15); p.look = 0.7; p.lookY = 0.012; p.turn = 0.12;
+     return p;
+   },
++  /** pinch the nose shut: right fist up at the nose (face centre, a little below the head centre), left hand relaxed */
++  pinch: (c) => {
++    const p = idle(c), e = sm(c.lf / 6);
++    p.aR = blendArm(p.aR, armIK(0.06, SK.NECK + SK.HC - SK.RY * 0.97, 1), e); p.hR = 'fist';
++    p.hd = 0.03 * Math.sin(c.f * 0.2); p.turn = 0.05;
++    return p;
++  },
+   present: (c) => {
+     const p = idle(c), e = backOut(c.lf / 9), w = Math.sin(c.f * 0.18 + c.s);
+     p.aL = blendArm(p.aL, [1.05 + 0.08 * w, 0.5, 0.2], e); p.aR = blendArm(p.aR, [1.05 - 0.08 * w, 0.5, 0.2], e); p.hL = p.hR = 'open';
