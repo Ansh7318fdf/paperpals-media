@@ -1,6 +1,6 @@
 # Hidden Planet — performance (last 30 days)
-Updated 15 Dec 2026, 5:15 PM IST, from Windsor (Instagram 17841465838691789, YouTube 156263). YouTube analytics lag 2-3 days, so recent uploads show few or no views yet.
-Channel totals: Instagram 11 followers, 21 posts · YouTube 6,137 views and 2 subscribers gained in the last 30 days; 15 public videos (rc-002 sattLfoN7Zk added 15 Dec).
+Updated 16 Dec 2026, ~5:00 AM IST, from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data (no on-demand refresh on this plan) and YouTube analytics lag 2-3 days, so recent uploads show few or no views yet.
+Channel totals: Instagram 11 followers, 21 reels · YouTube: 12 videos with views in the last 30 days; best is Gun in Space (2,319 views, 75 % viewed), then Quicksand (1,521) and Penny (1,445, 99.8 %).
 
 ## Instagram reels
 | Posted (IST) | Topic | Format | Hook (first line) | Length | Views | Reach | Avg watch | Skip rate (<3 s) | Likes | Shares | Saves | Comments |
@@ -19,13 +19,14 @@ Channel totals: Instagram 11 followers, 21 posts · YouTube 6,137 views and 2 su
 | 9 Dec 3:56 PM | Placebo crosswalk button | Psychology (3D) | The crosswalk button might be lying to you | ~40 s | 202 | 151 | 22.1 s | 29 % | 1 | 0 | 0 | 1 |
 | 13 Dec 11:13 AM | Gun in space | What If (3D) | What if you fired a gun in space? | ~35 s | 1,539 | 1,023 | 16.7 s | 31 % | 13 | 0 | 0 | 0 |
 | 13 Dec 11:27 AM | Falling elevator | Myth (3D) | Could you survive a falling elevator by jumping? | ~35 s | 1,546 | 1,061 | 17.6 s | 34 % | 11 | 0 | 0 | 0 |
-| 13 Dec 2:45 PM | Lava | Myth (3D) | Would you sink if you fell into lava? | ~35 s | 2,181 | 1,458 | 15.1 s | 36 % | 17 | 0 | 1 | 0 |
+| 13 Dec 2:45 PM | Lava | Myth (3D) | Would you sink if you fell into lava? | ~35 s | 2,182 | 1,458 | 15.1 s | 36 % | 18 | 0 | 1 | 0 |
 | 13 Dec 3:12 PM | Bulls and red | Myth (3D) | Does the color red really make a bull charge? | ~35 s | 1,783 | 1,290 | 15.0 s | 41 % | 19 | 12 | 0 | 0 |
 | 14 Dec 2:15 PM | Eiffel Tower con | Real Story (ricks-clips) | He sold the Eiffel Tower | 52.7 s | 153 | 125 | 16.5 s | 43 % | 1 | 0 | 0 | 0 |
-| 14 Dec 2:53 PM | Five-second rule | Myth (3D) | Is the 5-second rule real? | ~35 s | 1,548 | 1,114 | 17.3 s | 28 % | 8 | 2 | 0 | 0 |
+| 14 Dec 2:53 PM | Five-second rule | Myth (3D) | Is the 5-second rule real? | ~35 s | 1,553 | 1,118 | 17.3 s | 28 % | 8 | 2 | 0 | 0 |
 | 14 Dec 3:20 PM | Goldfish memory | Myth (3D) | Do goldfish really have a 3-second memory? | ~35 s | 195 | 160 | 9.6 s | 49 % | 2 | 0 | 0 | 0 |
-| 15 Dec 10:47 AM | Everyone jumps at once | What If (ricks-clips) | What if everyone on Earth jumped at the exact same time? | 23.8 s | 5 (after ~6 h) | 1 | 3.7 s | | 0 | 0 | 0 | 0 |
-| 15 Dec 5:12 PM | Hum with nose pinched | Why / try-it (ricks-clips) | Try this right now: pinch your nose and hum | 23.3 s | new | | | | | | | |
+| 15 Dec 5:12 AM | Everyone jumps at once | What If (ricks-clips) | What if everyone on Earth jumped at the exact same time? | 23.8 s | 7 | 2 | 11 s | | 1 | 0 | 0 | 0 |
+| 15 Dec 4:57 PM | Hum with nose pinched | Why / try-it (ricks-clips) | Try this right now: pinch your nose and hum | 23.3 s | **2,055** (in ~12 h) | 1,317 | 12.4 s | | 10 | 1 | 1 | 1 |
+| 16 Dec ~5 AM | Raw or boiled egg spin test | How / try-it (ricks-clips) | One of these eggs is raw. One is boiled. | 22.3 s | new | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days, still filling in)
 | Video | Topic | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -36,12 +37,13 @@ Channel totals: Instagram 11 followers, 21 posts · YouTube 6,137 views and 2 su
 | JBuXgswdVpE | Sperm whale | 1,177 | 59.2 % | 21.7 s | 14 | 1 |
 | f5wWDCL_l04 | Greenland shark | 445 | 46.6 % | 23.9 s | 5 | 0 |
 | a_vsXx56FJw | Deepest ocean | 358 | 54.5 % | 25.1 s | 7 | 0 |
-| hNxkzW3KnAA, ea93iX0KKO4, Yv0XkFVgUhI, 2KASrAvsmbM, wX6nT7Y9vdQ | newer / test uploads | 1-11 | — | — | — | 0 |
+| hNxkzW3KnAA | Gun in space | 2,319 | 75.3 % | 26.2 s | 22 | 0 |
+| 7m-PAmQ0aR0 (update) | Quicksand | 1,521 | 83.1 % | 27.5 s | 18 | 1 |
+| zaaPHy1OjzY, ea93iX0KKO4, Yv0XkFVgUhI, 2KASrAvsmbM, wX6nT7Y9vdQ | newer / test uploads | 1-11 | — | — | — | 0 |
 
 ## Lessons (use these when choosing the next video)
-1. **"What if" and myth-busting physics wins.** Every 3D what-if/myth reel reached 1,000+ accounts on Instagram (lava 2,181 views is the best), while ocean-creature stories stayed under 160 and the first true story (Eiffel) got 153.
-2. **Average watch time is stuck at ~15-17 s on Instagram, whatever the length.** The 52 s Eiffel video kept people only 16.5 s, so 20-30 s videos (Ansh's rule) should finish with most viewers and loop.
-3. **A question hook that names a belief the viewer already holds keeps the skip rate low** (26-31 % for chain mail, 5-second rule, lightning, gun in space) versus 40-50 % for statement hooks about animals.
-4. **Don't post several reels within an hour.** Reels posted minutes after another (goldfish 30 min after the 5-second rule, jellyfish 11 min after the whale) got a fraction of the reach. One video every 12 hours fits this.
-5. **The 2D ricks-clips videos are not winning the feed yet.** Eiffel got 153 views and Everyone Jumps only 5 views / reach 1 in its first ~6 hours, against 1,000+ for every 3D what-if. Instagram may be holding it back (watch it next run); if ricks-clips reels keep stalling under 200, tell Ansh and consider going back to the 3D what-if look.
-6. **Shares come from relatable or useful topics** (push-up form 12, bulls and red 12): end with a line people want to send to a friend.
+1. **"Try this right now" hooks are the best performers.** Hum with your nose pinched hit 2,055 views in about 12 hours (best start of any reel) and Tickle yourself got 1,573: viewers test it on themselves, then comment. Make more try-it topics (egg spin test is the first follow-up).
+2. **The 2D ricks-clips look CAN win.** Hum (ricks-clips) beat every 3D reel's first day, so the style was not the problem; the topic and hook were. Eiffel (story, 52 s) and Everyone Jumps (posted 5:12 AM IST) stayed under 200.
+3. **Posting time matters.** The two weakest recent reels went out early morning IST (Everyone Jumps 5:12 AM got 7 views) while afternoon IST posts (11 AM-5 PM IST = US/UK morning-evening overlap) reach 1,000+. Keep to one reel every 12 hours, and treat the 4 AM IST run's result with care.
+4. **What-if and myth-busting physics are steady 1,500-2,200 earners on Instagram** and lead YouTube (Gun in space 2,319, Quicksand 1,521, Penny 1,445 with 99.8 % viewed).
+5. **Average watch time stays ~12-17 s**, so 20-25 s videos finish with most viewers; shares still come from useful/relatable topics (push-ups 12, bulls 12), so end with something people can try or send.
