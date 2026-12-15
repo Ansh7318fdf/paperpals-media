@@ -3,5 +3,28 @@
  "format": "ricks-clips (Lite light), Why (try-it-now body science): new living-room set + HOW YOU HUM science board (head cut-away) on an easel",
  "voice": "Kokoro am_michael 1.2 (free). An ElevenLabs Alex take was generated (430 free credits) but its download hosts (elevenlabsusercontent.com / storage.googleapis.com) are blocked in the cloud sandbox; it was also 33 s, too long.",
  "length_s": 23.3,
- "items": []
+ "items": [
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "17923481343536588",
+   "posted_at": "2026-12-15T17:12+05:30",
+   "via": "Windsor"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "Why You Can't Hum While Holding Your Nose 👃 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "tried_at": "2026-12-15T17:13+05:30",
+   "error": "Windsor daily YouTube upload limit reached (1 a day, used by rc-002 earlier this run; resets at midnight Pacific = 1:30 PM IST). Upload first in the next run.",
+   "description_and_tags": "see metadata.md"
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/a6af8e9e48389f42746aa12fe9e40e10ba631bc5/episodes/2026-12-15-rc-hum-nose/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/a6af8e9e48389f42746aa12fe9e40e10ba631bc5/episodes/2026-12-15-rc-hum-nose/cover.jpg"
 }
