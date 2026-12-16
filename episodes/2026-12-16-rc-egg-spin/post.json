@@ -21,8 +21,9 @@
    "category_id": "28",
    "made_for_kids": false,
    "queue_after": "2026-12-15-rc-hum-nose",
-   "error": "Windsor daily YouTube upload limit (1 a day, resets at midnight Pacific = 1:30 PM IST). Refused at the start of this run for the older pending video rc-003; upload rc-003 first, then this one.",
-   "description_and_tags": "see metadata.md"
+   "error": "Windsor daily YouTube upload limit (1 a day, resets at midnight Pacific = 1:30 PM IST). Refused at the start of this run for the older pending video rc-003; upload rc-003 first, then this one. Tried again 16 Dec 5:01 PM IST: refused (today's one upload was used for rc-003). Upload first in the next run after 1:30 PM IST.",
+   "description_and_tags": "see metadata.md",
+   "tried_again_at": "2026-12-16T17:01+05:30"
   }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/fabcdf63b4a1b6393c88287144b237bbf7407705/episodes/2026-12-16-rc-egg-spin/main.mp4",
