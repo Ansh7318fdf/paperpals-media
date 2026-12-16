@@ -1,6 +1,6 @@
 # Hidden Planet — performance (last 30 days)
-Updated 16 Dec 2026, ~5:00 AM IST, from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data (no on-demand refresh on this plan) and YouTube analytics lag 2-3 days, so recent uploads show few or no views yet.
-Channel totals: Instagram 11 followers, 21 reels · YouTube: 12 videos with views in the last 30 days; best is Gun in Space (2,319 views, 75 % viewed), then Quicksand (1,521) and Penny (1,445, 99.8 %).
+Updated 16 Dec 2026, ~4:40 PM IST, from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data (no on-demand refresh on this plan) and YouTube analytics lag 2-3 days, so recent uploads show few or no views yet.
+Channel totals: Instagram 11 followers, 22 reels · YouTube: 12 videos with views in the last 30 days; best is Gun in Space (2,319 views, 75 % viewed), then Quicksand (1,521) and Penny (1,445, 99.8 %).
 
 ## Instagram reels
 | Posted (IST) | Topic | Format | Hook (first line) | Length | Views | Reach | Avg watch | Skip rate (<3 s) | Likes | Shares | Saves | Comments |
@@ -25,8 +25,9 @@ Channel totals: Instagram 11 followers, 21 reels · YouTube: 12 videos with view
 | 14 Dec 2:53 PM | Five-second rule | Myth (3D) | Is the 5-second rule real? | ~35 s | 1,553 | 1,118 | 17.3 s | 28 % | 8 | 2 | 0 | 0 |
 | 14 Dec 3:20 PM | Goldfish memory | Myth (3D) | Do goldfish really have a 3-second memory? | ~35 s | 195 | 160 | 9.6 s | 49 % | 2 | 0 | 0 | 0 |
 | 15 Dec 5:12 AM | Everyone jumps at once | What If (ricks-clips) | What if everyone on Earth jumped at the exact same time? | 23.8 s | 7 | 2 | 11 s | | 1 | 0 | 0 | 0 |
-| 15 Dec 4:57 PM | Hum with nose pinched | Why / try-it (ricks-clips) | Try this right now: pinch your nose and hum | 23.3 s | **2,055** (in ~12 h) | 1,317 | 12.4 s | | 10 | 1 | 1 | 1 |
-| 16 Dec ~5 AM | Raw or boiled egg spin test | How / try-it (ricks-clips) | One of these eggs is raw. One is boiled. | 22.3 s | new | | | | | | | |
+| 15 Dec 4:57 PM | Hum with nose pinched | Why / try-it (ricks-clips) | Try this right now: pinch your nose and hum | 23.3 s | **2,061** | 1,323 | 12 s | | 10 | 1 | 1 | 1 |
+| 16 Dec 5:27 AM | Raw or boiled egg spin test | How / try-it (ricks-clips) | One of these eggs is raw. One is boiled. | 22.3 s | **1,408** (in ~11 h) | 1,003 | 11 s | | 9 | 0 | 1 | 0 |
+| 16 Dec ~5 PM | Earth stops spinning for 1 second | What If (ricks-clips) | If Earth stopped spinning for just one second, you'd go flying | 21.1 s | new | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days, still filling in)
 | Video | Topic | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -40,10 +41,12 @@ Channel totals: Instagram 11 followers, 21 reels · YouTube: 12 videos with view
 | hNxkzW3KnAA | Gun in space | 2,319 | 75.3 % | 26.2 s | 22 | 0 |
 | 7m-PAmQ0aR0 (update) | Quicksand | 1,521 | 83.1 % | 27.5 s | 18 | 1 |
 | zaaPHy1OjzY, ea93iX0KKO4, Yv0XkFVgUhI, 2KASrAvsmbM, wX6nT7Y9vdQ | newer / test uploads | 1-11 | — | — | — | 0 |
+| sattLfoN7Zk (Everyone jumps), MbBBlaAmqK0 (Hum, uploaded 16 Dec 4:25 PM) | newest | not in Windsor yet (2-3 day lag) | | | | |
 
 ## Lessons (use these when choosing the next video)
 1. **"Try this right now" hooks are the best performers.** Hum with your nose pinched hit 2,055 views in about 12 hours (best start of any reel) and Tickle yourself got 1,573: viewers test it on themselves, then comment. Make more try-it topics (egg spin test is the first follow-up).
 2. **The 2D ricks-clips look CAN win.** Hum (ricks-clips) beat every 3D reel's first day, so the style was not the problem; the topic and hook were. Eiffel (story, 52 s) and Everyone Jumps (posted 5:12 AM IST) stayed under 200.
-3. **Posting time matters.** The two weakest recent reels went out early morning IST (Everyone Jumps 5:12 AM got 7 views) while afternoon IST posts (11 AM-5 PM IST = US/UK morning-evening overlap) reach 1,000+. Keep to one reel every 12 hours, and treat the 4 AM IST run's result with care.
+3. **Posting time matters less than the topic.** Everyone Jumps (5:12 AM IST) stalled at 7 views, but the Egg test posted at 5:27 AM IST still reached 1,408 in ~11 hours, so a strong try-it topic beats a weak slot. Afternoon IST posts remain the safest.
 4. **What-if and myth-busting physics are steady 1,500-2,200 earners on Instagram** and lead YouTube (Gun in space 2,319, Quicksand 1,521, Penny 1,445 with 99.8 % viewed).
 5. **Average watch time stays ~12-17 s**, so 20-25 s videos finish with most viewers; shares still come from useful/relatable topics (push-ups 12, bulls 12), so end with something people can try or send.
+6. **The 20-25 s ricks-clips format is now proven twice** (Hum 2,061 and Egg 1,408 views within ~12 hours each, the best first days on the account). Keep the length, the one-line hook and the try-it/what-if angle; 16 Dec PM run tests a physics What If (Earth stops spinning) in the same style.
