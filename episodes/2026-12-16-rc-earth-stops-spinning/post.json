@@ -15,15 +15,18 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending_youtube",
+   "status": "posted",
    "title": "What If Earth Stopped Spinning for 1 Second? 🌍 #shorts",
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
    "queue_after": null,
    "tried_at": "2026-12-16T17:01+05:30",
-   "error": "Windsor daily limit. Next in the YouTube queue (rc-004 egg uploaded 20 Dec as 6lGUde6je1U). Upload first in the next run after 1:30 PM IST.",
-   "description_and_tags": "see metadata.md"
+   "description_and_tags": "see metadata.md",
+   "video_id": "Du4NUNV6W4w",
+   "url": "https://www.youtube.com/watch?v=Du4NUNV6W4w",
+   "posted_at": "2026-12-20T16:22+05:30",
+   "via": "Windsor"
   }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/a624d34cde390050a7f162bad8d316d88d53c854/episodes/2026-12-16-rc-earth-stops-spinning/main.mp4",
