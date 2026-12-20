@@ -20,9 +20,9 @@
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
-   "queue_after": "2026-12-16-rc-egg-spin",
+   "queue_after": null,
    "tried_at": "2026-12-16T17:01+05:30",
-   "error": "Windsor daily YouTube upload limit: 1 upload a day, 0 remain today (used this run by rc-003, MbBBlaAmqK0). Resets at midnight Pacific = 1:30 PM IST. Queue: rc-004 (egg) first, then this video.",
+   "error": "Windsor daily limit. Next in the YouTube queue (rc-004 egg uploaded 20 Dec as 6lGUde6je1U). Upload first in the next run after 1:30 PM IST.",
    "description_and_tags": "see metadata.md"
   }
  ],

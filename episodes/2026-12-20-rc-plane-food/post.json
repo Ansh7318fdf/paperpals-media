@@ -1,0 +1,15 @@
+{
+ "episode": "2026-12-20-rc-plane-food",
+ "format": "ricks-clips (Lite light), Why (relatable everyday mystery): new airliner cabin set, meal tray, SALT/SWEET/UMAMI meters, engine sound rings + 85 dB, tomato juice = beer",
+ "voice": "Kokoro am_michael 1.2 (free). ElevenLabs not used: its hosts are blocked in the cloud sandbox (HTTP 403).",
+ "length_s": 23.0,
+ "items": [
+  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "18086896172721895", "posted_at": "2026-12-20T17:18+05:30", "via": "Windsor"},
+  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "Why Airplane Food Tastes So Bland ✈️ #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+   "queue_after": "2026-12-16-rc-earth-stops-spinning",
+   "error": "Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); today's upload was used this run for the older pending video rc-004 (egg, 6lGUde6je1U). Queue: rc-005 (Earth stops spinning) next, then this video.",
+   "description_and_tags": "see metadata.md"}
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/055f27fe8a69865df1bc52e1e5326d8d4fb42b54/episodes/2026-12-20-rc-plane-food/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/055f27fe8a69865df1bc52e1e5326d8d4fb42b54/episodes/2026-12-20-rc-plane-food/cover.jpg"
+}
