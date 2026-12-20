@@ -86,3 +86,13 @@ Append every episode to `studio/hiddenplanet/HP_LOG.md` (date, topic, title, slo
 28. Whale falls — when a whale feeds the deep for decades
 29. The Great Pacific Garbage Patch — how big is it really?
 30. Barreleye fish — the fish with a see-through head
+
+## 7. Look, text and animation rules (Ansh, 20 Dec 2026 — apply to every video)
+**Less glow.** Right after copying the ricks-clips code, run `python3 studio/rc/clean_look.py /home/claude/rc` (bloom 0.33 → 0.10, threshold 0.97, smaller radius; character halos halved). Never add extra glow: no additive glow sprites, no white/neon card backgrounds, no light sources right next to characters or walls (keep practical lights 2.5 m+ away). Colours stay rich but not blown out; check that no wall or card turns white in the stills.
+**Readable text.** Every card/label: dark ink text (#241726 or a deep colour) on a solid light-but-not-white background (#f3e9d2, #ffe8a8) or white text on a solid dark/red pill, with a thick ink outline. No coloured text without a backing pill (no yellow-on-pink, no green-on-cream). At most 2-3 words per card, letters at least ~4 % of the frame height on a phone (check a 540x960 still: you must read it instantly). Cards never overlap faces, the caption band (about 62-72 % of the height) or the frame edges, and never sit behind props.
+**Better animation.** Something meaningful moves at least every 1-1.5 s, and no frame is static for more than 1.5 s:
+- Characters: a new pose/expression on every beat, plus body motion (lean in, hop, recoil, nod, look round) with anticipation and overshoot; secondary motion (hat bob, hair) where possible. Extras do small idle actions, never frozen.
+- Camera: every shot has a move (push-in, pull-back, arc or pan) and consecutive shots move differently; use `move: 'arc' | 'pullpush' | 'whip'` keys inside a shot for the reveal beat, and KICKS only on impacts.
+- Props and cards: animate IN with motion (slide/drop in from off-screen, scale with overshoot, a little wobble/settle), animate while on screen (meters fill with easing, arrows bounce, needles swing, steam rises) and animate OUT (or cut away) - no plain pop-on/pop-off.
+- Use eased curves (smoothstep / overshoot), never linear snaps; keep the stability gates (CAMJUMP POP SNAP) at 0.
+- Contact sheets every ~0.5 s: if two neighbouring thumbnails look the same, add motion there before rendering.
