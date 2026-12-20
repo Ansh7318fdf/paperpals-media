@@ -1,5 +1,5 @@
 # Hidden Planet — performance (last 30 days)
-Updated 20 Dec 2026, ~5 PM IST, from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Updated 20 Dec 2026, ~5 PM IST (second check at 4:20 PM run: numbers unchanged, Windsor cache), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
 Channel totals: Instagram 11 followers, 23 reels · YouTube 14 subscribers, 16,698 views and 5 subscribers gained in the last 30 days; best is Gun in Space (3,623 views, 80 % viewed), then Quicksand (1,546), Hum (1,448, 82 %), Penny (1,445, 99.7 %) and Eiffel (1,434).
 
 ## Instagram reels
@@ -28,7 +28,8 @@ Channel totals: Instagram 11 followers, 23 reels · YouTube 14 subscribers, 16,6
 | 15 Dec 4:57 PM | Hum with nose pinched | Why / try-it (ricks-clips) | Try this right now: pinch your nose and hum | 23.3 s | **2,071** | 1,327 | 12 s | | 10 | 1 | 1 | 1 |
 | 16 Dec 5:27 AM | Raw or boiled egg spin test | How / try-it (ricks-clips) | One of these eggs is raw. One is boiled. | 22.3 s | **1,413** | 1,008 | 11 s | | 9 | 0 | 1 | 0 |
 | 16 Dec 4:56 PM | Earth stops spinning for 1 second | What If (ricks-clips) | If Earth stopped spinning for just one second, you'd go flying | 21.1 s | 176 | 121 | 11 s | | 3 | 0 | 0 | 0 |
-| 20 Dec ~5 PM | Why airplane food tastes bland | Why / relatable (ricks-clips) | Airplane food tastes bland, and it's not the chef's fault | 23.0 s | new | | | | | | | |
+| 20 Dec ~5 PM | Why airplane food tastes bland | Why / relatable (ricks-clips) | Airplane food tastes bland, and it's not the chef's fault | 23.0 s | not in Windsor yet | | | | | | | |
+| 20 Dec 5:05 PM | Swallowed gum 7-year myth | Myth / relatable (ricks-clips) | You just swallowed your gum | 21.6 s | new | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -46,10 +47,11 @@ Channel totals: Instagram 11 followers, 23 reels · YouTube 14 subscribers, 16,6
 | f5wWDCL_l04 | Greenland shark | Ocean (KazChart) | ~40 s | 446 | 46.6 % | 23.9 s | 5 | 0 |
 | a_vsXx56FJw | Deepest ocean | Ocean (KazChart) | ~40 s | 359 | 54.6 % | 25.1 s | 7 | 0 |
 | others | chain mail, push-ups, tickle, mantis (old / test uploads) | | | 2-13 | | | | 0 |
-| 6lGUde6je1U | Raw or boiled egg | How / try-it (ricks-clips) | 22.3 s | uploaded 20 Dec ~4:15 PM IST (public), no data yet | | | | |
+| 6lGUde6je1U | Raw or boiled egg | How / try-it (ricks-clips) | 22.3 s | uploaded 20 Dec ~10:40 AM IST (public), no data yet | | | | |
+| Du4NUNV6W4w | Earth stops spinning | What If (ricks-clips) | 21.1 s | uploaded 20 Dec 4:22 PM IST (public), no data yet | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **Relatable "try it / everyday mystery" topics win on Instagram.** Hum (2,071) and Egg (1,413) beat the physics What If (Earth stops spinning: 176 views). Viewers stay for things they can test or have noticed themselves, so 20 Dec tests an everyday "Why" (airplane food).
+1. **Relatable "try it / everyday mystery" topics win on Instagram.** Hum (2,071) and Egg (1,413) beat the physics What If (Earth stops spinning: 176 views). Viewers stay for things they can test or have noticed themselves, so 20 Dec tests an everyday "Why" (airplane food) and an everyday Myth (swallowed gum, the Myth format that gave Lava 2,183 and Bulls 1,783).
 2. **On YouTube, the 20-25 s ricks-clips Shorts keep viewers to the end:** Hum 82 % and Everyone Jumps 80 % viewed, as good as the best 3D videos. Short + one clear idea = high retention; keep 20-30 s.
 3. **What-if physics still leads YouTube** (Gun in space 3,623, now the top video) even when Instagram is flat, so keep alternating What If with Why/How.
 4. **Instagram is hit-or-miss per post (about 150-200 views vs 1,400-2,200),** independent of the posting time (both 5 AM and 5 PM IST posts landed in each group). The first line has to promise a personal payoff ("you", "try this", "why your..."), not just an abstract fact.
