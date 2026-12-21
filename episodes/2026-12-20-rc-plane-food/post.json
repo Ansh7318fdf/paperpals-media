@@ -15,14 +15,17 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending_youtube",
+   "status": "posted",
    "title": "Why Airplane Food Tastes So Bland ✈️ #shorts",
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
    "queue_after": null,
-   "error": "Windsor allows 1 YouTube upload a day (resets 1:30 PM IST). 20 Dec upload used by rc-005 (Du4NUNV6W4w). This video is next in the queue.",
-   "description_and_tags": "see metadata.md"
+   "description_and_tags": "see metadata.md",
+   "video_id": "M7hvSmvYuyE",
+   "url": "https://www.youtube.com/watch?v=M7hvSmvYuyE",
+   "posted_at": "2026-12-21T16:25+05:30",
+   "via": "Windsor"
   }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/055f27fe8a69865df1bc52e1e5326d8d4fb42b54/episodes/2026-12-20-rc-plane-food/main.mp4",
