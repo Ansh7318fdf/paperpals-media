@@ -1,5 +1,5 @@
 # Hidden Planet — performance (last 30 days)
-Updated 21 Dec 2026, 4:30 PM IST (previous update 21 Dec 4:30 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Updated 22 Dec 2026, 4:30 AM IST (previous update 21 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
 Channel totals: Instagram 11 followers, 26 reels · YouTube 14 subscribers, 16,698 views and 5 subscribers gained in the last 30 days; best is Gun in Space (3,623 views, 80 % viewed), then Quicksand (1,546), Hum (1,448, 82 %), Penny (1,445, 99.7 %) and Eiffel (1,434).
 
 ## Instagram reels
@@ -30,15 +30,16 @@ Channel totals: Instagram 11 followers, 26 reels · YouTube 14 subscribers, 16,6
 | 16 Dec 4:56 PM | Earth stops spinning for 1 second | What If (ricks-clips) | If Earth stopped spinning for just one second, you'd go flying | 21.1 s | 176 | 121 | 11 s | | 3 | 0 | 0 | 0 |
 | 20 Dec 11:45 AM | Why airplane food tastes bland | Why / relatable (ricks-clips) | Airplane food tastes bland, and it's not the chef's fault | 23.0 s | **1,564** | 1,180 | 11 s | 33 % | 6 | 0 | 0 | 0 |
 | 20 Dec 5:05 PM | Swallowed gum 7-year myth | Myth / relatable (ricks-clips) | You just swallowed your gum | 21.6 s | **1,810** | 1,202 | 11 s | 35 % | 9 | 0 | 0 | 0 |
-| 21 Dec 5:07 AM | How seedless watermelons grow | How / everyday paradox (ricks-clips) | Seedless watermelons have no seeds... so how do farmers grow them? | 23.8 s | 629 (first ~11 h) | 445 | 12 s | | 7 | 0 | 0 | 0 |
-| 21 Dec 5:20 PM | Why onions make you cry | Why / kitchen science (ricks-clips) | Chopping onions makes you cry because the onion is fighting back | 25.6 s | just posted | | | | | | | |
+| 21 Dec 5:07 AM | How seedless watermelons grow | How / everyday paradox (ricks-clips) | Seedless watermelons have no seeds... so how do farmers grow them? | 23.8 s | 660 | 463 | 12 s | | 7 | 0 | 0 | 0 |
+| 21 Dec 5:20 PM | Why onions make you cry | Why / kitchen science (ricks-clips) | Chopping onions makes you cry because the onion is fighting back | 25.6 s | 1,233 (first ~11 h) | 1,010 | **8 s** | | 5 | 0 | 0 | 0 |
+| 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | just posted | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
 |---|---|---|---|---|---|---|---|---|
-| hNxkzW3KnAA | Gun in space | What If (3D) | ~35 s | **3,623** | 80.4 % | 29.0 s | 23 | 0 |
+| hNxkzW3KnAA | Gun in space | What If (3D) | ~35 s | **3,625** | 80.4 % | 29.0 s | 23 | 0 |
 | 7m-PAmQ0aR0 | Quicksand | Myth (3D) | ~33 s | 1,546 | 83.0 % | 27.3 s | 18 | 1 |
-| MbBBlaAmqK0 | Hum with nose pinched | Why / try-it (ricks-clips) | 23.3 s | 1,448 | 82.4 % | 22.2 s | 11 | 1 |
+| MbBBlaAmqK0 | Hum with nose pinched | Why / try-it (ricks-clips) | 23.3 s | 1,471 | 82.1 % | 22.0 s | 12 | 1 |
 | WiDk3UPdD20 | Penny off Empire State | What If (3D) | ~46 s | 1,445 | 99.7 % | 46.1 s | 15 | 0 |
 | OjGW_CJSdAo | Eiffel Tower con | Real Story (ricks-clips) | 52.7 s | 1,434 | 58.2 % | 33.7 s | 19 | 1 |
 | MpLWzyViNk8 | Crosswalk button | Psychology (3D) | ~40 s | 1,382 | 78.4 % | 42.4 s | 7 | 0 |
@@ -54,8 +55,8 @@ Channel totals: Instagram 11 followers, 26 reels · YouTube 14 subscribers, 16,6
 | M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | uploaded 21 Dec 4:25 PM IST (public), no data yet | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **Relatable "everyday mystery" topics win on Instagram (Hum 2,071, Gum 1,810, Plane food 1,564, Egg 1,413); the watermelon How reached 629 in its first ~11 h, on track.** All of them beat the physics What If (Earth stops spinning: 176). Viewers stay for things they have eaten, touched or noticed themselves. 21 Dec PM tests kitchen science (why onions make you cry) with a practical tip at the end (sharp knife, slow cuts), to see if a useful payoff earns saves/shares, which are still ~0 on every reel.
-2. **On YouTube, the 20-25 s ricks-clips Shorts keep viewers to the end:** Hum 82 % and Everyone Jumps 80 % viewed, as good as the best 3D videos. Short + one clear idea = high retention; keep 20-30 s.
-3. **What-if physics still leads YouTube** (Gun in space 3,623, now the top video) even when Instagram is flat, so keep alternating What If with Why/How.
-4. **Watch time sits at ~11-12 s on 21-23 s reels (about half); skip rate ~33-37 %.** The first 2 seconds need a paradox the viewer can't ignore. Instagram is also hit-or-miss per post (about 150-200 views vs 1,400-2,200),** independent of the posting time (both 5 AM and 5 PM IST posts landed in each group). The first line has to promise a personal payoff ("you", "try this", "why your..."), not just an abstract fact.
-5. **Real stories get watched on YouTube (Eiffel 1,434) but not on Instagram (153).** Use them for YouTube variety, not as the main Instagram play.
+1. **Relatable "everyday mystery" topics win on Instagram (Hum 2,071, Gum 1,810, Plane food 1,564, Egg 1,413, Onion 1,233 in its first ~11 h).** All of them beat the physics What If (Earth stops spinning: 176) and the abstract How (watermelon stalled at 660). Viewers stay for things they have eaten, touched or felt themselves. 22 Dec AM tests a body sensation everyone has had (brain freeze) with a fix they can try at once.
+2. **Shorter holds better: the 25.6 s onion reel kept only 8 s average watch, vs 11-12 s on the 21-23 s reels.** Keep scripts to ~70 words (about 20-23 s) and put the payoff early (the brain-freeze script promises the fix in its first line).
+3. **On YouTube, the 20-25 s ricks-clips Shorts keep viewers to the end** (Hum 82 %, Everyone Jumps 80 % viewed), and What-if physics still leads YouTube (Gun in space 3,625). Keep alternating What If with Why/How.
+4. **Saves and shares are still ~0 on every reel, and skip rate sits around 33-37 %.** The first 2 seconds need a personal payoff ("you", "try this", "your..."); a practical tip at the end hasn't yet produced saves, so the fix should come with a "try it next time" line in the caption.
+5. **Posting time doesn't explain the hits:** 5 AM and 5 PM IST posts landed in both the ~200-view and the ~1,500-view groups. Real stories get watched on YouTube (Eiffel 1,434) but not on Instagram (153).

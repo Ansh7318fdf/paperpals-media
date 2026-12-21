@@ -1,0 +1,1 @@
+engine v1 + rig_ouch.py (adds the 'ouch' act and PersonP.handL/handR hand props; run: python3 rig_ouch.py /home/claude/rc)
