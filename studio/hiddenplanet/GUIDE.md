@@ -96,3 +96,6 @@ Append every episode to `studio/hiddenplanet/HP_LOG.md` (date, topic, title, slo
 - Props and cards: animate IN with motion (slide/drop in from off-screen, scale with overshoot, a little wobble/settle), animate while on screen (meters fill with easing, arrows bounce, needles swing, steam rises) and animate OUT (or cut away) - no plain pop-on/pop-off.
 - Use eased curves (smoothstep / overshoot), never linear snaps; keep the stability gates (CAMJUMP POP SNAP) at 0.
 - Contact sheets every ~0.5 s: if two neighbouring thumbnails look the same, add motion there before rendering.
+
+## 8. Voice note (21 Dec 2026)
+ElevenLabs works through the connector (free plan, ~10,000 credits a month), but its audio download hosts (elevenlabsusercontent.com and storage.googleapis.com) are blocked in the cloud sandbox (HTTP 403), so a generated take can't be downloaded here. Check `curl -sI https://elevenlabsusercontent.com` first; if it is still blocked, skip ElevenLabs (it wastes credits) and use Kokoro am_michael 1.2.
