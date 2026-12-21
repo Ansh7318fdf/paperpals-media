@@ -3,5 +3,28 @@
  "format": "ricks-clips (Lite light, clean look), Why (relatable kitchen science): downtown sidewalk + new prep table (onion with an angry face, dull knife) + ONION LAB board (cell with ENZYME/SULFUR pockets, gas, knife test) + a hungry rabbit; WHY TEARS?, FIGHTING BACK, ENZYME, SULFUR, GAS!, NERVES, TEARS!, DEFENSE, THE FIX?, DULL + FAST, SHARP + SLOW, FEWER DROPS, DULL KNIFE",
  "voice": "Kokoro am_michael 1.2 (free). ElevenLabs (Alex) take generated but could not be downloaded: its hosts are blocked in the cloud sandbox (HTTP 403).",
  "length_s": 25.6,
- "items": []
+ "items": [
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18141112090568335",
+   "posted_at": "2026-12-21T17:20+05:30",
+   "via": "Windsor"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "Why Do Onions Make You Cry? 🧅 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "queue_after": "2026-12-21-rc-seedless-watermelon",
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); today's upload was used at 4:25 PM IST by the oldest queued video, rc-006 (M7hvSmvYuyE). Queue: rc-007 (gum), rc-008 (watermelon), then this video.",
+   "description_and_tags": "see metadata.md"
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/cbf17506814163598337592415c5a45f9df36c6f/episodes/2026-12-21-rc-onion-tears/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/cbf17506814163598337592415c5a45f9df36c6f/episodes/2026-12-21-rc-onion-tears/cover.jpg"
 }
