@@ -4,10 +4,27 @@
  "voice": "Kokoro am_michael 1.2 (free). ElevenLabs skipped: its download hosts are still blocked in the cloud sandbox (HTTP 403), so no credits were spent.",
  "length_s": 20.6,
  "items": [
-  {"id": "ig", "platform": "instagram", "status": "pending"},
-  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "Brain Freeze Has a Fix (It's Your Tongue) 🍦 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18404794888205467",
+   "posted_at": "2026-12-22T05:00+05:30",
+   "via": "Windsor"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "Brain Freeze Has a Fix (It's Your Tongue) 🍦 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
    "queue_after": "2026-12-21-rc-onion-tears",
    "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); today's upload was used on 21 Dec at 4:20 PM IST by rc-006 (M7hvSmvYuyE), per Windsor action history. Queue: rc-007 (gum), rc-008 (watermelon), rc-009 (onion), then this video.",
-   "description_and_tags": "see metadata.md"}
- ]
+   "description_and_tags": "see metadata.md"
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/f4e438a94f8de0896178624c197d9c3d4e37726b/episodes/2026-12-22-rc-brain-freeze/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/f4e438a94f8de0896178624c197d9c3d4e37726b/episodes/2026-12-22-rc-brain-freeze/cover.jpg"
 }
