@@ -4,10 +4,27 @@
  "voice": "Kokoro am_michael 1.2 (free). ElevenLabs skipped: its download hosts are still blocked in the cloud sandbox (HTTP 403), so no credits were spent.",
  "length_s": 20.5,
  "items": [
-  {"id": "ig", "platform": "instagram", "status": "pending"},
-  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "He Cracked One Hand's Knuckles for 50 Years 🤯 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "17924438223468398",
+   "posted_at": "2026-12-22T17:30+05:30",
+   "via": "Windsor"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "He Cracked One Hand's Knuckles for 50 Years 🤯 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
    "queue_after": "2026-12-22-rc-brain-freeze",
    "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); today's upload was used at the start of this run by the oldest pending video rc-007 (gum, wdOvlqMOeNA). Queue: rc-008 (watermelon), rc-009 (onion), rc-010 (brain freeze), then this video.",
-   "description_and_tags": "see metadata.md"}
- ]
+   "description_and_tags": "see metadata.md"
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/1611853250e9a8259fee4799bf56b95f625be928/episodes/2026-12-22-rc-knuckle-cracking/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/1611853250e9a8259fee4799bf56b95f625be928/episodes/2026-12-22-rc-knuckle-cracking/cover.jpg"
 }
