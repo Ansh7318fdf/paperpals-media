@@ -4,11 +4,28 @@
  "voice": "Kokoro am_michael 1.2 (free). ElevenLabs not used: its hosts are blocked in the cloud sandbox (HTTP 403).",
  "length_s": 21.6,
  "items": [
-  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "17931342840436797", "posted_at": "2026-12-20T17:05+05:30", "via": "Windsor"},
-  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "Does Swallowed Gum Really Stay in You for 7 Years? #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
-   "queue_after": "2026-12-20-rc-plane-food",
-   "error": "Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); 20 Dec upload used at the start of this run by the older pending video rc-005 (Du4NUNV6W4w). Queue: rc-006 (plane food) next, then this video.",
-   "description_and_tags": "see metadata.md"}
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "17931342840436797",
+   "posted_at": "2026-12-20T17:05+05:30",
+   "via": "Windsor"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "posted",
+   "title": "Does Swallowed Gum Really Stay in You for 7 Years? #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "description_and_tags": "see metadata.md",
+   "video_id": "wdOvlqMOeNA",
+   "url": "https://www.youtube.com/watch?v=wdOvlqMOeNA",
+   "posted_at": "2026-12-22T16:20+05:30",
+   "via": "Windsor"
+  }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/f6966d404ea9d6c98902814844931bfd6a61a182/episodes/2026-12-20-rc-swallowed-gum/main.mp4",
  "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/f6966d404ea9d6c98902814844931bfd6a61a182/episodes/2026-12-20-rc-swallowed-gum/cover.jpg"
