@@ -1,5 +1,5 @@
 # Hidden Planet — performance (last 30 days)
-Updated 22 Dec 2026, 4:30 AM IST (previous update 21 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Updated 22 Dec 2026, 4:30 PM IST (previous update 22 Dec 4:30 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
 Channel totals: Instagram 11 followers, 26 reels · YouTube 14 subscribers, 16,698 views and 5 subscribers gained in the last 30 days; best is Gun in Space (3,623 views, 80 % viewed), then Quicksand (1,546), Hum (1,448, 82 %), Penny (1,445, 99.7 %) and Eiffel (1,434).
 
 ## Instagram reels
@@ -31,8 +31,9 @@ Channel totals: Instagram 11 followers, 26 reels · YouTube 14 subscribers, 16,6
 | 20 Dec 11:45 AM | Why airplane food tastes bland | Why / relatable (ricks-clips) | Airplane food tastes bland, and it's not the chef's fault | 23.0 s | **1,564** | 1,180 | 11 s | 33 % | 6 | 0 | 0 | 0 |
 | 20 Dec 5:05 PM | Swallowed gum 7-year myth | Myth / relatable (ricks-clips) | You just swallowed your gum | 21.6 s | **1,810** | 1,202 | 11 s | 35 % | 9 | 0 | 0 | 0 |
 | 21 Dec 5:07 AM | How seedless watermelons grow | How / everyday paradox (ricks-clips) | Seedless watermelons have no seeds... so how do farmers grow them? | 23.8 s | 660 | 463 | 12 s | | 7 | 0 | 0 | 0 |
-| 21 Dec 5:20 PM | Why onions make you cry | Why / kitchen science (ricks-clips) | Chopping onions makes you cry because the onion is fighting back | 25.6 s | 1,233 (first ~11 h) | 1,010 | **8 s** | | 5 | 0 | 0 | 0 |
-| 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | just posted | | | | | | | |
+| 21 Dec 5:20 PM | Why onions make you cry | Why / kitchen science (ricks-clips) | Chopping onions makes you cry because the onion is fighting back | 25.6 s | 1,247 | 1,023 | **8.8 s** | | 5 | 0 | 0 | 0 |
+| 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | 332 (first ~11 h) | 265 | **8.7 s** | | 2 | 0 | 0 | 0 |
+| 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | just posted | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -53,10 +54,11 @@ Channel totals: Instagram 11 followers, 26 reels · YouTube 14 subscribers, 16,6
 | 6lGUde6je1U | Raw or boiled egg | How / try-it (ricks-clips) | 22.3 s | uploaded 20 Dec ~10:40 AM IST (public), no data yet | | | | |
 | Du4NUNV6W4w | Earth stops spinning | What If (ricks-clips) | 21.1 s | uploaded 20 Dec 4:22 PM IST (public), no data yet | | | | |
 | M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | uploaded 21 Dec 4:25 PM IST (public), no data yet | | | | |
+| wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | uploaded 22 Dec 4:20 PM IST (public), no data yet | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **Relatable "everyday mystery" topics win on Instagram (Hum 2,071, Gum 1,810, Plane food 1,564, Egg 1,413, Onion 1,233 in its first ~11 h).** All of them beat the physics What If (Earth stops spinning: 176) and the abstract How (watermelon stalled at 660). Viewers stay for things they have eaten, touched or felt themselves. 22 Dec AM tests a body sensation everyone has had (brain freeze) with a fix they can try at once.
-2. **Shorter holds better: the 25.6 s onion reel kept only 8 s average watch, vs 11-12 s on the 21-23 s reels.** Keep scripts to ~70 words (about 20-23 s) and put the payoff early (the brain-freeze script promises the fix in its first line).
-3. **On YouTube, the 20-25 s ricks-clips Shorts keep viewers to the end** (Hum 82 %, Everyone Jumps 80 % viewed), and What-if physics still leads YouTube (Gun in space 3,625). Keep alternating What If with Why/How.
-4. **Saves and shares are still ~0 on every reel, and skip rate sits around 33-37 %.** The first 2 seconds need a personal payoff ("you", "try this", "your..."); a practical tip at the end hasn't yet produced saves, so the fix should come with a "try it next time" line in the caption.
-5. **Posting time doesn't explain the hits:** 5 AM and 5 PM IST posts landed in both the ~200-view and the ~1,500-view groups. Real stories get watched on YouTube (Eiffel 1,434) but not on Instagram (153).
+1. **Relatable "everyday mystery" topics win on Instagram (Hum 2,071, Gum 1,810, Plane food 1,564, Egg 1,413, Onion 1,247).** All beat the physics What If (Earth stops spinning: 176) and the abstract How (watermelon 661). Viewers stay for things they have eaten, touched or felt themselves.
+2. **Average watch on Instagram dropped to ~8.7 s on the last two reels (onion 25.6 s, brain freeze 20.5 s) vs 11-12 s before**, so length alone isn't the fix. Brain freeze also started slowly (332 views in ~11 h). The best reels (Hum, Gum) open on a surprise about YOU in the first second; keep ~65-70 words but lead with the twist.
+3. **Myth-busting is our best recent format (Gum 1,810, Lava 2,183, Bulls 1,783).** 22 Dec PM tests a myth + "true story that sounds made up" (a doctor who cracked one hand's knuckles for 50 years) to see if a real-story twist lifts watch time.
+4. **On YouTube, the 20-25 s ricks-clips Shorts keep viewers to the end** (Hum 82 %, Everyone Jumps 80 % viewed); What-if physics still leads YouTube (Gun in space 3,625). YouTube data lags 2-3 days, so the egg/spin/plane/gum uploads have no numbers yet.
+5. **Saves and shares are still ~0.** Posting time (5 AM vs 5 PM IST) doesn't explain the hits. Try a "tag a friend who..." question (social, shareable) instead of a generic question.

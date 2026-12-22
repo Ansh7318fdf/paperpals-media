@@ -1,0 +1,1 @@
+engine v1 + rig_ouch.py (12_freeze) + rig_crack.py (this folder): python3 rig_ouch.py /home/claude/rc && python3 rig_crack.py /home/claude/rc
