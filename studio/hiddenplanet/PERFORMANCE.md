@@ -1,6 +1,6 @@
 # Hidden Planet — performance (last 30 days)
-Updated 23 Dec 2026, 4:30 PM IST (previous update 23 Dec 5:00 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
-Channel totals: Instagram 11 followers (unchanged), 30 reels · YouTube ~16,700 views and 5 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,626 views, 80 % viewed), then Quicksand (1,547), Hum (1,474, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
+Updated 24 Dec 2026, 4:45 AM IST (previous update 23 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Channel totals: Instagram 11 followers (unchanged), 31 reels · YouTube ~18,700 views and 6 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (1,943, 74 %), Quicksand (1,547), Hum (1,473, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
 
 ## Instagram reels
 | Posted (IST) | Topic | Format | Hook (first line) | Length | Views | Reach | Avg watch | Skip rate (<3 s) | Likes | Shares | Saves | Comments |
@@ -30,17 +30,17 @@ Channel totals: Instagram 11 followers (unchanged), 30 reels · YouTube ~16,700 
 | 16 Dec 4:56 PM | Earth stops spinning for 1 second | What If (ricks-clips) | If Earth stopped spinning for just one second, you'd go flying | 21.1 s | 176 | 121 | 11 s | | 3 | 0 | 0 | 0 |
 | 20 Dec 11:45 AM | Why airplane food tastes bland | Why / relatable (ricks-clips) | Airplane food tastes bland, and it's not the chef's fault | 23.0 s | **1,564** | 1,180 | 11 s | 33 % | 6 | 0 | 0 | 0 |
 | 20 Dec 5:05 PM | Swallowed gum 7-year myth | Myth / relatable (ricks-clips) | You just swallowed your gum | 21.6 s | **1,810** | 1,202 | 11 s | 35 % | 9 | 0 | 0 | 0 |
-| 21 Dec 5:07 AM | How seedless watermelons grow | How / everyday paradox (ricks-clips) | Seedless watermelons have no seeds... so how do farmers grow them? | 23.8 s | 660 | 463 | 12 s | | 7 | 0 | 0 | 0 |
+| 21 Dec 5:07 AM | How seedless watermelons grow | How / everyday paradox (ricks-clips) | Seedless watermelons have no seeds... so how do farmers grow them? | 23.8 s | 662 | 465 | 12 s | | 7 | 0 | 0 | 0 |
 | 21 Dec 5:20 PM | Why onions make you cry | Why / kitchen science (ricks-clips) | Chopping onions makes you cry because the onion is fighting back | 25.6 s | 1,250 | 1,028 | **8.8 s** | | 5 | 0 | 0 | 0 |
 | 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | 400 | 312 | **8.9 s** | | 2 | 0 | 0 | 0 |
-| 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | **1,332** | 990 | **10.7 s** | | 10 | 0 | 0 | 0 |
-| 23 Dec ~5 AM | Why we get goosebumps (+ hair stem cell twist) | Why / body mystery + twist (ricks-clips) | Goosebumps are your body trying to puff up fur you don't have anymore | 23.0 s | **137 (first ~11 h)** | 100 | 9.7 s | | 0 | 0 | 0 | 0 |
-| 23 Dec ~5 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | just posted | | | | | | | |
+| 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | **1,343** | 1,000 | **10.7 s** | | 11 | 0 | 0 | 0 |
+| 23 Dec ~5 AM | Why we get goosebumps (+ hair stem cell twist) | Why / body mystery + twist (ricks-clips) | Goosebumps are your body trying to puff up fur you don't have anymore | 23.0 s | 138 (stalled) | 101 | 9.7 s | | 0 | 0 | 0 | 0 |
+| 23 Dec 5:13 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | **1,875 (first ~11 h)** | 1,253 | **14.3 s (best ever)** | | **14** | 1 | 1 | 0 |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
 |---|---|---|---|---|---|---|---|---|
-| hNxkzW3KnAA | Gun in space | What If (3D) | ~35 s | **3,626** | 80.4 % | 29.0 s | 23 | 0 |
+| hNxkzW3KnAA | Gun in space | What If (3D) | ~35 s | **3,629** | 80.3 % | 28.9 s | 24 | 0 |
 | 7m-PAmQ0aR0 | Quicksand | Myth (3D) | ~33 s | 1,546 | 83.0 % | 27.3 s | 18 | 1 |
 | MbBBlaAmqK0 | Hum with nose pinched | Why / try-it (ricks-clips) | 23.3 s | 1,474 | 82.1 % | 22.0 s | 12 | 1 |
 | WiDk3UPdD20 | Penny off Empire State | What If (3D) | ~46 s | 1,445 | 99.7 % | 46.1 s | 15 | 0 |
@@ -55,13 +55,13 @@ Channel totals: Instagram 11 followers (unchanged), 30 reels · YouTube ~16,700 
 | others | chain mail, push-ups, tickle, mantis (old / test uploads) | | | 2-13 | | | | 0 |
 | 6lGUde6je1U | Raw or boiled egg | How / try-it (ricks-clips) | 22.3 s | 6 (first data, lagging) | 78 % | | 1 | 0 |
 | Du4NUNV6W4w | Earth stops spinning | What If (ricks-clips) | 21.1 s | 4 (first data, lagging) | 65 % | | 0 | 0 |
-| M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | uploaded 21 Dec 4:25 PM IST (public), no data yet | | | | |
+| M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | **1,943** (first data) | 73.7 % | 18.7 s | 14 | 0 |
 | wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | uploaded 22 Dec 4:20 PM IST (public), no data yet | | | | |
 | 7L2Ag36tvLQ | Seedless watermelon | How (ricks-clips) | 23.8 s | uploaded 23 Dec 4:25 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **Myth-busting with a real study is our strongest Instagram format right now: Knuckles grew to 1,332 views (10.7 s avg watch) in a day, after Gum 1,810, Lava 2,183 and Bulls 1,784.** 23 Dec PM tests a parenting myth (sugar and hyper kids) built around a surprising experiment.
-2. **Goosebumps (body "Why" with a late twist) started slowly: 137 views in its first ~11 h, 9.7 s watch, 0 likes.** Brain freeze (How fix) was also weak (400). The relatable body "Why" isn't enough on its own; the first line has to promise a surprise or bust a belief.
-3. **Hooks that challenge something people believe ("won't give you arthritis", "you just swallowed your gum") beat soft explainers.** Keep the twist/payoff in the last 3 s and keep 20-25 s.
-4. **On YouTube, 20-25 s ricks-clips Shorts keep viewers to the end (Hum 82 %, Everyone Jumps 80 %);** What-if physics still leads YouTube (Gun in space 3,626). YouTube numbers lag 2-3 days (Windsor shows no new data since 20 Dec), and the 1-a-day Windsor upload limit leaves a queue of 5 videos (rc-009 to rc-013).
-5. **Saves and shares are still ~0 and followers are flat at 11.** Try a caption question people want to answer about themselves ("Did your parents ban sugar at parties?") or a "send this to a parent who..." line.
+1. **Myth-busting built around a surprising experiment is our best Instagram format, and it's getting better: Sugar & kids hit 1,875 views with a 14.3 s average watch (our best ever) and the first share + save in days, in ~11 h.** Knuckles (1,343), Gum (1,810), Lava (2,183) and Bulls (1,783) back it up. Keep the "you believe X, a real test says Y" shape.
+2. **Plain body "Why" explainers stall: Goosebumps froze at 138 views, Brain freeze 400.** The first line must bust a belief or promise a surprise.
+3. **On YouTube the first ricks-clips Why got real reach: Airplane food 1,943 views (74 % viewed)** in its first data, next to Hum (82 %) and Everyone Jumps (80 %). 20-25 s keeps people to the end; space/physics what-ifs still lead (Gun in space 3,629).
+4. **24 Dec AM tests a combo: a space what-if + movie myth ("you'd explode") + a true story twist (the 1966 NASA vacuum accident).** If it beats ~1,300 IG views in 12 h, mix true-story twists into more myth videos.
+5. **Saves/shares are still near zero and followers flat at 11.** Keep a caption question about the viewer ("Did you think you'd explode?") plus a "send this to a friend who..." line; it gave Sugar its first share.
