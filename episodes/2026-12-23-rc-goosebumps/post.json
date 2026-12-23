@@ -4,12 +4,32 @@
  "voice": "Kokoro am_michael 1.2 (free). ElevenLabs skipped: its download hosts are still blocked in the cloud sandbox (HTTP 403), so no credits were spent.",
  "length_s": 23.0,
  "items": [
-  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "18107452064414886", "posted_at": "2026-12-23T05:01+05:30", "via": "Windsor"},
-  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "Goosebumps Are Your Body Looking for Lost Fur 🥶 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18107452064414886",
+   "posted_at": "2026-12-23T05:01+05:30",
+   "via": "Windsor",
+   "version": "v1"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "Goosebumps Are Your Body Looking for Lost Fur 🥶 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
    "queue_after": "2026-12-22-rc-knuckle-cracking",
    "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets midnight Pacific = 1:30 PM IST); today's upload was already used on 22 Dec 4:20 PM IST (gum, wdOvlqMOeNA), per get_action_history. Queue: rc-008 (watermelon), rc-009 (onion), rc-010 (brain freeze), rc-011 (knuckles), then this video.",
-   "description_and_tags": "see metadata.md"}
+   "description_and_tags": "see metadata.md",
+   "version": "v2 (upload video_url)"
+  }
  ],
- "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/7de1478fedfc0c6a6bfb396c3547dd80a1854cf5/episodes/2026-12-23-rc-goosebumps/main.mp4",
- "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/7de1478fedfc0c6a6bfb396c3547dd80a1854cf5/episodes/2026-12-23-rc-goosebumps/cover.jpg"
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/1d2b6061c2509fae4777866c1600ea25d80acb56/episodes/2026-12-23-rc-goosebumps/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/7de1478fedfc0c6a6bfb396c3547dd80a1854cf5/episodes/2026-12-23-rc-goosebumps/cover.jpg",
+ "version": "v2",
+ "v1_video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/7de1478fedfc0c6a6bfb396c3547dd80a1854cf5/episodes/2026-12-23-rc-goosebumps/main.mp4",
+ "v2_notes": "Polished on 23 Dec at Ansh's request: new SCARED? jump cutaway, sticker cards with pop-in/pop-out, shivering hairs, bump rings, nerve signal pulses, stem-cell rings, 4 sprouting hairs, breathing cat; whip/zoom/swipe transitions at every cut; word-by-word captions (Archivo Black, spoken word yellow); scored music bed (FluidR3 pizzicato/marimba/bass/drums, stop before the twist, ducked under the voice). Instagram still has v1 (posted before the polish)."
 }
