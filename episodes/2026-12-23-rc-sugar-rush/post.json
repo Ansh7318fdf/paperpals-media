@@ -1,0 +1,25 @@
+{
+ "episode": "2026-12-23-rc-sugar-rush",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), Myth / surprising study: downtown sidewalk (bouncing kid with orbiting candies and zaps, his mom, a scientist) + new SUGAR TEST board (drink cup with NO SUGAR / fake SUGAR! labels and 0 g, HYPER meter, 23 study papers, thought cloud); SUGAR RUSH?, TESTED!, SUGAR-FREE, FULL OF SUGAR!, MORE HYPER, WATCHED CLOSER, CRITICIZED, ZERO SUGAR, 23 STUDIES, NO CHANGE, IN THEIR HEADS",
+ "voice": "Kokoro am_michael 1.2 (free). ElevenLabs skipped: its download hosts are still blocked in the cloud sandbox (HTTP 403), so no credits were spent.",
+ "length_s": 21.7,
+ "items": [
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "pending"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "Does Sugar Really Make Kids Hyper? Scientists Tested It 🍭 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "queue_after": "2026-12-23-rc-goosebumps",
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets midnight Pacific = 1:30 PM IST); today's upload was used at 4:25 PM IST by the oldest queued video (rc-008 watermelon, 7L2Ag36tvLQ). Queue: rc-009 (onion), rc-010 (brain freeze), rc-011 (knuckles), rc-012 (goosebumps v2), then this video.",
+   "description_and_tags": "see metadata.md"
+  }
+ ]
+}

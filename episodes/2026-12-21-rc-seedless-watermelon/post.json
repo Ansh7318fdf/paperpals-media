@@ -4,11 +4,29 @@
  "voice": "Kokoro am_michael 1.2 (free). ElevenLabs not used: its hosts are blocked in the cloud sandbox (HTTP 403).",
  "length_s": 23.8,
  "items": [
-  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "17981555658160328", "posted_at": "2026-12-21T05:07+05:30", "via": "Windsor"},
-  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "How Do Seedless Watermelons Grow Without Seeds? 🍉 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "17981555658160328",
+   "posted_at": "2026-12-21T05:07+05:30",
+   "via": "Windsor"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "posted",
+   "title": "How Do Seedless Watermelons Grow Without Seeds? 🍉 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
    "queue_after": "2026-12-20-rc-swallowed-gum",
-   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST) and get_action_history shows today's upload was used on 20 Dec 4:20 PM IST (rc-005). Queue: rc-006 (plane food), rc-007 (gum), then this video.",
-   "description_and_tags": "see metadata.md"}
+   "description_and_tags": "see metadata.md",
+   "video_id": "7L2Ag36tvLQ",
+   "url": "https://www.youtube.com/watch?v=7L2Ag36tvLQ",
+   "posted_at": "2026-12-23T16:25+05:30",
+   "via": "Windsor (queue, run of 23 Dec 4:17 PM)"
+  }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/4b827f18d67f0afb9bfa44fda9fdcd42bf68e16a/episodes/2026-12-21-rc-seedless-watermelon/main.mp4",
  "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/4b827f18d67f0afb9bfa44fda9fdcd42bf68e16a/episodes/2026-12-21-rc-seedless-watermelon/cover.jpg"

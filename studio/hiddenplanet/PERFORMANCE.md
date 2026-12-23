@@ -1,6 +1,6 @@
 # Hidden Planet — performance (last 30 days)
-Updated 23 Dec 2026, 5:00 AM IST (previous update 22 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
-Channel totals: Instagram 11 followers, 30 reels · YouTube ~16,700 views and 5 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,626 views, 80 % viewed), then Quicksand (1,547), Hum (1,474, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
+Updated 23 Dec 2026, 4:30 PM IST (previous update 23 Dec 5:00 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Channel totals: Instagram 11 followers (unchanged), 30 reels · YouTube ~16,700 views and 5 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,626 views, 80 % viewed), then Quicksand (1,547), Hum (1,474, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
 
 ## Instagram reels
 | Posted (IST) | Topic | Format | Hook (first line) | Length | Views | Reach | Avg watch | Skip rate (<3 s) | Likes | Shares | Saves | Comments |
@@ -32,9 +32,10 @@ Channel totals: Instagram 11 followers, 30 reels · YouTube ~16,700 views and 5 
 | 20 Dec 5:05 PM | Swallowed gum 7-year myth | Myth / relatable (ricks-clips) | You just swallowed your gum | 21.6 s | **1,810** | 1,202 | 11 s | 35 % | 9 | 0 | 0 | 0 |
 | 21 Dec 5:07 AM | How seedless watermelons grow | How / everyday paradox (ricks-clips) | Seedless watermelons have no seeds... so how do farmers grow them? | 23.8 s | 660 | 463 | 12 s | | 7 | 0 | 0 | 0 |
 | 21 Dec 5:20 PM | Why onions make you cry | Why / kitchen science (ricks-clips) | Chopping onions makes you cry because the onion is fighting back | 25.6 s | 1,250 | 1,028 | **8.8 s** | | 5 | 0 | 0 | 0 |
-| 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | 394 | 306 | **8.7 s** | | 2 | 0 | 0 | 0 |
-| 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | **1,052 (first ~11 h)** | 794 | **10.4 s** | | 9 | 0 | 0 | 0 |
-| 23 Dec ~5 AM | Why we get goosebumps (+ hair stem cell twist) | Why / body mystery + twist (ricks-clips) | Goosebumps are your body trying to puff up fur you don't have anymore | 23.0 s | just posted | | | | | | | |
+| 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | 400 | 312 | **8.9 s** | | 2 | 0 | 0 | 0 |
+| 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | **1,332** | 990 | **10.7 s** | | 10 | 0 | 0 | 0 |
+| 23 Dec ~5 AM | Why we get goosebumps (+ hair stem cell twist) | Why / body mystery + twist (ricks-clips) | Goosebumps are your body trying to puff up fur you don't have anymore | 23.0 s | **137 (first ~11 h)** | 100 | 9.7 s | | 0 | 0 | 0 | 0 |
+| 23 Dec ~5 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | just posted | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -56,10 +57,11 @@ Channel totals: Instagram 11 followers, 30 reels · YouTube ~16,700 views and 5 
 | Du4NUNV6W4w | Earth stops spinning | What If (ricks-clips) | 21.1 s | 4 (first data, lagging) | 65 % | | 0 | 0 |
 | M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | uploaded 21 Dec 4:25 PM IST (public), no data yet | | | | |
 | wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | uploaded 22 Dec 4:20 PM IST (public), no data yet | | | | |
+| 7L2Ag36tvLQ | Seedless watermelon | How (ricks-clips) | 23.8 s | uploaded 23 Dec 4:25 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **Relatable "everyday mystery" body/food topics win on Instagram (Hum 2,071, Gum 1,810, Plane food 1,565, Egg 1,413, Onion 1,250).** Abstract physics What Ifs (Earth stops spinning: 176) and abstract How (watermelon 662) lag. 23 Dec AM tests a body "Why" (goosebumps) with a science twist at the end.
-2. **The true-story twist helped watch time: Knuckles hit 1,052 views in its first ~11 h with 10.4 s average watch, up from ~8.7 s on Onion and Brain freeze.** Lead with a surprise about YOU, then give a twist/payoff near the end so people stay.
-3. **Myth-busting stays strong (Lava 2,183, Gum 1,810, Bulls 1,784, Knuckles 1,052 fast start).** Keep alternating Myth with Why/How, and keep 20-25 s.
-4. **On YouTube, 20-25 s ricks-clips Shorts keep viewers to the end (Hum 82 %, Everyone Jumps 80 %);** What-if physics still leads YouTube (Gun in space 3,626). YouTube numbers lag 2-3 days, and the daily Windsor upload limit means a 4-5 video queue (oldest first).
-5. **Saves and shares are still ~0.** Posting time (5 AM vs 5 PM IST) doesn't explain the hits. Ask a personal question people want to answer ("What gives you goosebumps every time?") or a "tag a friend who..." line.
+1. **Myth-busting with a real study is our strongest Instagram format right now: Knuckles grew to 1,332 views (10.7 s avg watch) in a day, after Gum 1,810, Lava 2,183 and Bulls 1,784.** 23 Dec PM tests a parenting myth (sugar and hyper kids) built around a surprising experiment.
+2. **Goosebumps (body "Why" with a late twist) started slowly: 137 views in its first ~11 h, 9.7 s watch, 0 likes.** Brain freeze (How fix) was also weak (400). The relatable body "Why" isn't enough on its own; the first line has to promise a surprise or bust a belief.
+3. **Hooks that challenge something people believe ("won't give you arthritis", "you just swallowed your gum") beat soft explainers.** Keep the twist/payoff in the last 3 s and keep 20-25 s.
+4. **On YouTube, 20-25 s ricks-clips Shorts keep viewers to the end (Hum 82 %, Everyone Jumps 80 %);** What-if physics still leads YouTube (Gun in space 3,626). YouTube numbers lag 2-3 days (Windsor shows no new data since 20 Dec), and the 1-a-day Windsor upload limit leaves a queue of 5 videos (rc-009 to rc-013).
+5. **Saves and shares are still ~0 and followers are flat at 11.** Try a caption question people want to answer about themselves ("Did your parents ban sugar at parties?") or a "send this to a parent who..." line.
