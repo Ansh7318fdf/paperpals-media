@@ -7,7 +7,10 @@
   {
    "id": "ig",
    "platform": "instagram",
-   "status": "pending"
+   "status": "posted",
+   "media_id": "17925630888466803",
+   "posted_at": "2026-12-23T17:15+05:30",
+   "via": "Windsor"
   },
   {
    "id": "yt",
@@ -21,5 +24,7 @@
    "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets midnight Pacific = 1:30 PM IST); today's upload was used at 4:25 PM IST by the oldest queued video (rc-008 watermelon, 7L2Ag36tvLQ). Queue: rc-009 (onion), rc-010 (brain freeze), rc-011 (knuckles), rc-012 (goosebumps v2), then this video.",
    "description_and_tags": "see metadata.md"
   }
- ]
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/011234db069ae242727c2df7a7403a26879c0cf0/episodes/2026-12-23-rc-sugar-rush/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/011234db069ae242727c2df7a7403a26879c0cf0/episodes/2026-12-23-rc-sugar-rush/cover.jpg"
 }
