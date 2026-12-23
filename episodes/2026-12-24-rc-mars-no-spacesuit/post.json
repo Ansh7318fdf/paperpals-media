@@ -1,0 +1,30 @@
+{
+ "episode": "2026-12-24-rc-mars-no-spacesuit",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), What If + movie myth + true story: new MARS set (sky dome, red plain, hab with open hatch) + new 1966 LAB set (vacuum chamber with porthole, console, AIR gauge, lever, alarm), sepia flashback; NO SUIT?, MOVIES clapperboard, BOOM? + red X, NOPE!, AIR panel, 100x THINNER, SPIT BOILS, 37°C, 15 s countdown + blackout, TRUE STORY, 1966, SUIT LEAK!, SPIT BUBBLED, FAINTED, AIR BACK IN, HE WAS FINE",
+ "voice": "Kokoro am_michael 1.2 (free). ElevenLabs skipped: its download hosts are still blocked in the cloud sandbox (HTTP 403), so no credits were spent.",
+ "length_s": 23.2,
+ "items": [
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18102602939395077",
+   "posted_at": "2026-12-24T05:13+05:30",
+   "via": "Windsor"
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "What Happens on Mars Without a Spacesuit? 🚀 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "queue_after": "2026-12-23-rc-sugar-rush",
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets midnight Pacific = 1:30 PM IST); today's upload was used on 23 Dec 4:21 PM IST (rc-008 watermelon, get_action_history). Queue: rc-009 (onion), rc-010 (brain freeze), rc-011 (knuckles), rc-012 (goosebumps v2), rc-013 (sugar), then this video.",
+   "description_and_tags": "see metadata.md"
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/c863a0e61c6371d136010366d990d5176a07d0c2/episodes/2026-12-24-rc-mars-no-spacesuit/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/c863a0e61c6371d136010366d990d5176a07d0c2/episodes/2026-12-24-rc-mars-no-spacesuit/cover.jpg"
+}
