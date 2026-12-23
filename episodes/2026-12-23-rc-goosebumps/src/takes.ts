@@ -20,9 +20,11 @@ const t = T;
 export const TAKES: Take[] = [
   {name: 'hook', why: 'MS: he shivers in the snow, GOOSEBUMPS then NO FUR!; push in', keys: [
     K(R.hook, ['youngman', 'prop:heroup'], 'MS', 14, 4, 38, {push: 1.1})]},
-  {name: 'muscle', why: 'cut to the board: the skin drops in, three hairs lie flat, a tiny red muscle at each; push in', keys: [
+  {name: 'muscle', why: 'cut to the board: the skin drops in, three hairs lie flat, a tiny red muscle at each; push in, then COLD and the hairs shiver', keys: [
     K(R.muscle, 'prop:skin', 'MCU', 8, 3, 38, {push: 1.06})]},
-  {name: 'pull', why: 'COLD / SCARED, the muscles squeeze, the hairs spring upright, bumps rise: dolly in on the hairs', keys: [
+  {name: 'scared', why: 'cutaway: he jumps back, SCARED?; fast push-in from the other side with a kick on the jump', keys: [
+    K(R.scared, ['youngman', 'prop:heroup'], 'MCU', -16, 5, 36, {push: 1.12})]},
+  {name: 'pull', why: 'the muscles squeeze, the hairs spring upright, bumps rise: dolly in on the hairs', keys: [
     K(R.pull, 'prop:skin', 'MCU', -6, 3, 38, {push: 1.02}),
     K(t('pull', 'pulls') - 0.15, 'prop:skin2', 'MCU', -2, 3, 38, {move: 'dolly', lead: 0.2, dur: 0.9, push: 1.04})]},
   {name: 'fur', why: 'tilt down to the animal panel: a calm cat slides in, warm air circles in its fur', keys: [
@@ -42,6 +44,6 @@ export const TAKES: Take[] = [
     K(R.nerve, 'prop:skin', 'MCU', -10, 3, 38, {push: 1.02}),
     K(t('nerve', 'grow') - 0.2, 'prop:skin2', 'MCU', 2, 2, 36, {move: 'arc', lead: 0.2, dur: 0.8, push: 1.05})]},
 ];
-export const KICKS: Kick[] = [{t: t('cat', 'bigger') - 3 / 30, a: 0.3, z: 0.01}, {t: t('twist', 'not') - 2 / 30, a: 0.25, z: 0.01}];
+export const KICKS: Kick[] = [{t: R.scared + 1 / 30, a: 0.35, z: 0.015}, {t: t('cat', 'bigger') - 3 / 30, a: 0.3, z: 0.01}, {t: t('twist', 'not') - 2 / 30, a: 0.25, z: 0.01}];
 export const WHIPS: Whip[] = [];
 export const FLASHES: Flash[] = [];

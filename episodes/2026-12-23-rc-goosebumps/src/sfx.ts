@@ -11,7 +11,9 @@ export const SFX: Sfx[] = [
   cue(w('hook', 'fur', -3), 'stamp', 'NO FUR!'),
   cut('muscle', 'cut to the board'),
   cue(w('muscle', 'tiny', -3), 'pop', 'tiny muscles + TINY MUSCLE'),
-  cue(w('pull', 'pulls', -1), 'swish', 'the hairs spring upright'),
+  cut('scared', 'cut to the hero jumping'),
+  cue(SHOT_START.scared / 30, 'boing', 'he jumps back, SCARED?'),
+  cut('pull', 'cut back to the board'),
   cue(w('pull', 'straight', -3), 'ding', 'HAIR UP!'),
   cue(SHOT_START.fur / 30 + 1 / 30, 'slide', 'the cat slides in'),
   cue(w('cat', 'bigger', -4), 'boing', 'the cat puffs up'),
@@ -20,6 +22,7 @@ export const SFX: Sfx[] = [
   cue(w('twist', 'not', -3), 'stamp', 'NOT USELESS!'),
   cut('hair', 'cut to the board'),
   cue(w('hair', 'Harvard', -3), 'paper', 'HARVARD 2020'),
+  cue(SHOT_START.nerve / 30 - WHOOSH_LEAD, 'whoosh_soft', 'swipe up to the skin'),
   cue(w('nerve', 'wakes', -3), 'pop', 'stem cells pop awake'),
   cue(w('nerve', 'grow', -3), 'chime_up', 'new hair sprouts, NEW HAIR!'),
 ];

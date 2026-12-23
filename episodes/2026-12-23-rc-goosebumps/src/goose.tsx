@@ -8,7 +8,7 @@ import {BOARD, BCX, BCY, bw, PXW, SKIN_Y, DERM_Y, SKIN_B, ROOT_Y, HAIR_L, HAIRS,
 
 const INK = '#241726', FONT = '"Archivo Black", Impact, sans-serif';
 const BOX = new THREE.BoxGeometry(1, 1, 1), PLANE = new THREE.PlaneGeometry(1, 1), CYL = new THREE.CylinderGeometry(1, 1, 1, 20), SPH = new THREE.SphereGeometry(1, 22, 16);
-const CONE = new THREE.ConeGeometry(1, 1, 16), DISC = new THREE.CircleGeometry(1, 40), RING = new THREE.TorusGeometry(1, 0.035, 6, 48);
+const CONE = new THREE.ConeGeometry(1, 1, 16), DISC = new THREE.CircleGeometry(1, 40), RING = new THREE.TorusGeometry(1, 0.035, 6, 48), RING2 = new THREE.TorusGeometry(1, 0.1, 6, 48);
 const WEDGE = (() => { const s = new THREE.Shape(); s.moveTo(0, 0); s.lineTo(1, -0.45); s.lineTo(1, 0.45); s.lineTo(0, 0);
   const g = new THREE.ExtrudeGeometry(s, {depth: 1, bevelEnabled: false}); g.rotateX(-Math.PI / 2); g.translate(-0.5, 0, 0); g.computeVertexNormals(); return g; })();
 const cv = (w: number, h: number) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
@@ -52,10 +52,13 @@ class Build {
 
 
 const CREAM = '#f3e9d2', RED = '#d0202a';
-const plaque = (key: string, lines: [string, string, number][], bg = CREAM, W = 768, H = 300, icon?: (g: CanvasRenderingContext2D, w: number, h: number) => void) => card('pl:' + key, W, H, (g, w, h) => {
-  g.fillStyle = bg; g.beginPath(); g.roundRect(9, 9, w - 18, h - 18, 40); g.fill(); g.lineWidth = 18; g.strokeStyle = INK; g.stroke();
+const plaque = (key: string, lines: [string, string, number][], bg = CREAM, W = 768, H = 300, icon?: (g: CanvasRenderingContext2D, w: number, h: number) => void) => card('pl2:' + key, W, H, (g, w, h) => {
+  const sh = Math.round(h * 0.09);
+  g.fillStyle = 'rgba(36,23,38,0.92)'; g.beginPath(); g.roundRect(9 + sh * 0.6, 9 + sh, w - 18 - sh * 0.6, h - 18 - sh, 40); g.fill();   // hard sticker shadow
+  g.fillStyle = bg; g.beginPath(); g.roundRect(9, 9, w - 18 - sh * 0.6, h - 18 - sh, 40); g.fill(); g.lineWidth = 18; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = 'rgba(255,255,255,0.18)'; g.beginPath(); g.roundRect(26, 22, w - 52 - sh * 0.6, (h - 18 - sh) * 0.32, 24); g.fill();   // soft top sheen
   const left = icon ? h * 0.9 : 0; if (icon) { g.save(); icon(g, h * 0.95, h); g.restore(); }
-  const n = lines.length; lines.forEach(([t, col, size], i) => { g.fillStyle = col; fit(g, t, w - 90 - left, size); g.fillText(t, (w + left) / 2, h * (i + 0.5) / n + 6); });
+  const cw = w - sh * 0.6, ch = h - sh, n = lines.length; lines.forEach(([t, col, size], i) => { g.fillStyle = col; fit(g, t, cw - 90 - left, size); g.fillText(t, (cw + left) / 2, ch * (i + 0.5) / n + 6); });
 });
 
 
@@ -142,7 +145,7 @@ export const GooseSet: React.FC = () => {
 
 // ---------------- story props ----------------
 export type GsFx = {t: number; face: V3; ff: V3; snow?: number;
-  gooseTag?: number; furTag?: number; barelyTag?: number; uselessTag?: number;
+  gooseTag?: number; shiverSkin?: number; furTag?: number; barelyTag?: number; uselessTag?: number;
   skin?: number; muscle?: number; contract?: number; hairUp?: number; muscleTag?: number; coldTag?: number; scaredTag?: number; upTag?: number;
   cat?: number; catOut?: number; puff?: number; warm?: number; warmTag?: number; biggerTag?: number;
   mouse?: number; harvardTag?: number; miceTag?: number; nerve?: number; nerveTag?: number; stem?: number; stemTag?: number; sprout?: number; newTag?: number};
@@ -157,8 +160,16 @@ const NERVE_PTS: [number, number][] = [[70, 415], [140, 404], [210, 414], [262, 
 export const GooseFX: React.FC<{fx: GsFx}> = ({fx}) => {
   const t = fx.t, F = fx.face, els: React.ReactNode[] = [];
   const tag = (key: string, k: number | undefined, P: V3, lines: [string, string, number][], bg: string, w: number, h: number, rot = 0, wob = 0.03) => {
-    if (!k || k <= 0) return; const s = pop(k), r = rot + wob * Math.sin(t * 5.5 + key.length) * Math.min(1, k * 1.5), dy = 0.012 * Math.sin(t * 3.2 + key.length);
-    els.push(<mesh key={key} geometry={PLANE} material={tm(plaque(key, lines, bg, 768, Math.round(768 * h / w)), key)} position={[P[0], P[1] + dy + (1 - cl(k * 1.3)) * 0.25, P[2]]} rotation={[0, 0, r]} scale={[w * s, h * s, 1]} />);
+    if (!k) return; const sgn = key.length % 2 ? 1 : -1;
+    let s: number, r: number, dy: number, sx = 1;
+    if (k > 0) {   // entering: drop in, overshoot, swing and settle
+      s = pop(k); r = rot + wob * Math.sin(t * 5.5 + key.length) * Math.min(1, k * 1.5) + sgn * 0.35 * Math.pow(1 - cl(k), 2);
+      dy = 0.012 * Math.sin(t * 3.2 + key.length) + (1 - cl(k * 1.3)) * 0.25; sx = 1 + 0.12 * Math.sin(Math.PI * cl(k)) ;
+    } else {       // leaving (k = -remaining): a quick swell, then shrink and flick away
+      const m = -k; s = m > 0.65 ? 1 + 0.12 * (1 - m) / 0.35 : 1.12 * Math.pow(m / 0.65, 1.4); r = rot - sgn * 0.3 * (1 - m); dy = 0.08 * (1 - m);
+      if (s < 0.03) return;
+    }
+    els.push(<mesh key={key} geometry={PLANE} material={tm(plaque(key, lines, bg, 768, Math.round(768 * h / w)), key)} position={[P[0], P[1] + dy, P[2]]} rotation={[0, 0, r]} scale={[w * s * sx, h * s / Math.sqrt(sx), 1]} />);
   };
   // ---- snow on the sidewalk (cold!) ----
   if ((fx.snow ?? 0) > 0) for (let i = 0; i < 34; i++) {
@@ -167,6 +178,7 @@ export const GooseFX: React.FC<{fx: GsFx}> = ({fx}) => {
     els.push(<mesh key={'sn' + i} geometry={SPH} material={cm('#cfe6f7')} position={[x, y, z]} scale={0.016 * (0.7 + 0.6 * u2) * cl(fx.snow!)} />);
   }
   tag('goose', fx.gooseTag, [F[0] + 0.1, F[1] + 0.5, F[2] + 0.1], [['GOOSEBUMPS', INK, 170]], CREAM, 0.68, 0.2, -0.04);
+  tag('scaredH', fx.scaredTag, [F[0] + 0.12, F[1] + 0.52, F[2] + 0.12], [['SCARED?', '#ffffff', 190]], RED, 0.6, 0.2, 0.06);
   tag('fur', fx.furTag, [F[0] + 0.1, F[1] + 0.5, F[2] + 0.12], [['NO FUR!', '#ffffff', 190]], RED, 0.5, 0.2, 0.05);
   tag('barely', fx.barelyTag, [F[0] + 0.1, F[1] + 0.5, F[2] + 0.1], [['BARELY HELPS', INK, 160]], CREAM, 0.72, 0.2, -0.04);
   tag('useless', fx.uselessTag, [(F[0] + fx.ff[0]) / 2 + 0.1, 1.8, (F[2] + fx.ff[2]) / 2 + 0.14], [['NOT USELESS!', '#ffffff', 160]], RED, 1.0, 0.28, 0.04);
@@ -178,10 +190,12 @@ export const GooseFX: React.FC<{fx: GsFx}> = ({fx}) => {
     band('derm', DERM_Y, SKIN_B, DERM, 0.004); band('epi', SKIN_Y, DERM_Y, EPI, 0.006);
     HAIRS.forEach((x, i) => {
       const lag = cl(up * 1.25 - i * 0.12), u = lag < 1 ? 1 + 1.6 * Math.pow(lag - 1, 3) + 0.6 * Math.pow(lag - 1, 2) : 1;   // overshoot
-      const ang = 1.15 - 1.1 * cl(u, 0, 1.15) + 0.03 * Math.sin(t * 3 + i);
+      const ang = 1.15 - 1.1 * cl(u, 0, 1.15) + 0.03 * Math.sin(t * 3 + i) + 0.05 * (fx.shiverSkin ?? 0) * Math.sin(t * 40 + i * 2);
       const sy = SKIN_Y + dy, ry = ROOT_Y + dy, bump = 5 + 22 * cl(lag);
       // the bump rising on the surface
       const bp = bw(x, sy, 0.008); els.push(<mesh key={'bump' + i} geometry={SPH} material={cm(EPI)} position={bp} scale={[40 * PXW * k, bump * PXW * k, 0.004]} />);
+      if (lag > 0.35 && lag < 1) { const u2 = (lag - 0.35) / 0.65, rs = (20 + 60 * u2) * PXW, rw = 1 - u2;
+        els.push(<mesh key={'bring' + i} geometry={RING2} material={cm(HAIRC)} position={bw(x, sy - 8, 0.02)} scale={[rs, rs * 0.55, rs * 0.2 * rw + 0.0005]} />); }
       // follicle + root bulb
       els.push(seg('fol' + i, [x, ry], [x, sy], 18 * k, cm(FOL), 0.009));
       els.push(<mesh key={'bulb' + i} geometry={SPH} material={cm(FOL)} position={bw(x, ry, 0.01)} scale={[16 * PXW * k, 16 * PXW * k, 0.004]} />);
@@ -199,16 +213,22 @@ export const GooseFX: React.FC<{fx: GsFx}> = ({fx}) => {
       for (let j = 0; j < NERVE_PTS.length - 1; j++) { const p = cl(n - j); if (p <= 0) break; const a = NERVE_PTS[j], b = NERVE_PTS[j + 1];
         els.push(seg('nv' + j, [a[0], a[1] + dy], [a[0] + (b[0] - a[0]) * p, a[1] + dy + (b[1] - a[1]) * p], 9, cm(NERVE), 0.014)); }
       const br = cl(n - (NERVE_PTS.length - 2)); if (br > 0) els.push(seg('nvb', [262, 402 + dy], [262 + (307 - 262) * br, 402 + dy + (363 - 402) * br], 7, cm(NERVE), 0.014)); }
+    if ((fx.nerve ?? 0) > 0.25) { const L: number[] = [0]; for (let j = 1; j < NERVE_PTS.length; j++) L.push(L[j - 1] + Math.hypot(NERVE_PTS[j][0] - NERVE_PTS[j - 1][0], NERVE_PTS[j][1] - NERVE_PTS[j - 1][1]));
+      const tot = L[L.length - 1], reach = tot * fx.nerve!;
+      for (let q = 0; q < 3; q++) { const d = ((t * 1.7 + q / 3) % 1) * tot; if (d > reach) continue; let j = 1; while (j < L.length - 1 && L[j] < d) j++;
+        const a = NERVE_PTS[j - 1], b = NERVE_PTS[j], u = (d - L[j - 1]) / (L[j] - L[j - 1]);
+        els.push(<mesh key={'np' + q} geometry={SPH} material={cm('#fff3b0')} position={bw(a[0] + (b[0] - a[0]) * u, a[1] + dy + (b[1] - a[1]) * u, 0.02)} scale={[10 * PXW, 10 * PXW, 0.004]} />); } }
     // stem cells at the middle root, pulsing awake
     if ((fx.stem ?? 0) > 0) [[282, 372], [318, 372], [300, 402]].forEach(([sx, sy2], j) => { const q = pop(fx.stem!) * (1 + 0.18 * Math.sin(t * 9 + j * 2));
       els.push(<mesh key={'stem' + j} geometry={SPH} material={cm(STEM)} position={bw(sx, sy2 + dy, 0.016)} scale={[11 * PXW * q, 11 * PXW * q, 0.004]} />); });
+    if ((fx.stem ?? 0) > 0) for (let q = 0; q < 2; q++) { const u = (t * 1.4 + q * 0.5) % 1, rs = (18 + 46 * u) * PXW * cl(fx.stem! * 2);
+      els.push(<mesh key={'sring' + q} geometry={RING2} material={cm(STEM)} position={bw(300, 385 + dy, 0.018)} scale={[rs, rs, 0.004 * (1 - u) + 0.0004]} />); }
     // new hairs sprouting between the old ones
-    if ((fx.sprout ?? 0) > 0) [245, 355].forEach((sx, j) => { const L = 95 * sm(cl(fx.sprout! * 1.2 - j * 0.15)); if (L <= 2) return;
+    if ((fx.sprout ?? 0) > 0) [245, 355, 140, 460].forEach((sx, j) => { const L = 95 * pop(cl(fx.sprout! * 1.35 - j * 0.12)) * (j > 1 ? 0.8 : 1); if (L <= 2) return;
       els.push(seg('spr' + j, [sx, SKIN_Y + dy], [sx + 6 * Math.sin(t * 3 + j), SKIN_Y + dy - L], 8, cm(HAIRC), 0.012)); });
   }
   tag('muscle', fx.muscleTag, bw(300, 58, 0.05), [['TINY MUSCLE', INK, 170]], YEL, 0.92, 0.21, -0.02, 0.015);
-  tag('cold', fx.coldTag, bw(160, 66, 0.05), [['COLD', '#ffffff', 190]], BLUE, 0.56, 0.21, -0.04);
-  tag('scared', fx.scaredTag, bw(440, 66, 0.06), [['SCARED', '#ffffff', 190]], RED, 0.64, 0.21, 0.04);
+  tag('cold', fx.coldTag, bw(300, 66, 0.05), [['COLD', '#ffffff', 190]], BLUE, 0.56, 0.21, -0.04);
   tag('up', fx.upTag, bw(300, 58, 0.05), [['HAIR UP!', INK, 190]], YEL, 0.76, 0.21, 0.03);
   tag('nerveT', fx.nerveTag, bw(300, 58, 0.05), [['NERVE', INK, 190]], YEL, 0.59, 0.21, -0.03);
   tag('newT', fx.newTag, bw(300, 58, 0.06), [['NEW HAIR!', '#ffffff', 180]], GRN, 0.78, 0.21, 0.03);
@@ -216,7 +236,7 @@ export const GooseFX: React.FC<{fx: GsFx}> = ({fx}) => {
   // ---- the animal panel ----
   if ((fx.cat ?? 0) > 0) { const k = cl(fx.cat!), out = sm(fx.catOut ?? 0), pf = fx.puff ?? 0, puffed = pf > 0;
     const q = puffed ? pop(pf) * (1 + 0.025 * Math.sin(t * 30) * cl(pf)) : 1, dx = (1 - sm(k)) * 300 - out * 120, hop = puffed ? 12 * Math.sin(Math.PI * cl(pf * 1.4)) : 4 * Math.sin(t * 4);
-    const W = 360 * PXW * q * Math.max(0.001, 1 - out), H = 240 * PXW * q * Math.max(0.001, 1 - out);
+    const br = 1 + 0.025 * Math.sin(t * (puffed ? 9 : 3.4)); const W = 360 * PXW * q * Math.max(0.001, 1 - out) / Math.sqrt(br), H = 240 * PXW * q * Math.max(0.001, 1 - out) * br;
     if (out < 0.98) els.push(<mesh key="cat" geometry={PLANE} material={tm(catTex(puffed), puffed ? 'gcatP' : 'gcat', true)} position={bw(ANIMAL[0] + dx, ANIMAL[1] - hop, 0.02)} rotation={[0, 0, 0.03 * Math.sin(t * 2.2)]} scale={[W, H, 1]} />);
     // warm air trapped in the fur: little orange puffs circling over the body
     if ((fx.warm ?? 0) > 0 && out < 0.5) for (let i = 0; i < 6; i++) { const a = t * 1.6 + i * 1.05, wq = pop(cl(fx.warm! * 1.3 - i * 0.08));
