@@ -1,0 +1,1 @@
+Long-form 16:9 kit = the ricks-clips code with: camera.ts ASPECT = 16/9 and SINGLE head widths {ECU 0.42, CU 0.3, MCU 0.21, MS 0.15}; Root.tsx 1280x720; engine/tools/heads.ts (head boxes for the overlay layout) + rig_ouch/crack/shiver patches + clean_look.
