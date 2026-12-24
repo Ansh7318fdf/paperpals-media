@@ -1,7 +1,9 @@
 {
  "episode": "2026-12-24-long-winter-myths",
- "format": "long-form 16:9 (8:48), ricks-clips engine at 1280x720 + 2D overlay graphics in post",
+ "format": "long-form 16:9, 8:48, 1280x720 (ricks-clips engine in 16:9 + 2D overlay layer), Kokoro am_michael 1.05, scored music",
  "items": [
-  {"id": "yt", "platform": "youtube", "status": "in_production", "note": "Ansh asked (24 Dec) for this to take the next free YouTube slot before the queued Shorts. Being rendered in another session; no main.mp4 yet."}
- ]
+  {"id": "yt", "platform": "youtube", "status": "posted", "video_id": "gd07IlciBXk", "url": "https://www.youtube.com/watch?v=gd07IlciBXk", "privacy": "public", "category_id": "28", "made_for_kids": false,
+   "title": "Everything You Know About the Cold Is Wrong (Winter Myths vs Science)", "posted_at": "2026-12-24T17:29+05:30", "thumbnail": "custom thumbnail.jpg set via Windsor", "via": "Windsor"}
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/de35b6858cf5b96a08a7eb1119799befeba2c9eb/episodes/2026-12-24-long-winter-myths/main.mp4"
 }
