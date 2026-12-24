@@ -9,12 +9,12 @@
    "id": "yt",
    "platform": "youtube",
    "status": "pending_youtube",
-   "priority": "upload FIRST at the next Windsor reset (Ansh's direct request), before the older queue",
+   "priority": "upload FIRST at the next Windsor reset (25 Dec 1:30 PM IST), before the older queue (Ansh's direct request)",
    "title": "Do You Really Lose Most Heat Through Your Head? 🧢 #shorts",
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
-   "error": "Not attempted yet: Windsor's 1 YouTube upload a day was used on 23 Dec 4:21 PM IST; resets 24 Dec 1:30 PM IST. The upload is planned for about 1:35 PM IST from the chat session.",
+   "error": "Not uploaded on 24 Dec: the reminder to upload it at 1:36 PM IST was delivered late into a busy session, and that day's single Windsor YouTube upload went to the long-form winter myths video at ~5:30 PM IST (gd07IlciBXk), which Ansh had also asked to go first. A second upload the same day would be refused (1 a day).",
    "description_and_tags": "see metadata.md"
   }
  ],
