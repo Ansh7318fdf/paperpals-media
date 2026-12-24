@@ -1,6 +1,6 @@
 # Hidden Planet — performance (last 30 days)
-Updated 24 Dec 2026, 4:45 AM IST (previous update 23 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
-Channel totals: Instagram 11 followers (unchanged), 31 reels · YouTube ~18,700 views and 6 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (1,943, 74 %), Quicksand (1,547), Hum (1,473, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
+Updated 24 Dec 2026, 4:30 PM IST (previous update 24 Dec 4:45 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 views and 6 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (1,943, 74 %), Quicksand (1,547), Hum (1,473, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
 
 ## Instagram reels
 | Posted (IST) | Topic | Format | Hook (first line) | Length | Views | Reach | Avg watch | Skip rate (<3 s) | Likes | Shares | Saves | Comments |
@@ -35,7 +35,9 @@ Channel totals: Instagram 11 followers (unchanged), 31 reels · YouTube ~18,700 
 | 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | 400 | 312 | **8.9 s** | | 2 | 0 | 0 | 0 |
 | 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | **1,343** | 1,000 | **10.7 s** | | 11 | 0 | 0 | 0 |
 | 23 Dec ~5 AM | Why we get goosebumps (+ hair stem cell twist) | Why / body mystery + twist (ricks-clips) | Goosebumps are your body trying to puff up fur you don't have anymore | 23.0 s | 138 (stalled) | 101 | 9.7 s | | 0 | 0 | 0 | 0 |
-| 23 Dec 5:13 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | **1,875 (first ~11 h)** | 1,253 | **14.3 s (best ever)** | | **14** | 1 | 1 | 0 |
+| 23 Dec 5:13 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | **1,876** | 1,255 | **14.3 s (best ever)** | | **14** | 1 | 1 | 0 |
+| 24 Dec 5:13 AM | Mars without a spacesuit + 1966 NASA vacuum story | What If / movie myth + true story (ricks-clips) | Step onto Mars without a spacesuit. Would you explode? | 23.2 s | 149 (stalled, ~11 h) | 114 | 10.9 s | | 2 | 0 | 0 | 0 |
+| 24 Dec 5:31 PM | Wet sand moved Egyptian statues (tomb painting + 2014 physics test) | Ancient mystery + real experiment (ricks-clips) | This 4,000-year-old painting hides a trick for moving giant statues | 23.7 s | just posted | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -60,8 +62,8 @@ Channel totals: Instagram 11 followers (unchanged), 31 reels · YouTube ~18,700 
 | 7L2Ag36tvLQ | Seedless watermelon | How (ricks-clips) | 23.8 s | uploaded 23 Dec 4:25 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **Myth-busting built around a surprising experiment is our best Instagram format, and it's getting better: Sugar & kids hit 1,875 views with a 14.3 s average watch (our best ever) and the first share + save in days, in ~11 h.** Knuckles (1,343), Gum (1,810), Lava (2,183) and Bulls (1,783) back it up. Keep the "you believe X, a real test says Y" shape.
-2. **Plain body "Why" explainers stall: Goosebumps froze at 138 views, Brain freeze 400.** The first line must bust a belief or promise a surprise.
-3. **On YouTube the first ricks-clips Why got real reach: Airplane food 1,943 views (74 % viewed)** in its first data, next to Hum (82 %) and Everyone Jumps (80 %). 20-25 s keeps people to the end; space/physics what-ifs still lead (Gun in space 3,629).
-4. **24 Dec AM tests a combo: a space what-if + movie myth ("you'd explode") + a true story twist (the 1966 NASA vacuum accident).** If it beats ~1,300 IG views in 12 h, mix true-story twists into more myth videos.
-5. **Saves/shares are still near zero and followers flat at 11.** Keep a caption question about the viewer ("Did you think you'd explode?") plus a "send this to a friend who..." line; it gave Sugar its first share.
+1. **"You believe X, a real test says Y" is still our winner on Instagram: Sugar & kids 1,876 views with a 14.3 s average watch (best ever) + a share and a save**, next to Gum (1,810), Knuckles (1,344), Lava (2,183) and Bulls (1,784). Keep a real experiment at the heart of the story.
+2. **The 24 Dec AM combo test failed: Mars without a spacesuit (space what-if + movie myth + true story) stalled at 149 views in ~11 h**, like Goosebumps (138) and Brain freeze (400). A hook that sounds like a sci-fi question doesn't beat a belief the viewer holds about daily life. Don't stack three formats in 23 s.
+3. **On YouTube the first data still favours physics/space what-ifs (Gun in space 3,629) and 20-25 s explainers that keep 74-82 % viewed (Airplane food, Hum, Everyone jumps).** YouTube data for 20-24 Dec uploads hasn't arrived yet (2-3 day lag).
+4. **24 Dec PM tests a new shape: an ancient mystery solved by a modern experiment (wet sand + the 4,000-year-old painting).** If it beats ~1,300 IG views in 12 h, do more "old mystery, new test" stories (history + science).
+5. **Saves/shares are still near zero and followers flat at 11.** Keep a caption question about the viewer plus a "send this to a friend who..." line; it gave Sugar its first share.

@@ -1,0 +1,13 @@
+{
+ "episode": "2026-12-24-rc-wet-sand",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), ancient mystery + real experiment: new DESERT, TOMB CLIFF (our drawing of the Djehutihotep painting) and LAB sets",
+ "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts blocked in the sandbox, HTTP 403)",
+ "length_s": 23.7,
+ "items": [
+  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "18136720702692703", "posted_at": "2026-12-24T17:31+05:30", "account": "17841465838691789", "via": "Windsor instagram_create_video_post", "share_to_feed": true},
+  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "How Egyptians Moved Giant Statues (The Secret Was Water) #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+   "error": "Not attempted: Windsor's 1 YouTube upload a day for 24 Dec was used by the long-form video (gd07IlciBXk, 5:29 PM IST). Queue after the older pending Shorts (rc-015 first, then rc-009 ... rc-014).", "description_and_tags": "see metadata.md"}
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/53845f70a46e5b794b8fefb7341a157b19a7afff/episodes/2026-12-24-rc-wet-sand/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/53845f70a46e5b794b8fefb7341a157b19a7afff/episodes/2026-12-24-rc-wet-sand/cover.jpg"
+}
