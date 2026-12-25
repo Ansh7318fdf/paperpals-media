@@ -1,5 +1,5 @@
 # Hidden Planet — performance (last 30 days)
-Updated 24 Dec 2026, 4:30 PM IST (previous update 24 Dec 4:45 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Updated 25 Dec 2026, 4:30 AM IST (previous update 24 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
 Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 views and 6 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (1,943, 74 %), Quicksand (1,547), Hum (1,473, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
 
 ## Instagram reels
@@ -35,9 +35,10 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | 22 Dec ~5 AM | How to stop a brain freeze | How / try-it fix (ricks-clips) | Brain freeze? There's a fix, and it's already in your mouth | 20.5 s | 400 | 312 | **8.9 s** | | 2 | 0 | 0 | 0 |
 | 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | **1,343** | 1,000 | **10.7 s** | | 11 | 0 | 0 | 0 |
 | 23 Dec ~5 AM | Why we get goosebumps (+ hair stem cell twist) | Why / body mystery + twist (ricks-clips) | Goosebumps are your body trying to puff up fur you don't have anymore | 23.0 s | 138 (stalled) | 101 | 9.7 s | | 0 | 0 | 0 | 0 |
-| 23 Dec 5:13 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | **1,876** | 1,255 | **14.3 s (best ever)** | | **14** | 1 | 1 | 0 |
-| 24 Dec 5:13 AM | Mars without a spacesuit + 1966 NASA vacuum story | What If / movie myth + true story (ricks-clips) | Step onto Mars without a spacesuit. Would you explode? | 23.2 s | 149 (stalled, ~11 h) | 114 | 10.9 s | | 2 | 0 | 0 | 0 |
-| 24 Dec 5:31 PM | Wet sand moved Egyptian statues (tomb painting + 2014 physics test) | Ancient mystery + real experiment (ricks-clips) | This 4,000-year-old painting hides a trick for moving giant statues | 23.7 s | just posted | | | | | | | |
+| 23 Dec 5:13 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | **1,882** | 1,260 | **14.2 s (best ever)** | | **14** | 1 | 1 | 0 |
+| 24 Dec 5:13 AM | Mars without a spacesuit + 1966 NASA vacuum story | What If / movie myth + true story (ricks-clips) | Step onto Mars without a spacesuit. Would you explode? | 23.2 s | 156 (stalled, ~23 h) | 120 | 10.8 s | | 2 | 0 | 0 | 0 |
+| 24 Dec 5:31 PM | Wet sand moved Egyptian statues (tomb painting + 2014 physics test) | Ancient mystery + real experiment (ricks-clips) | This 4,000-year-old painting hides a trick for moving giant statues | 23.7 s | **1,633 (in ~11 h)** | 1,184 | 11.4 s | | **11** | 0 | **1** | 0 |
+| 25 Dec ~5 AM | Why the Leaning Tower of Pisa hasn't fallen (soil extraction + 2018 quake study) | Landmark mystery + modern study (ricks-clips) | This tower has leaned for over 800 years. So why hasn't it fallen? | 24.2 s | just posted | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -57,13 +58,13 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | others | chain mail, push-ups, tickle, mantis (old / test uploads) | | | 2-13 | | | | 0 |
 | 6lGUde6je1U | Raw or boiled egg | How / try-it (ricks-clips) | 22.3 s | 6 (first data, lagging) | 78 % | | 1 | 0 |
 | Du4NUNV6W4w | Earth stops spinning | What If (ricks-clips) | 21.1 s | 4 (first data, lagging) | 65 % | | 0 | 0 |
-| M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | **1,943** (first data) | 73.7 % | 18.7 s | 14 | 0 |
-| wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | uploaded 22 Dec 4:20 PM IST (public), no data yet | | | | |
+| M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | **1,990** | 73.7 % | 18.7 s | 14 | 0 |
+| wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | **1,437** (first data) | **86.9 %** | 21.5 s | 9 | 1 |
 | 7L2Ag36tvLQ | Seedless watermelon | How (ricks-clips) | 23.8 s | uploaded 23 Dec 4:25 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **"You believe X, a real test says Y" is still our winner on Instagram: Sugar & kids 1,876 views with a 14.3 s average watch (best ever) + a share and a save**, next to Gum (1,810), Knuckles (1,344), Lava (2,183) and Bulls (1,784). Keep a real experiment at the heart of the story.
-2. **The 24 Dec AM combo test failed: Mars without a spacesuit (space what-if + movie myth + true story) stalled at 149 views in ~11 h**, like Goosebumps (138) and Brain freeze (400). A hook that sounds like a sci-fi question doesn't beat a belief the viewer holds about daily life. Don't stack three formats in 23 s.
-3. **On YouTube the first data still favours physics/space what-ifs (Gun in space 3,629) and 20-25 s explainers that keep 74-82 % viewed (Airplane food, Hum, Everyone jumps).** YouTube data for 20-24 Dec uploads hasn't arrived yet (2-3 day lag).
-4. **24 Dec PM tests a new shape: an ancient mystery solved by a modern experiment (wet sand + the 4,000-year-old painting).** If it beats ~1,300 IG views in 12 h, do more "old mystery, new test" stories (history + science).
-5. **Saves/shares are still near zero and followers flat at 11.** Keep a caption question about the viewer plus a "send this to a friend who..." line; it gave Sugar its first share.
+1. **"Old mystery, new test" works: Wet sand (24 Dec PM) reached 1,633 IG views in ~11 h with 11 likes and a save**, right next to our "you believe X, a real test says Y" winners (Sugar 1,882 with a 14.2 s average watch, Gum 1,810, Lava 2,183). Keep a real study or experiment at the heart of every story; history + science is now a proven lane.
+2. **Recent morning (≈5 AM IST) posts mostly stall on Instagram** (Mars 156, Goosebumps 138, Brain freeze 400, Watermelon 662; the egg test on 16 Dec was the exception at 1,413) while ≈5 PM IST posts reach 1,200-1,900. The 25 Dec AM run tests whether a strong "old mystery" topic (the Leaning Tower of Pisa) can break that pattern; if it also stalls, the slot is the problem, not the topic.
+3. **YouTube first data for the 20-25 s explainers is strong: Swallowed gum 1,437 views at 86.9 % viewed, Airplane food 1,990 at 73.5 %, Hum 1,474 at 82 %.** Physics what-ifs still lead (Gun in space 3,629). The YouTube queue (8 Shorts waiting, 1 upload a day) is now the bottleneck, not the content.
+4. **Don't stack formats; one clear question in the first 2 seconds.** Mars (space what-if + movie myth + true story) stalled; single-question hooks ("So why hasn't it fallen?") do better.
+5. **Saves/shares stay near zero and followers are flat at 11.** Keep a caption question about the viewer plus a "send this to a friend who..." line (Sugar and Wet sand each got a save).
