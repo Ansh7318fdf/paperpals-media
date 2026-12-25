@@ -1,0 +1,13 @@
+{
+ "episode": "2026-12-25-rc-taipei-damper",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), How / engineering wonder: new TAIPEI CITY PLAZA (tower with x-ray window) and OBSERVATION DECK (damper ball) sets",
+ "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403)",
+ "length_s": 24.7,
+ "items": [
+  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "17960422776039707", "posted_at": "2026-12-25T17:20+05:30", "account": "17841465838691789", "via": "Windsor instagram_create_video_post", "share_to_feed": true},
+  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "Why Taipei 101 Has a Giant Steel Ball Inside 🏙️ #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day and today's (25 Dec, after the 1:30 PM IST reset) went to the oldest priority item rc-015 (08QCTWfArEI). Queue after the older pending Shorts (rc-009 ... rc-014, rc-016, rc-017).", "description_and_tags": "see metadata.md"}
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/a6c584a025313664df15bffc06a638dae3fa11d7/episodes/2026-12-25-rc-taipei-damper/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/a6c584a025313664df15bffc06a638dae3fa11d7/episodes/2026-12-25-rc-taipei-damper/cover.jpg"
+}

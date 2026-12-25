@@ -39,6 +39,7 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | 24 Dec 5:13 AM | Mars without a spacesuit + 1966 NASA vacuum story | What If / movie myth + true story (ricks-clips) | Step onto Mars without a spacesuit. Would you explode? | 23.2 s | 156 (stalled, ~23 h) | 120 | 10.8 s | | 2 | 0 | 0 | 0 |
 | 24 Dec 5:31 PM | Wet sand moved Egyptian statues (tomb painting + 2014 physics test) | Ancient mystery + real experiment (ricks-clips) | This 4,000-year-old painting hides a trick for moving giant statues | 23.7 s | **1,637** | 1,188 | 11.4 s | | **11** | 0 | **1** | 0 |
 | 25 Dec ~5 AM | Why the Leaning Tower of Pisa hasn't fallen (soil extraction + 2018 quake study) | Landmark mystery + modern study (ricks-clips) | This tower has leaned for over 800 years. So why hasn't it fallen? | 24.2 s | **1,614 (in ~11 h)** | 1,187 | 11.0 s | | 10 | 0 | 0 | 0 |
+| 25 Dec 5:20 PM | Why Taipei 101 has a giant steel ball (660-tonne damper, Soudelor 1 m record) | How / engineering wonder (ricks-clips) | This skyscraper has a giant steel ball hanging inside it | 24.7 s | just posted | | | | | | | |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
