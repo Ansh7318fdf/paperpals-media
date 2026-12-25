@@ -1,0 +1,13 @@
+{
+ "episode": "2026-12-25-rc-leaning-tower",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), landmark mystery + modern study: new PISA PIAZZA and CUTAWAY EXHIBIT sets",
+ "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403)",
+ "length_s": 24.2,
+ "items": [
+  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "18208307449377146", "posted_at": "2026-12-25T05:39+05:30", "account": "17841465838691789", "via": "Windsor instagram_create_video_post", "share_to_feed": true},
+  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "Why Hasn't the Leaning Tower of Pisa Fallen? 🏛️ #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day and today's was already used (long-form gd07IlciBXk, 24 Dec 5:29 PM IST; resets 25 Dec 1:30 PM IST). Queue after the older pending Shorts (rc-015 first, then rc-009 ... rc-014, rc-016).", "description_and_tags": "see metadata.md"}
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/9f3933cdc9a1a9ddf68b0ad4a9fc91163e203d81/episodes/2026-12-25-rc-leaning-tower/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/9f3933cdc9a1a9ddf68b0ad4a9fc91163e203d81/episodes/2026-12-25-rc-leaning-tower/cover.jpg"
+}
