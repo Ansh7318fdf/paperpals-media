@@ -8,14 +8,16 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending_youtube",
-   "priority": "upload FIRST at the next Windsor reset (25 Dec 1:30 PM IST), before the older queue (Ansh's direct request)",
+   "status": "posted",
    "title": "Do You Really Lose Most Heat Through Your Head? 🧢 #shorts",
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
-   "error": "Not uploaded on 24 Dec: the reminder to upload it at 1:36 PM IST was delivered late into a busy session, and that day's single Windsor YouTube upload went to the long-form winter myths video at ~5:30 PM IST (gd07IlciBXk), which Ansh had also asked to go first. A second upload the same day would be refused (1 a day).",
-   "description_and_tags": "see metadata.md"
+   "description_and_tags": "see metadata.md",
+   "video_id": "08QCTWfArEI",
+   "url": "https://www.youtube.com/watch?v=08QCTWfArEI",
+   "posted_at": "2026-12-25T16:25+05:30",
+   "via": "Windsor youtube_upload_video (from the pending queue, run of 25 Dec PM)"
   }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/b0840fda018600b2309f880dd2099abcbb1889d3/episodes/2026-12-24-rc-heat-head/main.mp4",
