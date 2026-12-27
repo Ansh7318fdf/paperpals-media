@@ -4,7 +4,28 @@
  "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403)",
  "length_s": 24.7,
  "items": [
-  {"id": "ig", "platform": "instagram", "status": "pending", "account": "17841465838691789"},
-  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "How Do Cats Purr? Scientists Finally Tested It 🐱 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false, "description_and_tags": "see metadata.md"}
- ]
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18106727930424239",
+   "posted_at": "2026-12-28T05:16+05:30",
+   "account": "17841465838691789",
+   "via": "Windsor instagram_create_video_post",
+   "share_to_feed": true
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "How Do Cats Purr? Scientists Finally Tested It 🐱 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "description_and_tags": "see metadata.md",
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST). Today's slot (27 Dec PT day) was already used by rc-009 at 4:22 PM IST on 27 Dec (get_action_history). Queue: after rc-010 ... rc-019."
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/6ac69922c41a347bfb0b5495d2c966863658fe93/episodes/2026-12-28-rc-cat-purr/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/6ac69922c41a347bfb0b5495d2c966863658fe93/episodes/2026-12-28-rc-cat-purr/cover.jpg"
 }
