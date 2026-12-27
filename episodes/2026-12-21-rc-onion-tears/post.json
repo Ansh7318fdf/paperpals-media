@@ -15,14 +15,17 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending_youtube",
+   "status": "posted",
    "title": "Why Do Onions Make You Cry? 🧅 #shorts",
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
    "queue_after": "2026-12-21-rc-seedless-watermelon",
-   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); today's upload was used at 4:25 PM IST by the oldest queued video, rc-006 (M7hvSmvYuyE). Queue: rc-007 (gum), rc-008 (watermelon), then this video.",
-   "description_and_tags": "see metadata.md"
+   "description_and_tags": "see metadata.md",
+   "video_id": "fIqRWdlP0xI",
+   "url": "https://www.youtube.com/watch?v=fIqRWdlP0xI",
+   "posted_at": "2026-12-27T16:24+05:30",
+   "via": "Windsor youtube_upload_video (from queue, 27 Dec slot)"
   }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/cbf17506814163598337592415c5a45f9df36c6f/episodes/2026-12-21-rc-onion-tears/main.mp4",
