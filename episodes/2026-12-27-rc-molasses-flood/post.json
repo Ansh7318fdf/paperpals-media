@@ -1,0 +1,13 @@
+{
+ "episode": "2026-12-27-rc-molasses-flood",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), True story + modern study: downtown kit as Boston North End 1919 + new harbour lot / molasses tank / wave / Harvard lab / winter + summer street pieces",
+ "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403)",
+ "length_s": 24.6,
+ "items": [
+  {"id": "ig", "platform": "instagram", "status": "posted", "media_id": "17899070859438317", "posted_at": "2026-12-27T17:16+05:30", "account": "17841465838691789", "via": "Windsor instagram_create_video_post", "share_to_feed": true},
+  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "Why Was Boston's Molasses Flood So Deadly? 🌊 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false,
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day and today's (27 Dec, after the 1:30 PM IST reset) went to the oldest queued Short, rc-009 onion tears (fIqRWdlP0xI). Queue after rc-010 ... rc-018.", "description_and_tags": "see metadata.md"}
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/a230eb62f756a67c554c958332b2b6a2df490411/episodes/2026-12-27-rc-molasses-flood/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/a230eb62f756a67c554c958332b2b6a2df490411/episodes/2026-12-27-rc-molasses-flood/cover.jpg"
+}
