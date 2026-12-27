@@ -1,0 +1,10 @@
+{
+ "episode": "2026-12-28-rc-cat-purr",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), Everyday mystery + real study: downtown sidewalk + new PURR board (voice-box cross-section + cat panel) built from the Goosebumps board",
+ "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403)",
+ "length_s": 24.7,
+ "items": [
+  {"id": "ig", "platform": "instagram", "status": "pending", "account": "17841465838691789"},
+  {"id": "yt", "platform": "youtube", "status": "pending_youtube", "title": "How Do Cats Purr? Scientists Finally Tested It 🐱 #shorts", "privacy": "public", "category_id": "28", "made_for_kids": false, "description_and_tags": "see metadata.md"}
+ ]
+}

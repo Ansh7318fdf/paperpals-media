@@ -1,5 +1,5 @@
 # Hidden Planet — performance (last 30 days)
-Updated 27 Dec 2026, 4:30 PM IST (previous update 25 Dec 4:30 PM; no runs were logged on 26 Dec), from Windsor (Instagram 17841465838691789, YouTube 156263). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Updated 28 Dec 2026, 4:30 AM IST (previous update 27 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). **This run Windsor's daily YouTube API quota was used up, so the YouTube table below is still the 27 Dec PM data**; Instagram rows are fresh. Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
 Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 views and 6 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (1,943, 74 %), Quicksand (1,547), Hum (1,473, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
 
 ## Instagram reels
@@ -39,7 +39,8 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | 24 Dec 5:13 AM | Mars without a spacesuit + 1966 NASA vacuum story | What If / movie myth + true story (ricks-clips) | Step onto Mars without a spacesuit. Would you explode? | 23.2 s | 156 (stalled, ~23 h) | 120 | 10.8 s | | 2 | 0 | 0 | 0 |
 | 24 Dec 5:31 PM | Wet sand moved Egyptian statues (tomb painting + 2014 physics test) | Ancient mystery + real experiment (ricks-clips) | This 4,000-year-old painting hides a trick for moving giant statues | 23.7 s | **1,640** | 1,189 | 11.4 s | | **11** | 0 | **1** | 0 |
 | 25 Dec ~5 AM | Why the Leaning Tower of Pisa hasn't fallen (soil extraction + 2018 quake study) | Landmark mystery + modern study (ricks-clips) | This tower has leaned for over 800 years. So why hasn't it fallen? | 24.2 s | **1,620** | 1,192 | 11 s | | 10 | 0 | 0 | 0 |
-| 25 Dec 5:20 PM | Why Taipei 101 has a giant steel ball (660-tonne damper, Soudelor 1 m record) | How / engineering wonder (ricks-clips) | This skyscraper has a giant steel ball hanging inside it | 24.7 s | 815 (~2 days) | 599 | 9 s | | 9 | 0 | 1 | 0 |
+| 25 Dec 5:20 PM | Why Taipei 101 has a giant steel ball (660-tonne damper, Soudelor 1 m record) | How / engineering wonder (ricks-clips) | This skyscraper has a giant steel ball hanging inside it | 24.7 s | 815 (stalled, ~2.5 days) | 599 | 9.8 s | | 9 | 0 | 1 | 0 |
+| 27 Dec 5:16 PM | Great Molasses Flood (Boston 1919 + 2016 Harvard cold study) | True story + modern study (ricks-clips) | A wave of syrup once killed 21 people | 24.6 s | 167 (~11 h, slow start) | 130 | 9.8 s | | 4 | 0 | 0 | 0 |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -66,8 +67,8 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | 08QCTWfArEI | Head heat myth | Myth + origin (ricks-clips) | 22.0 s | uploaded 25 Dec 4:25 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **"Famous mystery or myth + one real study/experiment" is the most reliable lane:** Sugar 1,884 (14 s avg watch, best), Gum 1,810, Wet sand 1,640, Pisa 1,620. The plain engineering explainer (Taipei 101) only reached 815 in two days: a clear mystery or myth question beats "how it works".
-2. **Time slot matters less than the topic:** Pisa (morning) did as well as the best evening posts; the stalled posts (Mars, Goosebumps, Brain freeze) had weaker or stacked hooks.
-3. **One clear question in the first 2 seconds** ("So why hasn't it fallen?", "Scientists tested it"); stacked formats stall.
-4. **YouTube: 21-25 s explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 85 %, Hum 82 %); physics what-ifs still top views (Gun in space 3,629). One upload a day through Windsor: 8 Shorts still queued after today's upload.
-5. **Saves, shares, comments and followers stay near zero (11 followers).** Keep a caption question about the viewer and a "send this to a friend who..." line.
+1. **"Everyday mystery or myth + one real study" is the most reliable lane:** Sugar 1,884 (14.2 s avg watch, best), Gum 1,810, Wet sand 1,640, Pisa 1,620. Things the viewer owns or does (their body, their food, their kids) travel further than distant history or engineering (Molasses 167 in its first 11 h, Taipei 101 stalled at 815).
+2. **One clear question in the first 2 seconds** ("Scientists tested it", "So why hasn't it fallen?"); stacked or sad/dark hooks stall (Mars, Goosebumps, Molasses).
+3. **Time slot matters less than the topic:** morning posts (Pisa, Watermelon) can do as well as evening ones.
+4. **YouTube: 21-25 s explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 85 %, Hum 82 %). One upload a day through Windsor; the Shorts queue is long (rc-010 onward still pending).
+5. **Saves, shares and comments stay near zero (11 followers).** Keep a caption question about the viewer's own life and a "send this to a friend who..." line; pet and parenting topics give people someone to send it to.
