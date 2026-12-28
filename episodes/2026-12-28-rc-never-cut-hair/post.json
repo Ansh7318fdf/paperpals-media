@@ -1,0 +1,31 @@
+{
+ "episode": "2026-12-28-rc-never-cut-hair",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), What If + world-record twist: downtown sidewalk + new HAIR board (woman in side view, foot ruler, floor stripe, growing hair lock, zoom bubble with the hair cycle; record hair runs off the board along the sidewalk)",
+ "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403, so no credits spent)",
+ "length_s": 21.3,
+ "items": [
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "17973923499213143",
+   "posted_at": "2026-12-28T17:06+05:30",
+   "account": "17841465838691789",
+   "via": "Windsor instagram_create_video_post",
+   "share_to_feed": true
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "What If You Never Cut Your Hair Again? 💇 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "description_and_tags": "see metadata.md",
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST). Today's slot was used at 4:22 PM IST on 28 Dec by the queued rc-010 (brain freeze, mKW9v8r4iEI). Queue: rc-011 (knuckles) ... rc-020 (cat purr), then this video."
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/f9bf17600ee072ad605e4cb4e8d6886ea6437c1d/episodes/2026-12-28-rc-never-cut-hair/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/f9bf17600ee072ad605e4cb4e8d6886ea6437c1d/episodes/2026-12-28-rc-never-cut-hair/cover.jpg"
+}
