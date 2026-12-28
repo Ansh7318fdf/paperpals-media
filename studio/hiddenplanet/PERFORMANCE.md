@@ -40,7 +40,8 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | 24 Dec 5:31 PM | Wet sand moved Egyptian statues (tomb painting + 2014 physics test) | Ancient mystery + real experiment (ricks-clips) | This 4,000-year-old painting hides a trick for moving giant statues | 23.7 s | **1,640** | 1,189 | 11.4 s | | **11** | 0 | **1** | 0 |
 | 25 Dec ~5 AM | Why the Leaning Tower of Pisa hasn't fallen (soil extraction + 2018 quake study) | Landmark mystery + modern study (ricks-clips) | This tower has leaned for over 800 years. So why hasn't it fallen? | 24.2 s | **1,620** | 1,192 | 11 s | | 10 | 0 | 0 | 0 |
 | 25 Dec 5:20 PM | Why Taipei 101 has a giant steel ball (660-tonne damper, Soudelor 1 m record) | How / engineering wonder (ricks-clips) | This skyscraper has a giant steel ball hanging inside it | 24.7 s | 815 (stalled, ~2.5 days) | 599 | 9.8 s | | 9 | 0 | 1 | 0 |
-| 27 Dec 5:16 PM | Great Molasses Flood (Boston 1919 + 2016 Harvard cold study) | True story + modern study (ricks-clips) | A wave of syrup once killed 21 people | 24.6 s | 167 (~11 h, slow start) | 130 | 9.8 s | | 4 | 0 | 0 | 0 |
+| 27 Dec 5:16 PM | Great Molasses Flood (Boston 1919 + 2016 Harvard cold study) | True story + modern study (ricks-clips) | A wave of syrup once killed 21 people | 24.6 s | 175 (stalled, ~29 h) | 137 | 9.7 s | | 4 | 0 | 0 | 0 |
+| 28 Dec 5:16 AM | How cats purr (2023 voice-box test + stress twist) | Everyday mystery + real study, pets (ricks-clips) | How does your cat purr? Scientists couldn't explain it for decades | 24.7 s | **1,499 (~11 h)** | 1,086 | 12.6 s | | **25 (best ever)** | 0 | 0 | 0 |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -64,11 +65,12 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | **1,528** | **86.4 %** | 21.2 s | 9 | 1 |
 | 7L2Ag36tvLQ | Seedless watermelon | How (ricks-clips) | 23.8 s | **1,539** | **84.7 %** | 22.1 s | 10 | 1 |
 | fIqRWdlP0xI | Onion tears | Why (ricks-clips) | 25.6 s | uploaded 27 Dec 4:24 PM IST (public, from the queue) | | | | |
-| 08QCTWfArEI | Head heat myth | Myth + origin (ricks-clips) | 22.0 s | uploaded 25 Dec 4:25 PM IST (public, from the queue) | | | | |
+| 08QCTWfArEI | Head heat myth | Myth + origin (ricks-clips) | 22.0 s | **1,301** | **134 % (rewatched)** | 32.6 s | 9 | 1 |
+| mKW9v8r4iEI | Brain freeze fix | How / try-it fix (ricks-clips) | 20.6 s | uploaded 28 Dec 4:22 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **"Everyday mystery or myth + one real study" is the most reliable lane:** Sugar 1,884 (14.2 s avg watch, best), Gum 1,810, Wet sand 1,640, Pisa 1,620. Things the viewer owns or does (their body, their food, their kids) travel further than distant history or engineering (Molasses 167 in its first 11 h, Taipei 101 stalled at 815).
+1. **"Everyday mystery or myth + one real study" is the most reliable lane:** Sugar 1,884 (14.2 s avg watch, best), Gum 1,810, Wet sand 1,640, Pisa 1,620, Cat purr 1,499 in its first 11 h with 25 likes (pets = most likes ever). Things the viewer owns or does (their body, their food, their kids) travel further than distant history or engineering (Molasses 167 in its first 11 h, Taipei 101 stalled at 815).
 2. **One clear question in the first 2 seconds** ("Scientists tested it", "So why hasn't it fallen?"); stacked or sad/dark hooks stall (Mars, Goosebumps, Molasses).
 3. **Time slot matters less than the topic:** morning posts (Pisa, Watermelon) can do as well as evening ones.
-4. **YouTube: 21-25 s explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 85 %, Hum 82 %). One upload a day through Windsor; the Shorts queue is long (rc-010 onward still pending).
+4. **YouTube: 21-25 s explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 85 %, Hum 82 %); a myth with a surprising origin got rewatched (Head heat 134 %). One upload a day through Windsor; the Shorts queue is long (rc-010 onward still pending).
 5. **Saves, shares and comments stay near zero (11 followers).** Keep a caption question about the viewer's own life and a "send this to a friend who..." line; pet and parenting topics give people someone to send it to.

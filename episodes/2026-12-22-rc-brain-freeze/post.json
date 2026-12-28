@@ -15,14 +15,17 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending_youtube",
+   "status": "posted",
    "title": "Brain Freeze Has a Fix (It's Your Tongue) 🍦 #shorts",
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
    "queue_after": "2026-12-21-rc-onion-tears",
-   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); today's upload was used on 21 Dec at 4:20 PM IST by rc-006 (M7hvSmvYuyE), per Windsor action history. Queue: rc-007 (gum), rc-008 (watermelon), rc-009 (onion), then this video.",
-   "description_and_tags": "see metadata.md"
+   "description_and_tags": "see metadata.md",
+   "video_id": "mKW9v8r4iEI",
+   "url": "https://www.youtube.com/watch?v=mKW9v8r4iEI",
+   "posted_at": "2026-12-28T16:22+05:30",
+   "via": "Windsor youtube_upload_video (from the queue)"
   }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/f4e438a94f8de0896178624c197d9c3d4e37726b/episodes/2026-12-22-rc-brain-freeze/main.mp4",
