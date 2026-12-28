@@ -1,5 +1,5 @@
 # Hidden Planet — performance (last 30 days)
-Updated 28 Dec 2026, 4:30 AM IST (previous update 27 Dec 4:30 PM), from Windsor (Instagram 17841465838691789, YouTube 156263). **This run Windsor's daily YouTube API quota was used up, so the YouTube table below is still the 27 Dec PM data**; Instagram rows are fresh. Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
+Updated 29 Dec 2026, 4:40 AM IST (previous update 28 Dec 4:30 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). **Windsor's daily YouTube API quota was used up again this run (resets 1:30 PM IST), so the YouTube table below is still the 27 Dec PM data**; Instagram rows are fresh (followers 11). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
 Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 views and 6 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (1,943, 74 %), Quicksand (1,547), Hum (1,473, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
 
 ## Instagram reels
@@ -36,12 +36,13 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | 22 Dec ~5 PM | Knuckle cracking + the 50-year one-hand test | Myth / true story (ricks-clips) | Cracking your knuckles won't give you arthritis | 20.5 s | **1,343** | 1,000 | **10.7 s** | | 11 | 0 | 0 | 0 |
 | 23 Dec ~5 AM | Why we get goosebumps (+ hair stem cell twist) | Why / body mystery + twist (ricks-clips) | Goosebumps are your body trying to puff up fur you don't have anymore | 23.0 s | 138 (stalled) | 101 | 9.7 s | | 0 | 0 | 0 | 0 |
 | 23 Dec 5:13 PM | Does sugar make kids hyper (mothers placebo study + 23-study review) | Myth / surprising study (ricks-clips) | Sugar makes kids hyper, right? Scientists tested it | 21.7 s | **1,884** | 1,262 | **14.2 s (best ever)** | | **14** | 1 | 1 | 0 |
-| 24 Dec 5:13 AM | Mars without a spacesuit + 1966 NASA vacuum story | What If / movie myth + true story (ricks-clips) | Step onto Mars without a spacesuit. Would you explode? | 23.2 s | 156 (stalled, ~23 h) | 120 | 10.8 s | | 2 | 0 | 0 | 0 |
+| 24 Dec 5:13 AM | Mars without a spacesuit + 1966 NASA vacuum story | What If / movie myth + true story (ricks-clips) | Step onto Mars without a spacesuit. Would you explode? | 23.2 s | 158 (stalled) | 122 | 10.7 s | | 2 | 0 | 0 | 0 |
 | 24 Dec 5:31 PM | Wet sand moved Egyptian statues (tomb painting + 2014 physics test) | Ancient mystery + real experiment (ricks-clips) | This 4,000-year-old painting hides a trick for moving giant statues | 23.7 s | **1,640** | 1,189 | 11.4 s | | **11** | 0 | **1** | 0 |
 | 25 Dec ~5 AM | Why the Leaning Tower of Pisa hasn't fallen (soil extraction + 2018 quake study) | Landmark mystery + modern study (ricks-clips) | This tower has leaned for over 800 years. So why hasn't it fallen? | 24.2 s | **1,620** | 1,192 | 11 s | | 10 | 0 | 0 | 0 |
 | 25 Dec 5:20 PM | Why Taipei 101 has a giant steel ball (660-tonne damper, Soudelor 1 m record) | How / engineering wonder (ricks-clips) | This skyscraper has a giant steel ball hanging inside it | 24.7 s | 815 (stalled, ~2.5 days) | 599 | 9.8 s | | 9 | 0 | 1 | 0 |
-| 27 Dec 5:16 PM | Great Molasses Flood (Boston 1919 + 2016 Harvard cold study) | True story + modern study (ricks-clips) | A wave of syrup once killed 21 people | 24.6 s | 175 (stalled, ~29 h) | 137 | 9.7 s | | 4 | 0 | 0 | 0 |
-| 28 Dec 5:16 AM | How cats purr (2023 voice-box test + stress twist) | Everyday mystery + real study, pets (ricks-clips) | How does your cat purr? Scientists couldn't explain it for decades | 24.7 s | **1,499 (~11 h)** | 1,086 | 12.6 s | | **25 (best ever)** | 0 | 0 | 0 |
+| 27 Dec 5:16 PM | Great Molasses Flood (Boston 1919 + 2016 Harvard cold study) | True story + modern study (ricks-clips) | A wave of syrup once killed 21 people | 24.6 s | 175 (stalled, ~41 h) | 137 | 9.7 s | | 4 | 0 | 0 | 0 |
+| 28 Dec 5:16 AM | How cats purr (2023 voice-box test + stress twist) | Everyday mystery + real study, pets (ricks-clips) | How does your cat purr? Scientists couldn't explain it for decades | 24.7 s | **1,500 (stalled after ~11 h)** | 1,090 | 12.6 s | | **25 (best ever)** | 0 | 0 | 0 |
+| 28 Dec 5:03 PM | What if you never cut your hair (hair cycle + 5.6 m record) | What If + record twist (ricks-clips) | What if you never cut your hair again? Would it reach the floor? | 21.3 s | **1,125 (~11 h)** | 766 | 12.5 s | | 10 | 0 | 0 | 0 |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -69,8 +70,8 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | mKW9v8r4iEI | Brain freeze fix | How / try-it fix (ricks-clips) | 20.6 s | uploaded 28 Dec 4:22 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **"Everyday mystery or myth + one real study" is the most reliable lane:** Sugar 1,884 (14.2 s avg watch, best), Gum 1,810, Wet sand 1,640, Pisa 1,620, Cat purr 1,499 in its first 11 h with 25 likes (pets = most likes ever). Things the viewer owns or does (their body, their food, their kids) travel further than distant history or engineering (Molasses 167 in its first 11 h, Taipei 101 stalled at 815).
-2. **One clear question in the first 2 seconds** ("Scientists tested it", "So why hasn't it fallen?"); stacked or sad/dark hooks stall (Mars, Goosebumps, Molasses).
-3. **Time slot matters less than the topic:** morning posts (Pisa, Watermelon) can do as well as evening ones.
-4. **YouTube: 21-25 s explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 85 %, Hum 82 %); a myth with a surprising origin got rewatched (Head heat 134 %). One upload a day through Windsor; the Shorts queue is long (rc-010 onward still pending).
-5. **Saves, shares and comments stay near zero (11 followers).** Keep a caption question about the viewer's own life and a "send this to a friend who..." line; pet and parenting topics give people someone to send it to.
+1. **"Everyday mystery or myth about the viewer's own body/food/pets + one real study" is still the most reliable lane:** Sugar 1,884 (14.2 s avg watch, best), Gum 1,813, Wet sand 1,640, Pisa 1,620, Cat purr 1,500 (25 likes), Hair 1,125 in its first 11 h (12.5 s avg watch). Distant tragedy/engineering stalls (Molasses 175, Taipei 815, Mars 158).
+2. **One clear question or bold claim in the first 2 seconds** ("Scientists tested it", "Would it reach the floor?"); stacked or sad/dark hooks stall.
+3. **Reels jump to ~1,000-1,500 views in the first ~11 h or stall below ~200; the first hours decide.** Posting time (5 AM vs 5 PM IST) matters less than the topic.
+4. **YouTube: 21-25 s explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 85 %, Hum 82 %); a myth with a surprising origin got rewatched (Head heat 134 %). One upload a day through Windsor; the Shorts queue is long (rc-011 onward still pending).
+5. **Saves, shares and comments stay near zero (11 followers).** Keep a caption question about the viewer's own life and a "send this to a friend who..." line; animal twists (cats, koalas) give people something to send.
