@@ -3,5 +3,29 @@
  "format": "ricks-clips (Lite light, clean look, v2 post pipeline), Why / body myth + two real studies + koala twist: downtown sidewalk + new PRINT board (TIP, LAB, FAKE, KOALA panels)",
  "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403, so no credits spent)",
  "length_s": 24.9,
- "items": []
+ "items": [
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18382015129215183",
+   "posted_at": "2026-12-29T04:59+05:30",
+   "account": "17841465838691789",
+   "via": "Windsor instagram_create_video_post",
+   "share_to_feed": true
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "Your Fingerprints Aren't for Grip (Scientists Tested It) 👆 #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "description_and_tags": "see metadata.md",
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST). Today's slot was used at 4:20 PM IST on 28 Dec by the queued rc-010 (brain freeze, mKW9v8r4iEI); the Windsor YouTube API quota was also used up this run. Queue: rc-011 (knuckles) ... rc-021 (hair), then this video."
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/aeb33586ca24c9221498e1e9456f52c120d64633/episodes/2026-12-29-rc-fingerprints/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/aeb33586ca24c9221498e1e9456f52c120d64633/episodes/2026-12-29-rc-fingerprints/cover.jpg"
 }
