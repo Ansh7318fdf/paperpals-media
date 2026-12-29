@@ -1,6 +1,6 @@
 # Hidden Planet — performance (last 30 days)
-Updated 29 Dec 2026, 4:40 AM IST (previous update 28 Dec 4:30 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). **Windsor's daily YouTube API quota was used up again this run (resets 1:30 PM IST), so the YouTube table below is still the 27 Dec PM data**; Instagram rows are fresh (followers 11). Windsor serves cached data and YouTube analytics lag 2-3 days, so the newest uploads show few or no views yet. No videos were made 17-19 Dec (no scheduled runs in the log for those days).
-Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 views and 6 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (1,943, 74 %), Quicksand (1,547), Hum (1,473, 82 %), Penny (1,445, 99.8 %) and Eiffel (1,434). Windsor data is cached (refresh on request isn't in the plan).
+Updated 29 Dec 2026, 4:40 PM IST (previous update 29 Dec 4:40 AM), from Windsor (Instagram 17841465838691789, YouTube 156263). YouTube per-video data is fresh this run (analytics lag 2-3 days, so uploads from the last 3 days show no rows yet). Instagram followers 11.
+Channel totals: Instagram 11 followers (unchanged), 35 reels · YouTube ~23,000 views and 9 subscribers gained in the last 30 days (per-video rows); best is Gun in Space (3,629 views, 80 % viewed), then Airplane food (2,002, 73 %), Seedless watermelon (1,597, 84 %), Quicksand (1,546), Gum (1,536, 86 %) and Hum (1,474, 82 %).
 
 ## Instagram reels
 | Posted (IST) | Topic | Format | Hook (first line) | Length | Views | Reach | Avg watch | Skip rate (<3 s) | Likes | Shares | Saves | Comments |
@@ -42,7 +42,8 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | 25 Dec 5:20 PM | Why Taipei 101 has a giant steel ball (660-tonne damper, Soudelor 1 m record) | How / engineering wonder (ricks-clips) | This skyscraper has a giant steel ball hanging inside it | 24.7 s | 815 (stalled, ~2.5 days) | 599 | 9.8 s | | 9 | 0 | 1 | 0 |
 | 27 Dec 5:16 PM | Great Molasses Flood (Boston 1919 + 2016 Harvard cold study) | True story + modern study (ricks-clips) | A wave of syrup once killed 21 people | 24.6 s | 175 (stalled, ~41 h) | 137 | 9.7 s | | 4 | 0 | 0 | 0 |
 | 28 Dec 5:16 AM | How cats purr (2023 voice-box test + stress twist) | Everyday mystery + real study, pets (ricks-clips) | How does your cat purr? Scientists couldn't explain it for decades | 24.7 s | **1,500 (stalled after ~11 h)** | 1,090 | 12.6 s | | **25 (best ever)** | 0 | 0 | 0 |
-| 28 Dec 5:03 PM | What if you never cut your hair (hair cycle + 5.6 m record) | What If + record twist (ricks-clips) | What if you never cut your hair again? Would it reach the floor? | 21.3 s | **1,125 (~11 h)** | 766 | 12.5 s | | 10 | 0 | 0 | 0 |
+| 28 Dec 5:03 PM | What if you never cut your hair (hair cycle + 5.6 m record) | What If + record twist (ricks-clips) | What if you never cut your hair again? Would it reach the floor? | 21.3 s | **1,313 (~24 h)** | 885 | 12.9 s | | 10 | 0 | 0 | 0 |
+| 29 Dec ~5:00 AM | Why do we have fingerprints (2009 grip test + fake fingertip + koala twist) | Why / body myth + real studies (ricks-clips) | Your fingerprints aren't there for grip. Scientists tested it | 24.9 s | 213 (stalled after ~11 h) | 142 | 13.2 s | | 0 | 0 | 0 | 0 |
 
 ## YouTube Shorts (views in the last 30 days)
 | Video | Topic | Format | Length | Views | Avg view % | Avg view duration | Likes | Subs gained |
@@ -60,18 +61,19 @@ Channel totals: Instagram 11 followers (unchanged), 32 reels · YouTube ~18,700 
 | f5wWDCL_l04 | Greenland shark | Ocean (KazChart) | ~40 s | 446 | 46.6 % | 23.9 s | 5 | 0 |
 | a_vsXx56FJw | Deepest ocean | Ocean (KazChart) | ~40 s | 359 | 54.6 % | 25.1 s | 7 | 0 |
 | others | chain mail, push-ups, tickle, mantis (old / test uploads) | | | 2-13 | | | | 0 |
-| 6lGUde6je1U | Raw or boiled egg | How / try-it (ricks-clips) | 22.3 s | 6 (first data, lagging) | 78 % | | 1 | 0 |
-| Du4NUNV6W4w | Earth stops spinning | What If (ricks-clips) | 21.1 s | 4 (first data, lagging) | 65 % | | 0 | 0 |
-| M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | **1,991** | 73.3 % | 18.5 s | 15 | 0 |
-| wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | **1,528** | **86.4 %** | 21.2 s | 9 | 1 |
-| 7L2Ag36tvLQ | Seedless watermelon | How (ricks-clips) | 23.8 s | **1,539** | **84.7 %** | 22.1 s | 10 | 1 |
+| 6lGUde6je1U | Raw or boiled egg | How / try-it (ricks-clips) | 22.3 s | 12 (flopped) | 87 % | | 1 | 0 |
+| Du4NUNV6W4w | Earth stops spinning | What If (ricks-clips) | 21.1 s | 9 (flopped) | 46 % | | 0 | 0 |
+| M7hvSmvYuyE | Airplane food | Why / relatable (ricks-clips) | 23.0 s | **2,002** | 73.3 % | 18.5 s | 15 | 0 |
+| wdOvlqMOeNA | Swallowed gum | Myth / relatable (ricks-clips) | 21.6 s | **1,536** | **86.2 %** | 21.2 s | 9 | 1 |
+| 7L2Ag36tvLQ | Seedless watermelon | How (ricks-clips) | 23.8 s | **1,597** | **84.4 %** | 21.9 s | 10 | 1 |
 | fIqRWdlP0xI | Onion tears | Why (ricks-clips) | 25.6 s | uploaded 27 Dec 4:24 PM IST (public, from the queue) | | | | |
-| 08QCTWfArEI | Head heat myth | Myth + origin (ricks-clips) | 22.0 s | **1,301** | **134 % (rewatched)** | 32.6 s | 9 | 1 |
-| mKW9v8r4iEI | Brain freeze fix | How / try-it fix (ricks-clips) | 20.6 s | uploaded 28 Dec 4:22 PM IST (public, from the queue) | | | | |
+| 08QCTWfArEI | Head heat myth | Myth + origin (ricks-clips) | 22.0 s | **1,317** | **134 % (rewatched)** | 32.5 s | 9 | 1 |
+| mKW9v8r4iEI | Brain freeze fix | How / try-it fix (ricks-clips) | 20.6 s | uploaded 28 Dec 4:22 PM IST (public, from the queue; no data yet) | | | | |
+| FII04JKZr3I | Knuckle cracking 50 years | Myth / true story (ricks-clips) | 20.5 s | uploaded 29 Dec 4:25 PM IST (public, from the queue) | | | | |
 
 ## Lessons (use these when choosing the next video)
-1. **"Everyday mystery or myth about the viewer's own body/food/pets + one real study" is still the most reliable lane:** Sugar 1,884 (14.2 s avg watch, best), Gum 1,813, Wet sand 1,640, Pisa 1,620, Cat purr 1,500 (25 likes), Hair 1,125 in its first 11 h (12.5 s avg watch). Distant tragedy/engineering stalls (Molasses 175, Taipei 815, Mars 158).
-2. **One clear question or bold claim in the first 2 seconds** ("Scientists tested it", "Would it reach the floor?"); stacked or sad/dark hooks stall.
-3. **Reels jump to ~1,000-1,500 views in the first ~11 h or stall below ~200; the first hours decide.** Posting time (5 AM vs 5 PM IST) matters less than the topic.
-4. **YouTube: 21-25 s explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 85 %, Hum 82 %); a myth with a surprising origin got rewatched (Head heat 134 %). One upload a day through Windsor; the Shorts queue is long (rc-011 onward still pending).
-5. **Saves, shares and comments stay near zero (11 followers).** Keep a caption question about the viewer's own life and a "send this to a friend who..." line; animal twists (cats, koalas) give people something to send.
+1. **"Everyday myth or mystery about the viewer's own body, food or pets + one real study" is still the best lane on Instagram:** Sugar 1,884 (14.2 s avg watch), Wet sand 1,640, Pisa 1,620, Cat purr 1,500 (25 likes), Knuckles 1,346, Hair 1,313. But Fingerprints stalled at 213 even with a 13 s watch time, so a strong lane is not a guarantee: the first hour decides.
+2. **One clear, slightly shocking question in the first 2 seconds works best** ("Would it reach the floor?", "Sugar makes kids hyper, right?"). A flat statement hook ("Your fingerprints aren't there for grip") stalled; ask a question the viewer wants answered.
+3. **Reels jump to ~1,000-1,500 views in the first ~11 h or stall below ~250.** Posting time (5 AM vs 5 PM IST) matters less than the topic and hook.
+4. **YouTube: 20-25 s ricks-clips explainers hold 73-87 % viewed** (Gum 86 %, Watermelon 84 %, Hum 82 %) and land ~1,300-2,000 views; "What If" physics (Gun in space 3,629) is still the single best YouTube topic. One upload a day through Windsor; the queue now starts at rc-012 (goosebumps).
+5. **Saves, shares and comments stay near zero (11 followers).** Keep the caption question about the viewer's own life and a "send this to a friend who..." line.

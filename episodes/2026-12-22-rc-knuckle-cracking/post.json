@@ -15,14 +15,16 @@
   {
    "id": "yt",
    "platform": "youtube",
-   "status": "pending_youtube",
+   "status": "posted",
    "title": "He Cracked One Hand's Knuckles for 50 Years 🤯 #shorts",
    "privacy": "public",
    "category_id": "28",
    "made_for_kids": false,
-   "queue_after": "2026-12-22-rc-brain-freeze",
-   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST); today's upload was used at the start of this run by the oldest pending video rc-007 (gum, wdOvlqMOeNA). Queue: rc-008 (watermelon), rc-009 (onion), rc-010 (brain freeze), then this video.",
-   "description_and_tags": "see metadata.md"
+   "description_and_tags": "see metadata.md",
+   "video_id": "FII04JKZr3I",
+   "url": "https://www.youtube.com/watch?v=FII04JKZr3I",
+   "posted_at": "2026-12-29T16:25+05:30",
+   "via": "Windsor youtube_upload_video (from the pending queue)"
   }
  ],
  "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/1611853250e9a8259fee4799bf56b95f625be928/episodes/2026-12-22-rc-knuckle-cracking/main.mp4",
