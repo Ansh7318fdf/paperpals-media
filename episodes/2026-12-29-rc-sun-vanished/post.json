@@ -1,0 +1,31 @@
+{
+ "episode": "2026-12-29-rc-sun-vanished",
+ "format": "ricks-clips (Lite light, clean look, v2 post pipeline), What If / space + twist: downtown sidewalk + new SPACE board (SPACE, LIGHT, ORBIT, MOON, COLD panels) + sky props (Sun poofs out, night dome, Moon goes dark)",
+ "voice": "Kokoro am_michael 1.2 (free; ElevenLabs download hosts still blocked in the sandbox, HTTP 403, so no credits spent)",
+ "length_s": 21.7,
+ "items": [
+  {
+   "id": "ig",
+   "platform": "instagram",
+   "status": "posted",
+   "media_id": "18154097920571505",
+   "posted_at": "2026-12-29T17:06+05:30",
+   "account": "17841465838691789",
+   "via": "Windsor instagram_create_video_post",
+   "share_to_feed": true
+  },
+  {
+   "id": "yt",
+   "platform": "youtube",
+   "status": "pending_youtube",
+   "title": "What If the Sun Vanished Right Now? ☀️ #shorts",
+   "privacy": "public",
+   "category_id": "28",
+   "made_for_kids": false,
+   "description_and_tags": "see metadata.md",
+   "error": "Not attempted: Windsor allows 1 YouTube upload a day (resets 1:30 PM IST). Today's slot was used at the start of this run by the oldest pending video rc-011 (knuckles, FII04JKZr3I). Queue: rc-012 (goosebumps) ... rc-022 (fingerprints), then this video."
+  }
+ ],
+ "video_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/5083008c0779f37ecd3103bf516154c5bedaf6f3/episodes/2026-12-29-rc-sun-vanished/main.mp4",
+ "cover_url": "https://raw.githubusercontent.com/Ansh7318fdf/paperpals-media/5083008c0779f37ecd3103bf516154c5bedaf6f3/episodes/2026-12-29-rc-sun-vanished/cover.jpg"
+}
